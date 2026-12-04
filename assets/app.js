@@ -573,6 +573,8 @@
   function closePop() { pop.hidden = true; }
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") closePop(); });
   document.addEventListener("click", (e) => {
+    const sc = e.target.closest("[data-scroll]");
+    if (sc) { const t = document.getElementById(sc.dataset.scroll); if (t) { t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); t.setAttribute("tabindex", "-1"); t.focus({ preventScroll: true }); } return; }
     const gl = e.target.closest(".gl");
     if (gl) {
       e.preventDefault(); e.stopPropagation();
@@ -773,28 +775,55 @@
   function renderStart() {
     const F = D.front;
     if (!F) { $("#view-start").innerHTML = ""; return; }
-    const srcBtns = (ids) => { ids = ids || []; if (!ids.length) return ""; if (ids.length === 1) return `<button type="button" class="link-btn" data-open-event="${esc(ids[0])}">source</button>`;
-      return `<span class="srcs">sources ${ids.map((id, i) => `<button type="button" class="link-btn" data-open-event="${esc(id)}" aria-label="source ${i + 1}">${i + 1}</button>`).join(" ")}</span>`; };
+    const ids = (list, cls) => (list || []).map((id) => `<button type="button" class="code${cls ? " " + cls : ""}" data-open-event="${esc(id)}" aria-label="Open record ${esc(id)}">${esc(id)}</button>`).join("");
+    const meta = (grade, contested, evs, cls) => `<div class="meta-row">${grade ? badge(grade) : ""}${contested ? '<span class="badge CONTESTED">Contested</span>' : ""}${ids(evs, cls)}</div>`;
     const qIndex = (id) => F.questions.findIndex((q) => q.id === id);
+    const arrow = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
+    const down = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';
     const C = F.chips;
-    const chips = C ? `<section class="chips-sec" aria-labelledby="chips-h"><h2 id="chips-h">${esc(C.title)}</h2>
-      <p class="lede">${esc(C.lede)}</p>
-      <div class="chip-groups">${C.groups.map((g) => `<div class="chip-group ${esc(g.scope)}"><h3>${esc(g.label)}</h3>
-        ${g.intro ? `<p>${esc(g.intro)}</p>` : ""}
-        <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p><div class="row">${badge(it.grade)}${it.contested ? ' <span class="pill contested">figures differ</span>' : ""} ${srcBtns(it.events)}</div></li>`).join("")}</ul></div>`).join("")}</div>
-      <p class="bridge">${esc(C.bridge)}</p></section>` : "";
-    $("#view-start").innerHTML = `<h1 class="headline">${esc(F.headline)}</h1>
-      <p class="lede">${esc(F.intro)}</p>
-      ${chips}
-      <h2>${esc(F.stakes_title || "Why it reaches you")}</h2>
-      <div class="stakes">${F.stakes.map((s) => { const qi = s.question ? qIndex(s.question) : -1; return `<div class="stake">${s.title ? `<h3>${esc(s.title)}</h3>` : ""}<p>${esc(s.text)}</p>
-        ${s.scope ? `<p class="scope-note">${esc(s.scope)}</p>` : ""}
-        ${s.note ? `<p class="stake-note">${esc(s.note)} ${srcBtns(s.note_events)}</p>` : ""}
-        <div class="row">${badge(s.grade)}${srcBtns(s.events)}${qi >= 0 ? ` <button type="button" class="link-btn" data-story-start="${qi}">Walk through it →</button>` : ""}</div></div>`; }).join("")}</div>
-      <h2>Start with a question</h2>
-      <div class="questions">${F.questions.map((q, qi) => `<button type="button" class="q-card" data-story-start="${qi}">
-        <span><span class="q-title">${esc(q.title)}</span><span class="q-meta">${q.steps.length} steps, each with its sources</span></span><span class="go" aria-hidden="true">Walk through →</span></button>`).join("")}</div>
-      <div class="explore"><a class="btn primary" href="#map" data-goto="map">Explore the full map</a><a class="btn" href="#contradictions" data-goto="contradictions">See where accounts disagree</a><a class="btn" href="#about" data-goto="about">How to read this</a></div>`;
+    const chips = C ? `<section id="s-chips" class="band" aria-labelledby="chips-h"><div class="wrap">
+      <div class="sec-head"><h2 id="chips-h">${esc(C.title)}</h2><p class="sec-lede">${esc(C.lede)}</p></div>
+      <div class="chip-panels">${C.groups.map((g) => { const dark = g.scope === "nvidia"; return `<div class="chip-panel ${dark ? "dark" : "general"}">
+        <div class="panel-head"><span class="tag ${dark ? "tag-nvidia" : "tag-general"}">${dark ? "Nvidia" : "Not Nvidia"}</span><h3>${esc(dark ? "The most powerful kind" : "Chips in general")}</h3>${g.intro ? `<p>${esc(g.intro)}</p>` : ""}</div>
+        <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p>${meta(it.grade, it.contested, it.events, dark ? "on-dark" : "")}</li>`).join("")}</ul></div>`; }).join("")}</div>
+      <div class="bridge"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg><p>${esc(C.bridge)}</p></div>
+    </div></section>` : "";
+    const callout = (c) => c ? `<div class="s-callout ${esc(c.kind)}"><p class="s-callout-label">${esc(c.label)}</p><p class="s-callout-text">${esc(c.text)}${c.events && c.events.length ? " " + ids(c.events, c.kind === "separate" ? "on-dark" : "") : ""}</p></div>` : "";
+    const stakes = `<section id="s-stakes" class="band panel-bg" aria-labelledby="stakes-h"><div class="wrap">
+      <h2 id="stakes-h">${esc(F.stakes_title || "How it reaches you")}</h2>
+      <div class="stake-grid">${F.stakes.map((s) => { const qi = s.question ? qIndex(s.question) : -1; return `<article class="stake${s.wide ? " wide" : ""}">
+        <h3>${esc(s.title)}</h3>
+        <p class="stake-lead">${esc(s.lead || s.text || "")}</p>
+        ${s.detail ? `<p class="stake-detail">${esc(s.detail)}</p>` : ""}
+        ${meta(s.grade, false, s.events)}
+        ${callout(s.callout)}
+        ${s.scope ? `<p class="scope"><span>Scope</span>${esc(s.scope)}</p>` : ""}
+        ${qi >= 0 ? `<button type="button" class="walk" data-story-start="${qi}">${esc(s.walk_label || "Walk through it")} ${arrow}</button>` : ""}
+      </article>`; }).join("")}</div>
+    </div></section>`;
+    const legend = [["DOC", "An official record: a court filing, a government document or a company report."], ["REP", "From news reporting. Worth knowing, but not the record itself."], ["INF", "Our own reasoning from the records. Always marked, never presented as fact."], ["SPEC", "Speculation. Kept only where it explains a gap, and always marked."]];
+    const grades = `<section id="s-grades" class="band" aria-labelledby="grades-h"><div class="wrap">
+      <div class="sec-head"><h2 id="grades-h">${esc(F.grades_title || "How solid is each line?")}</h2><p class="sec-lede">${esc(F.grades_intro || "")}</p></div>
+      <div class="grade-grid">${legend.map(([g, t]) => `<div>${badge(g)}<p>${esc(t)}</p></div>`).join("")}
+        <div><span class="badge CONTESTED">Contested</span><p>Sources give different figures or accounts. Both stay on the page, side by side.</p></div>
+        <div><span class="tag tag-general">Not Nvidia</span><p>About chips in general. It explains why chips matter, not what Nvidia did.</p></div></div>
+    </div></section>`;
+    const questions = `<section id="s-questions" class="band" aria-labelledby="q-h"><div class="wrap">
+      <div class="sec-head"><h2 id="q-h">Start with a question</h2><p class="sec-lede">${esc(F.questions_intro || "")}</p></div>
+      <ol class="q-list">${F.questions.map((q, qi) => `<li><button type="button" data-story-start="${qi}"><span class="q-num">${qi + 1}</span><span class="q-body"><span class="q-title">${esc(q.title)}</span><span class="q-first">${esc(q.steps[0] ? q.steps[0].text : "")}</span><span class="q-meta">${q.steps.length} steps, each with its sources</span></span><span class="q-go">${arrow}</span></button></li>`).join("")}</ol>
+    </div></section>`;
+    const unknowns = F.unknowns ? `<section class="band panel-bg" aria-labelledby="unk-h"><div class="wrap">
+      <div class="sec-head"><h2 id="unk-h">${esc(F.unknowns_title)}</h2><p class="sec-lede">${esc(F.unknowns_intro || "")}</p></div>
+      <div class="unk-grid">${F.unknowns.map((u) => `<div><h3>${esc(u.title)}</h3><p>${esc(u.text)}</p></div>`).join("")}</div>
+    </div></section>` : "";
+    const cta = `<section class="band cta"><div class="wrap cta-row"><div><h2>${esc(F.cta_title || "Want the whole picture?")}</h2><p class="sec-lede">${esc(F.cta_text || "")}</p></div>
+      <div class="btn-row"><a class="btn primary" href="#map" data-goto="map">Open the map</a><a class="btn" href="#timeline" data-goto="timeline">Timeline</a><a class="btn" href="#contradictions" data-goto="contradictions">Contradictions</a></div></div></section>`;
+    $("#view-start").innerHTML = `<section class="hero"><div class="wrap">
+      <h1 class="headline">${esc(F.headline)}</h1>
+      ${F.subhead ? `<p class="subhead">${esc(F.subhead)}</p>` : ""}
+      <div class="hero-row"><p class="lede">${esc(F.intro)}${F.intro_mark ? ` <strong class="mark">${esc(F.intro_mark)}</strong>` : ""}</p>
+      <div class="btn-row"><button type="button" class="btn primary" data-scroll="s-chips">What's a chip? ${down}</button><button type="button" class="btn" data-scroll="s-stakes">How it reaches you</button></div></div>
+    </div></section>${chips}${stakes}${grades}${questions}${unknowns}${cta}`;
   }
 
   function go(view, noRender) {
@@ -867,7 +896,7 @@
   $("#ac-search").addEventListener("input", () => renderActors());
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (state.view === "map") drawStrip(); }, 150); });
 
-  $("#foot").innerHTML = `Data generated ${esc(D.generated)} from the project's consolidated evidence layer. Every claim shows its grade and source; inference and speculation are marked. <a href="#about">Rules and withheld links</a>.`;
+  $("#foot").innerHTML = `<p class="foot-line">You decide what it means.</p>Data generated ${esc(D.generated)} from the project's consolidated evidence layer. Every claim shows its grade and source; inference and speculation are marked. <a href="#about">Rules and withheld links</a>.`;
   buildFilters();
   buildLegend();
   if (window.matchMedia("(max-width: 900px)").matches) $("#filters-wrap").open = false;

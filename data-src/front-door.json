@@ -1,37 +1,44 @@
 {
  "_note": "Hand-kept text for the Start page. Source of truth for wording is the 'Front door draft' doc; copy Stephanie's edits here, then run build/export_data.py. Every step names its grade and event ids; nodes/edges/cx say what to light up.",
- "headline": "Chips are in your car, your kid's game console, your power bill and the drones in today's wars. One company makes the most powerful kind, and it now sits at the center of fights over China, the President's money, and who gets to bend the rules.",
- "intro": "This site puts the records in one place: court filings, government documents, company reports and news reporting. Each item says how solid it is. Where accounts disagree, both sides are shown. You decide what it means.",
+ "headline": "Chips are in your car, your kid's game console, your power bill and the drones in today's wars.",
+ "intro": "This site puts the records in one place: court filings, government documents, company reports and news reporting. Each item says how solid it is. Where accounts disagree, both sides are shown.",
  "stakes_title": "How it reaches you",
  "stakes": [
   {
    "title": "Your retirement",
-   "text": "If you have a 401(k) or an index fund, you likely own Nvidia. It is about 7 cents of every dollar in an S&P 500 fund. In November its stock fell more than 25%.",
+   "lead": "If you have a 401(k) or an index fund, you likely own Nvidia. It is about 7 cents of every dollar in an S&P 500 fund. In November its stock fell more than 25%.",
    "grade": "REP",
    "events": [
     "S002",
     "S003",
     "S004"
    ],
-   "question": "president"
+   "question": "president",
+   "walk_label": "Walk through it: the President's stock"
   },
   {
    "title": "Your power bill",
-   "text": "AI runs in huge buildings full of these chips, called data centers, and they use a lot of electricity. In the power grid serving 13 states plus Washington DC, the grid's own watchdog said data centers caused 63% of one year's rise in what utilities pay to lock in enough power. DC customers of Pepco saw bills go up about $21 a month from June 2025.",
+   "lead": "AI runs in huge buildings full of these chips, called data centers, and they use a lot of electricity.",
+   "detail": "In the power grid serving 13 states plus Washington DC, the grid's own watchdog said data centers caused 63% of one year's rise in what utilities pay to lock in enough power. DC customers of Pepco saw bills go up about $21 a month from June 2025.",
    "grade": "REP",
    "events": [
     "S006",
     "S005"
    ],
-   "note": "Other side: a Columbia University review says power prices are rising for several reasons at once, not data centers alone.",
-   "note_events": [
-    "S007"
-   ],
+   "callout": {
+    "kind": "other",
+    "label": "Other side",
+    "text": "A Columbia University review says power prices are rising for several reasons at once, not data centers alone.",
+    "events": [
+     "S007"
+    ]
+   },
    "scope": "AI in general, not a claim about Nvidia's conduct."
   },
   {
    "title": "The war in Ukraine",
-   "text": "Ukraine's intelligence service has found small Nvidia computer boards inside Russian attack drones and a cruise missile. One drone strike killed three people at a gas station. Nvidia says it doesn't sell those boards in Russia and that they are easy to buy secondhand.",
+   "lead": "Ukraine's intelligence service has found small Nvidia computer boards inside Russian attack drones and a cruise missile.",
+   "detail": "One drone strike killed three people at a gas station. Nvidia says it doesn't sell those boards in Russia and that they are easy to buy secondhand.",
    "grade": "REP",
    "events": [
     "EU013",
@@ -39,28 +46,41 @@
     "EU015",
     "EU016"
    ],
-   "note": "Not the same story: these are hobby boards that sell for about $250 to $500, not the AI chips in the China case, and no source links the two."
+   "callout": {
+    "kind": "separate",
+    "label": "Not the same story",
+    "text": "These are hobby boards that sell for about $250 to $500, not the AI chips in the China case, and no source links the two."
+   }
   },
   {
    "title": "Fair rules",
-   "text": "The President owns Nvidia stock. He also decided Nvidia could sell chips to China if the government got a cut of the money. The White House says outside managers run his accounts.",
+   "lead": "The President owns Nvidia stock. He also decided Nvidia could sell chips to China if the government got a cut of the money.",
+   "detail": "The White House says outside managers run his accounts.",
    "grade": "DOC",
    "events": [
     "TR002",
     "E052",
     "E088"
    ],
-   "note": "A test that works for either party: would this bother you if the other side's president did it?",
-   "question": "president"
+   "callout": {
+    "kind": "test",
+    "label": "A test that works for either party",
+    "text": "Would this bother you if the other side's president did it?"
+   },
+   "question": "president",
+   "walk_label": "Walk through it: the President's stock"
   },
   {
    "title": "Why the US restricts these chips",
-   "text": "In the government's words, China uses them for \"advanced military systems including weapons of mass destruction\" and to \"monitor, track, and surveil\" its citizens. That's the stated reason, not a finding.",
+   "lead": "In the government's words, China uses them for \"advanced military systems including weapons of mass destruction\" and to \"monitor, track, and surveil\" its citizens.",
+   "detail": "That's the stated reason, not a finding.",
    "grade": "DOC",
    "events": [
     "S001"
    ],
-   "question": "chips"
+   "question": "chips",
+   "walk_label": "Walk through it: how restricted chips reached China",
+   "wide": true
   }
  ],
  "questions": [
@@ -490,5 +510,28 @@
    }
   ],
   "bridge": "Chips touch all of this. The rest of this site is about one company at the center of the most powerful kind, and the rules around it."
- }
+ },
+ "subhead": "One company makes the most powerful kind, and it now sits at the center of fights over China, the President's money, and who gets to bend the rules.",
+ "intro_mark": "You decide what it means.",
+ "grades_title": "How solid is each line?",
+ "grades_intro": "Every item is labeled, and the code beside it leads to the record. Tap any code to check it yourself.",
+ "questions_intro": "Each one lights up the people and connections on the map, step by step, and ends with what isn't known.",
+ "unknowns_title": "What the records don't show",
+ "unknowns_intro": "Where the records stop, this site stops. It won't make up a link.",
+ "unknowns": [
+  {
+   "title": "Gas, groceries, immigration, jobs",
+   "text": "No sourced link from this story to any of them. The power bill is the closest real link to a monthly cost."
+  },
+  {
+   "title": "Iran's own weapons",
+   "text": "Nothing shows Nvidia parts in weapons Iran used against Israel, the US or the Gulf."
+  },
+  {
+   "title": "The AI chips and the battlefield",
+   "text": "No source traces the AI chips that reached China into weapons used in Ukraine or the Middle East."
+  }
+ ],
+ "cta_title": "Want the whole picture?",
+ "cta_text": "Who dealt with whom, when, and how we know. Every claim carries its evidence grade and source."
 }
