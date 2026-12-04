@@ -644,6 +644,23 @@
   "origin": "gap-closure"
  },
  {
+  "id": "CX-NEW-27",
+  "topic": "How many Nvidia trades has Trump made? (three counts, different scopes)",
+  "sides": [
+   "CNBC: at least 103 trades since Jan 2025 (TR007) [REP]",
+   "NYT: at least 80 purchases, up to $80.5M, since Jan 2025 (TR020) [REP]",
+   "GovGreed parse: 56 transactions Jan 2025-Jun 2026, ~$39.5M midpoint (TR024) [REP]"
+  ],
+  "related": [
+   "TR007",
+   "TR020",
+   "TR024"
+  ],
+  "status": "open: different scopes and methods; never add",
+  "status_kind": "open",
+  "origin": "trump"
+ },
+ {
   "id": "CX-H-01",
   "topic": "Basis of June 2025 Singapore reporting change",
   "sides": [
@@ -986,5 +1003,65 @@
   "status": "open",
   "status_kind": "open",
   "origin": "teter"
+ },
+ {
+  "id": "CX-HK-01",
+  "topic": "Nvidia's desktop GPU share",
+  "sides": [
+   "PCWorld headline: 94% (Q4 2025) [REP]",
+   "PCWorld body: 'over 90 percent'; Tom's: ~90% (Q2 2026) [REP]",
+   "Different quarters; JPR original not read"
+  ],
+  "related": [
+   "HK003"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hooks"
+ },
+ {
+  "id": "CX-HK-02",
+  "topic": "Scope of GUR's ~60% US-parts figure",
+  "sides": [
+   "Türkiye Today lead: share of 'foreign components' [REP]",
+   "GUR quote in same article: 'all components', by US-headquartered firms [REP]",
+   "Headline says 'US-made', which neither quote says"
+  ],
+  "related": [
+   "HK012"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hooks"
+ },
+ {
+  "id": "CX-HK-03",
+  "topic": "Date of Ukraine's Shahed MS001 / Jetson report",
+  "sides": [
+   "EU013: 2025-06-17",
+   "UNITED24: analysis given Jun 24 2025",
+   "Ukrainska Pravda: Jun 27 2025 (publication date)"
+  ],
+  "related": [
+   "EU013"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hooks"
+ },
+ {
+  "id": "CX-HK-04",
+  "topic": "China's share of Russia's restricted-tech imports",
+  "sides": [
+   "Carnegie: ~90% of G7 high-priority list goods, 2023 [REP]",
+   "Moscow Times/Bloomberg: ~90% of 'sanctioned tech' (May 1 2026; lead said Aug 4) [REP, not read in full]",
+   "Different baskets and years; do not merge"
+  ],
+  "related": [
+   "HK014"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hooks"
  }
 ]

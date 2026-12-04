@@ -171,3 +171,80 @@ CNBC,market,media,
 Public Citizen,market,NGO,
 Strider Technologies,market,company,Research firm.
 Tesari,market,company,Research firm.
+Argonne National Laboratory,washington,company,
+US Bureau of Labor Statistics,washington,company,
+US Department of Energy,washington,company,
+US Energy Information Administration,washington,company,
+US Treasury,washington,company,
+US intelligence,washington,company,
+US-China Economic and Security Review Commission,washington,company,
+Donald Trump Jr.,washington,person,
+Eric Trump,washington,person,
+Freedom 250,washington,company,
+Pro-Trump political nonprofit (unnamed),washington,company,Recipient unnamed in reporting
+Analog Devices,market,company,
+Atlantic Council,market,company,
+BYD,market,company,
+Carnegie Endowment,market,company,
+Columbia Center on Global Energy Policy,market,company,
+Federal Reserve Bank of Chicago,market,company,
+Geely,market,company,
+Hemisphere GNSS,market,company,
+Infineon,market,company,
+Jamestown Foundation,market,company,
+Jon Peddie Research,market,company,
+Mercedes-Benz,market,company,
+Micron,market,company,
+Microsoft,market,company,
+Monitoring Analytics,market,company,
+NXP USA,market,company,
+Nintendo,market,company,
+Onsemi,market,company,
+PJM Interconnection,market,company,
+Polestar,market,company,
+Roland Berger,market,company,
+TSMC,market,company,
+Texas Instruments,market,company,
+Toyota,market,company,
+Volvo Cars,market,company,
+Xiaomi,market,company,
+Xilinx,market,company,
+automakers,market,company,Car industry in general (2021 chip shortage)
+Larry Ellison,market,person,
+David Ellison,market,person,
+Silver Lake,market,company,
+Egon Durban,market,person,
+Kenneth Glueck,market,person,
+Paramount Global,market,company,
+Skydance,market,company,
+TikTok USDS,market,company,New US TikTok company
+American Bitcoin,market,company,
+Hut 8,market,company,
+Chinese Academy of Sciences,china_org,company,
+Chongqing University,china_org,company,
+Hubei Earthquake Administration,china_org,company,
+Shandong Artificial Intelligence Institute,china_org,company,
+China,beijing,company,"Chinese state, in general"
+Ministry of Industry and Information Technology,beijing,company,
+People's Liberation Army,beijing,company,
+Aolani Cloud,intermediaries,company,
+Shandong Chengxiang Electronic Technology,intermediaries,company,
+Armory Alliance,intermediaries,company,Belarus; US Treasury sanctions (Iran drones)
+Elite Energy FZCO,intermediaries,company,Dubai; US Treasury sanctions (Iran drones)
+HK Hesin Industry,intermediaries,company,
+Hitex Insulation Ningbo,intermediaries,company,
+Mustad Ltd,intermediaries,company,
+Pishgam Electronic Safeh,intermediaries,company,Iran; US Treasury sanctions
+Yushita Shanghai International Trade,intermediaries,company,
+MGX,foreign_gov,company,Abu Dhabi state-linked investment fund
+Affinity Partners,intermediaries,company,Jared Kushner's investment firm
+CREW,litigants,body,Citizens for Responsibility and Ethics in Washington
+Crusoe,market,company,
+G42,foreign_gov,company,Abu Dhabi AI company
+House Oversight,washington,body,
+Humain,foreign_gov,company,Saudi AI company backed by the Saudi PIF
+Jared Kushner,washington,person,Trump's son-in-law; special envoy
+Melania Trump,washington,person,
+Mubadala,foreign_gov,company,Abu Dhabi state fund
+Reflection AI,market,company,
+Saudi PIF,foreign_gov,body,Saudi Arabia's Public Investment Fund

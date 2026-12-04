@@ -248,7 +248,7 @@
   "url": "https://www.michiganpublic.org/transportation-infrastructure/2021-12-30/used-car-prices-skyrocket-in-2021-due-to-new-car-shortage ; https://www.axios.com/2022/01/13/inflation-used-car-prices-surge ; https://csmonitor.com/Business/2021/0623/Why-used-cars-are-suddenly-costing-more-than-when-they-were-new",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -389,7 +389,7 @@
   "url": "https://www.chicagofed.org/publications/chicago-fed-letter/2022/473",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -455,7 +455,7 @@
   "url": "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -645,7 +645,7 @@
   "url": "https://business-humanrights.org/en/latest-news/ukraine-single-iranian-attack-drone-found-to-contain-parts-from-more-than-dozen-us-companies-recent-investigation-shows-incl-cos-comments ; https://euromaidanpress.com/2023/01/04/ukraine-finds-components-from-at-least-13-us-companies-in-a-single-iranian-drone/",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -966,7 +966,7 @@
   "url": "https://www.axios.com/2023/10/18/percentage-americans-own-stock-market-investing",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -1452,7 +1452,7 @@
   "url": "https://www.theglobeandmail.com/business/international-business/article-chinas-military-and-government-acquire-nvidia-chips-despite-us-ban/ ; https://www.bloomberg.com/news/articles/2024-01-14/chinese-government-bought-nvidia-chips-despite-us-ban-reuters",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -1496,7 +1496,7 @@
   "url": "https://scmp.com/tech/tech-war/article/3260021/tech-war-china-acquired-us-restricted-nvidia-ai-chips-super-micro-dell-and-gigabyte-technology",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -1533,7 +1533,7 @@
   "url": "https://www.pbs.org/newshour/world/u-s-intelligence-shows-china-is-surging-equipment-sales-to-russia-to-help-war-effort-in-ukraine-ap-says ; https://carnegieendowment.org/russia-eurasia/politika/2024/05/behind-the-scenes-chinas-increasing-role-in-russias-defense-industry",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -1570,7 +1570,7 @@
   "url": "https://carnegieendowment.org/russia-eurasia/politika/2024/05/behind-the-scenes-chinas-increasing-role-in-russias-defense-industry ; https://www.themoscowtimes.com/2026/08/04/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -2165,6 +2165,43 @@
   "note": "[gap #4] Strongest physical-in-China evidence found, but it is unread Bloomberg via Wikipedia. Do NOT draw a Megaspeed edge from this. Check whether 'Shanghai Longteng' and 'Century Longteng' (E002) are the same entity before merging nodes."
  },
  {
+  "id": "TR024",
+  "date": "2025-01-02",
+  "precision": "approx",
+  "thread": "HUANG_political",
+  "type": "reporting/revelation",
+  "title": "GovGreed parse: 56 Nvidia transactions Jan 2025-Jun 2026, ~$39.5M midpoint",
+  "desc": "Deterministic parse of 278e and 278-Ts; bracket midpoints. A fourth count alongside CNBC (103 trades/$27M-$97.5M) and NYT (80 purchases/up to $80.5M). Different methods and windows; do not sum or reconcile.",
+  "actors": [
+   "Donald Trump",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Donald Trump",
+   "Nvidia"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "source": "GovGreed",
+  "url": "https://www.govgreed.com/data/trump-stock-trades",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [
+   "TR007",
+   "TR020"
+  ],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "Contested count (CX-NEW-27). Never sum with TR007 or TR020.",
+  "note": ""
+ },
+ {
   "id": "E026",
   "date": "2025-01-15",
   "precision": "day",
@@ -2500,7 +2537,7 @@
   "url": "https://blogs.nvidia.com/blog/nintendo-switch-2/ ; https://www.tomshardware.com/video-games/nintendo/nvidia-confirms-nintendo-switch-2-socs-ai-ray-tracing-features-keeps-real-specs-to-itself-for-now",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -3371,7 +3408,7 @@
   "url": "https://ieefa.org/resources/projected-data-center-growth-spurs-pjm-capacity-prices-factor-10",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -3973,7 +4010,7 @@
   ],
   "amount": {
    "usd_billions": 100.0,
-   "kind": null
+   "kind": "intended investment (letter of intent, up to); never sum"
   },
   "grade": "DOC",
   "contested": false,
@@ -3981,7 +4018,7 @@
   "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems ; https://developer.nvidia.com/blog/new-video-what-runs-chatgpt/",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -4271,7 +4308,7 @@
   "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/ ; https://axios.com/2025/10/17/nvidia-tsmc-blackwell-wafer-arizona ; https://tomshardware.com/tech-industry/semiconductors/nvidia-and-tsmc-produce-the-first-blackwell-wafer-made-in-the-u-s-chips-still-need-to-be-shipped-back-to-taiwan-to-complete-the-final-product",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -4341,7 +4378,7 @@
   "url": "https://www.energy.gov/articles/energy-department-announces-new-partnership-nvidia-and-oracle-build-largest-doe-ai",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -4617,6 +4654,48 @@
   "status": "dossier",
   "superseded_by": "",
   "flag": "",
+  "note": ""
+ },
+ {
+  "id": "TR021",
+  "date": "2025-11-19",
+  "precision": "day",
+  "thread": "CROSS",
+  "type": "license/deal",
+  "title": "Commerce approves G42 and Humain to buy up to 35,000 Nvidia GB300s each",
+  "desc": "'Both companies are receiving approvals to purchase the equivalent of up to 35,000 Nvidia Blackwell chips (GB300s)', conditioned on security and reporting requirements. Humain is PIF-backed; G42 is Abu Dhabi state-linked. Same day Humain said it plans to buy 600,000 Nvidia chips.",
+  "actors": [
+   "Commerce/BIS",
+   "G42",
+   "Humain",
+   "Nvidia",
+   "Saudi PIF"
+  ],
+  "actors_as_written": [
+   "Commerce",
+   "G42",
+   "Humain",
+   "Nvidia",
+   "Saudi PIF"
+  ],
+  "themes": [
+   "export_control_rules"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "Commerce statement as quoted by Reuters",
+  "url": "https://finance.yahoo.com/news/us-authorizes-export-advanced-american-231612038.html",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [
+   "TR022"
+  ],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "Basis for the Kushner/Affinity two-hop lead only; no Kushner -> Nvidia edge.",
   "note": ""
  },
  {
@@ -5216,6 +5295,74 @@
   "status": "active",
   "superseded_by": "",
   "flag": "Canonical holdings row: four press readings of one unread 278e, side by side. Absorbs N021 (per the editor, Dec 4): ABC figure published Nov 24 2026 (abcnews.com story id 138393684).",
+  "note": ""
+ },
+ {
+  "id": "TR015",
+  "date": "2025-12-31",
+  "precision": "approx",
+  "thread": "HUANG_political",
+  "type": "disclosure/filing",
+  "title": "278e: two Nvidia lines in first 23 pages total $1.5M-$6M",
+  "desc": "Annual OGE 278e (received Jun 29 2026, covers 2025), Part 6: Investment Account #1 NVIDIA CORP $1,000,001-$5,000,000 (capital gains $2,501-$5,000); Account #2 NVIDIA CORP $500,001-$1,000,000. Only ~23 of 847 pages read; neither line marked spouse or dependent child. Press figures of $12M+ (TR008) must rest on lines not yet read. Don't treat this as the total.",
+  "actors": [
+   "Donald Trump",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Donald Trump",
+   "Nvidia"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": true,
+  "source": "OGE 278e annual 2026 (CREW copy)",
+  "url": "https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [
+   "TR008"
+  ],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "TR017",
+  "date": "2025-12-31",
+  "precision": "approx",
+  "thread": "HUANG_political",
+  "type": "disclosure/filing",
+  "title": "Melania's disclosed assets show no Nvidia",
+  "desc": "278e Part 5 (spouse): Melania LLC (inactive), 721 33H LLC, MKT World LLC (film 'Melania' $10.71M, NFTs $6.01M, Skyhorse $521K net proceeds), MBWT LLC (Ljubljana real estate). No Nvidia line marked spouse in pages read. No Barron assets found.",
+  "actors": [
+   "Melania Trump"
+  ],
+  "actors_as_written": [
+   "Melania Trump"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "OGE 278e annual 2026 (CREW copy)",
+  "url": "https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
   "note": ""
  },
  {
@@ -6174,7 +6321,7 @@
   "url": "https://www.uscc.gov/sites/default/files/2026-03/China-Iran_Fact_Sheet_A_Short_Primer_on_the_Relationship.pdf ; https://www.uscc.gov/research/enabling-iran-timeline-chinas-role-during-and-after-operation-epic-fury",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -6451,6 +6598,49 @@
   "note": ""
  },
  {
+  "id": "TR022",
+  "date": "2026-03-19",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "testimony/hearing",
+  "title": "Garcia and Wyden letter: Kushner seeking $5B more for Affinity while envoy",
+  "desc": "Letter to Affinity Partners: ~$157M fees 2021-24 incl. $87M from Saudi government; >$60M est. 2025 incl. $39M Saudi; LPs named: PIF ($2B), QIA, ADIA, ADIC, Emirates Investment Authority, Mubadala. No mention of AI, chips or Nvidia.",
+  "actors": [
+   "Jared Kushner",
+   "Affinity Partners",
+   "Saudi PIF",
+   "Mubadala",
+   "House Oversight",
+   "Senate Finance"
+  ],
+  "actors_as_written": [
+   "Jared Kushner",
+   "Affinity Partners",
+   "Saudi PIF",
+   "Mubadala",
+   "House Oversight",
+   "Senate Finance"
+  ],
+  "themes": [
+   "congressional_oversight",
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "Garcia-Wyden letter",
+  "url": "https://oversightdemocrats.house.gov/imo/media/doc/2026-03-19garciawydenlettertoaffinitypartnersrekushnerfundraisingfinal.pdf",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "E121",
   "date": "2026-03-20",
   "precision": "day",
@@ -6693,7 +6883,7 @@
   "url": "https://jamestown.org/prc-supply-chain-ecosystem-behind-irans-drone-campaign/ ; https://www.atlanticcouncil.org/dispatches/from-drones-to-rocket-fuel-china-and-russia-are-helping-iran-through-supply-chains/",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -6815,7 +7005,7 @@
   "url": "https://www.turkiyetoday.com/world/60-of-russian-iranian-drone-parts-are-us-made-says-ukrainian-intelligence-3218207 ; https://dronexl.co/2026/03/02/ukraine-gur-russian-drones-foreign-parts/",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -6962,6 +7152,46 @@
   "note": ""
  },
  {
+  "id": "TR019",
+  "date": "2026-05-01",
+  "precision": "month",
+  "thread": "HUANG_political",
+  "type": "license/deal",
+  "title": "Hut 8 Texas data center built around Nvidia design; Nvidia 'expected to lease'",
+  "desc": "Hut 8 (majority owner of American Bitcoin, where Eric Trump is chief strategy officer and Eric and Don Jr. are investors) announced a 15-year, 352MW lease, $9.8B base term, at Beacon Point near Corpus Christi; counterparty unnamed. FT: Nvidia will lease much of it; others say 'expected to'. No contract with Nvidia cited.",
+  "actors": [
+   "Eric Trump",
+   "Donald Trump Jr.",
+   "Hut 8",
+   "American Bitcoin",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Eric Trump",
+   "Donald Trump Jr.",
+   "Hut 8",
+   "American Bitcoin",
+   "Nvidia"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "source": "NYT/FT via Star-Advertiser; IBTimes",
+  "url": "https://www.staradvertiser.com/2026/11/30/breaking-news/trump-familys-nvidia-ties-draw-questions-and-criticism/",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "Nvidia as tenant is unconfirmed (counterparty unnamed); draw dashed.",
+  "note": ""
+ },
+ {
   "id": "HK016",
   "date": "2026-05-08",
   "precision": "day",
@@ -7001,7 +7231,7 @@
   "url": "https://www.thestar.com.my/news/world/2026/05/09/us-imposes-sanctions-on-companies-it-accuses-of-aiding-iran039s-weapons-sector",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -7106,7 +7336,7 @@
   "url": "https://www.utilitydive.com/news/data-centers-electricity-residential-rates-eia/820342/",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -7419,7 +7649,7 @@
   "url": "https://www.energypolicy.columbia.edu/publications/the-effects-of-load-growth-on-electricity-prices-in-the-united-states-a-literature-review/",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -7488,6 +7718,40 @@
   "url": "https://fortune.com/2026/06/25/larry-ellison-donald-trump-45-million-donation-stargate-tiktok-paramount/",
   "origin": "proposed",
   "source_thread": "teter",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "TR016",
+  "date": "2026-06-29",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "disclosure/filing",
+  "title": "278e notes late fees for trades missing from 278-Ts",
+  "desc": "Filing comment: 'The filer paid late filing fees related to transactions not previously reported on 278-Ts.' Also a 45-day extension for the annual report. Supports the late-filing flag on the September 278-T.",
+  "actors": [
+   "Donald Trump",
+   "OGE"
+  ],
+  "actors_as_written": [
+   "Donald Trump",
+   "OGE"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "OGE 278e annual 2026 (CREW copy)",
+  "url": "https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf",
+  "origin": "proposed",
+  "source_thread": "trump",
   "proposal_type": "new",
   "modifies": "",
   "related": [],
@@ -8512,6 +8776,48 @@
   "note": ""
  },
  {
+  "id": "TR018",
+  "date": "2026-09-01",
+  "precision": "month",
+  "thread": "HUANG_political",
+  "type": "reporting/revelation",
+  "title": "1789 Capital co-invests with Nvidia in five AI companies",
+  "desc": "Skild AI, Reflection AI, Crusoe, Ayar Labs, SpaceX. Donald Trump Jr. is a partner who benefits from firm earnings; reportedly not on the investment committee. 1789: 'overlap among these investments is expected.' No stake sizes. Co-investment, not Nvidia shares.",
+  "actors": [
+   "Donald Trump Jr.",
+   "1789 Capital",
+   "Nvidia",
+   "Crusoe",
+   "Reflection AI"
+  ],
+  "actors_as_written": [
+   "Donald Trump Jr.",
+   "1789 Capital",
+   "Nvidia",
+   "Crusoe",
+   "Reflection AI"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "NYT Nov 30 2026 via Star-Advertiser",
+  "url": "https://www.staradvertiser.com/2026/11/30/breaking-news/trump-familys-nvidia-ties-draw-questions-and-criticism/",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [
+   "E144"
+  ],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "Shared portfolio companies, not ownership of each other.",
+  "note": ""
+ },
+ {
   "id": "E155",
   "date": "2026-09-02",
   "precision": "day",
@@ -8571,7 +8877,7 @@
   "url": "https://www.tomshardware.com/pc-components/gpus/desktop-graphics-card-shipments-hit-four-year-high-of-12-5-million-despite-increasing-prices-nvidia-takes-90-percent-share-as-gamers-rush-to-beat-looming-price-spikes ; https://www.pcworld.com/article/3079686/nvidia-dominates-pc-graphics-cards-eating-94-of-the-market.html",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -9147,6 +9453,42 @@
   "note": ""
  },
  {
+  "id": "TR023",
+  "date": "2026-10-14",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "legal_action",
+  "title": "CREW v. Kushner: envoy has filed no financial disclosure",
+  "desc": "D.D.C. No. 1:26-cv-03580. Alleges Kushner is a federal officer acting as envoy 'without having filed a single financial disclosure'; Affinity has >$6B AUM, ~99% foreign. Nvidia, chips, Humain, G42 not mentioned in pages read.",
+  "actors": [
+   "CREW",
+   "Jared Kushner",
+   "Affinity Partners"
+  ],
+  "actors_as_written": [
+   "CREW",
+   "Jared Kushner",
+   "Affinity Partners"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "CREW complaint",
+  "url": "https://www.justsecurity.org/wp-content/uploads/2026/10/CREW-v.-Kushner-Complaint.pdf",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "EU011",
   "date": "2026-10-21",
   "precision": "day",
@@ -9527,7 +9869,7 @@
   "url": "https://www.fool.com/investing/2026/11/05/these-6-stocks-make-up-a-big-share-of-the-sp-500/",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -10935,7 +11277,7 @@
   "url": "https://en.ilsole24ore.com/art/nvidia-is-featured-in-cars-from-mercedes-volvo-and-toyota-as-well-as-chinese-brands-such-as-geely-xiaomi-and-byd-AJ0sU6FC ; https://blogs.nvidia.com/blog/drive-av-software-mercedes-benz-cla/ ; https://investor.nvidia.com/news/press-release-details/2025/Toyota-Aurora-and-Continental-Join-Growing-List-of-NVIDIA-Partners-Rolling-Out-Next-Generation-Highly-Automated-and-Autonomous-Vehicle-Fleets/",
   "origin": "proposed",
   "source_thread": "hooks",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -13580,6 +13922,45 @@
   "note": "[gap #5] Gives no reason for the H200 halt. Precedes E258, which is the Dec 3 testimony version."
  },
  {
+  "id": "TR020",
+  "date": "2026-11-30",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "reporting/revelation",
+  "title": "NYT: at least 80 Trump Nvidia purchases worth up to $80.5M since Jan 2025",
+  "desc": "Purchase value only, not holdings; also a CoreWeave stock and debt position (Nvidia is a large CoreWeave holder). No family member other than the President reported as holding Nvidia shares directly. Not comparable with CNBC's 103 trades/$97.5M (buys+sells, TR007).",
+  "actors": [
+   "Donald Trump",
+   "Nvidia",
+   "CoreWeave"
+  ],
+  "actors_as_written": [
+   "Donald Trump",
+   "Nvidia",
+   "CoreWeave"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "NYT Nov 30 2026 via Star-Advertiser",
+  "url": "https://www.staradvertiser.com/2026/11/30/breaking-news/trump-familys-nvidia-ties-draw-questions-and-criticism/",
+  "origin": "proposed",
+  "source_thread": "trump",
+  "proposal_type": "new",
+  "modifies": "",
+  "related": [
+   "TR007",
+   "TR024"
+  ],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "Third trade count; kept beside TR007 and TR024 (CX-NEW-27). Never sum counts or values.",
+  "note": ""
+ },
+ {
   "id": "E239",
   "date": "2026-12-01",
   "precision": "day",
@@ -15776,7 +16157,7 @@
   "url": "https://wisevoter.com/world/us/2026/12/03/nvidia-shares-fall-november-sell-off-index-funds",
   "origin": "proposed",
   "source_thread": "stakes",
-  "proposal_type": "",
+  "proposal_type": "new",
   "modifies": "",
   "related": [],
   "status": "active",

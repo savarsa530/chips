@@ -145,7 +145,7 @@ for r in read_csv(os.path.join(CONS, "proposed-events-combined.csv")):
         events[ev["id"]] = ev
 
 # extra thread folders not yet in the consolidated layer (read-only)
-for extra in ("stakes/proposed-events.csv", "hooks/proposed-events.csv"):
+for extra in ():  # every thread folder now flows through consolidated/
     ep = os.path.join(ROOT, extra)
     if os.path.exists(ep):
         for r in read_csv(ep):
@@ -404,6 +404,13 @@ if os.path.exists(fp):
             for i in stp.get("cx", []):
                 if i not in cx_ids: warn(f"front door {q['id']}: unknown contradiction {i}")
 
+# Trump family business ties: a reference table, tracked even where there is no Nvidia link.
+# Never drawn as map lines from here (the drawable family edges come from trump/proposed-edges.csv).
+family = []
+_fp = os.path.join(ROOT, "trump/family-entities.csv")
+if os.path.exists(_fp):
+    for r in read_csv(_fp):
+        family.append({k: (r.get(k) or "").strip() for k in ("entity", "family_member", "role", "sector", "nvidia_link", "nvidia_link_type", "federal_action_reported", "confidence", "source", "source_url", "notes")})
 ev_list = sorted(events.values(), key=lambda e: (e["date"], e["id"]))
 dates = [e["date"] for e in ev_list if e["date"]]
 groups = [
@@ -423,6 +430,7 @@ data = {
     "generated": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC"),
     "date_range": [min(dates), max(dates)],
     "grades": GRADES, "groups": groups, "themes": themes,
+    "family": family,
     "nodes": list(nodes.values()), "edges": edges, "excluded_edges": excluded, "unproven": unproven,
     "coevents": coevents, "events": ev_list, "contradictions": cx,
     "do_not_draw": dnd_out, "glossary": glossary, "front": front,
@@ -465,7 +473,7 @@ with open(os.path.join(OUT, "data.js"), "w", encoding="utf-8") as f:
     f.write("window.NV_DATA = ")
     json.dump(data, f, ensure_ascii=False, separators=(",", ":"))
     f.write(";\n")
-for key in ("nodes", "edges", "excluded_edges", "unproven", "events", "contradictions", "do_not_draw", "coevents", "themes"):
+for key in ("nodes", "edges", "excluded_edges", "unproven", "events", "contradictions", "do_not_draw", "coevents", "themes", "family"):
     with open(os.path.join(OUT, f"{key.replace('_', '-')}.json"), "w", encoding="utf-8") as f:
         json.dump(data[key], f, ensure_ascii=False, indent=1)
 with open(os.path.join(OUT, "build-report.json"), "w", encoding="utf-8") as f:
