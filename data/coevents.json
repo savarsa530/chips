@@ -1,9 +1,31 @@
 [
  {
   "a": "1789 Capital",
+  "b": "Crusoe",
+  "events": [
+   "TR018"
+  ]
+ },
+ {
+  "a": "1789 Capital",
+  "b": "Donald Trump Jr.",
+  "events": [
+   "TR018"
+  ]
+ },
+ {
+  "a": "1789 Capital",
   "b": "Nvidia",
   "events": [
-   "E144"
+   "E144",
+   "TR018"
+  ]
+ },
+ {
+  "a": "1789 Capital",
+  "b": "Reflection AI",
+  "events": [
+   "TR018"
   ]
  },
  {
@@ -38,6 +60,49 @@
    "E088",
    "E100",
    "E102"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "CREW",
+  "events": [
+   "TR023"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "House Oversight",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "Jared Kushner",
+  "events": [
+   "TR022",
+   "TR023"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "Mubadala",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "Saudi PIF",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Affinity Partners",
+  "b": "Senate Finance",
+  "events": [
+   "TR022"
   ]
  },
  {
@@ -469,6 +534,34 @@
   ]
  },
  {
+  "a": "American Bitcoin",
+  "b": "Donald Trump Jr.",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "American Bitcoin",
+  "b": "Eric Trump",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "American Bitcoin",
+  "b": "Hut 8",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "American Bitcoin",
+  "b": "Nvidia",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
   "a": "Andy Kim",
   "b": "ByteDance",
   "events": [
@@ -801,6 +894,13 @@
   "b": "Tesari",
   "events": [
    "TT030"
+  ]
+ },
+ {
+  "a": "CREW",
+  "b": "Jared Kushner",
+  "events": [
+   "TR023"
   ]
  },
  {
@@ -1147,6 +1247,13 @@
  },
  {
   "a": "Commerce/BIS",
+  "b": "G42",
+  "events": [
+   "TR021"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
   "b": "Harbin Institute of Technology",
   "events": [
    "EU007"
@@ -1167,6 +1274,13 @@
    "E037",
    "E066",
    "E086"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Humain",
+  "events": [
+   "TR021"
   ]
  },
  {
@@ -1257,7 +1371,15 @@
    "P005",
    "TT008",
    "H003",
+   "TR021",
    "TT011"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Saudi PIF",
+  "events": [
+   "TR021"
   ]
  },
  {
@@ -1369,6 +1491,13 @@
  },
  {
   "a": "CoreWeave",
+  "b": "Donald Trump",
+  "events": [
+   "TR020"
+  ]
+ },
+ {
+  "a": "CoreWeave",
   "b": "IREN",
   "events": [
    "E161"
@@ -1394,7 +1523,29 @@
   "events": [
    "E005",
    "E069",
-   "E107"
+   "E107",
+   "TR020"
+  ]
+ },
+ {
+  "a": "Crusoe",
+  "b": "Donald Trump Jr.",
+  "events": [
+   "TR018"
+  ]
+ },
+ {
+  "a": "Crusoe",
+  "b": "Nvidia",
+  "events": [
+   "TR018"
+  ]
+ },
+ {
+  "a": "Crusoe",
+  "b": "Reflection AI",
+  "events": [
+   "TR018"
   ]
  },
  {
@@ -1748,6 +1899,13 @@
  },
  {
   "a": "Donald Trump",
+  "b": "OGE",
+  "events": [
+   "TR016"
+  ]
+ },
+ {
+  "a": "Donald Trump",
   "b": "Paramount Global",
   "events": [
    "TT051",
@@ -1795,6 +1953,35 @@
   "b": "Todd Blanche",
   "events": [
    "E223"
+  ]
+ },
+ {
+  "a": "Donald Trump Jr.",
+  "b": "Eric Trump",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "Donald Trump Jr.",
+  "b": "Hut 8",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "Donald Trump Jr.",
+  "b": "Nvidia",
+  "events": [
+   "TR019",
+   "TR018"
+  ]
+ },
+ {
+  "a": "Donald Trump Jr.",
+  "b": "Reflection AI",
+  "events": [
+   "TR018"
   ]
  },
  {
@@ -1905,6 +2092,20 @@
   ]
  },
  {
+  "a": "Eric Trump",
+  "b": "Hut 8",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
+  "a": "Eric Trump",
+  "b": "Nvidia",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
   "a": "Flor Angela Vanegas",
   "b": "Jensen Huang",
   "events": [
@@ -1951,6 +2152,27 @@
   "b": "Oracle",
   "events": [
    "TT053"
+  ]
+ },
+ {
+  "a": "G42",
+  "b": "Humain",
+  "events": [
+   "TR021"
+  ]
+ },
+ {
+  "a": "G42",
+  "b": "Nvidia",
+  "events": [
+   "TR021"
+  ]
+ },
+ {
+  "a": "G42",
+  "b": "Saudi PIF",
+  "events": [
+   "TR021"
   ]
  },
  {
@@ -2131,6 +2353,34 @@
   ]
  },
  {
+  "a": "House Oversight",
+  "b": "Jared Kushner",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "House Oversight",
+  "b": "Mubadala",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "House Oversight",
+  "b": "Saudi PIF",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "House Oversight",
+  "b": "Senate Finance",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
   "a": "House Ways and Means",
   "b": "Howard Lutnick",
   "events": [
@@ -2268,6 +2518,27 @@
   ]
  },
  {
+  "a": "Humain",
+  "b": "Nvidia",
+  "events": [
+   "TR021"
+  ]
+ },
+ {
+  "a": "Humain",
+  "b": "Saudi PIF",
+  "events": [
+   "TR021"
+  ]
+ },
+ {
+  "a": "Hut 8",
+  "b": "Nvidia",
+  "events": [
+   "TR019"
+  ]
+ },
+ {
   "a": "IREN",
   "b": "Jensen Huang",
   "events": [
@@ -2360,6 +2631,27 @@
   "b": "John Rizzo",
   "events": [
    "H017"
+  ]
+ },
+ {
+  "a": "Jared Kushner",
+  "b": "Mubadala",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Jared Kushner",
+  "b": "Saudi PIF",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Jared Kushner",
+  "b": "Senate Finance",
+  "events": [
+   "TR022"
   ]
  },
  {
@@ -3059,6 +3351,20 @@
   ]
  },
  {
+  "a": "Mubadala",
+  "b": "Saudi PIF",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
+  "a": "Mubadala",
+  "b": "Senate Finance",
+  "events": [
+   "TR022"
+  ]
+ },
+ {
   "a": "Northwestern Polytechnical University",
   "b": "Shaanxi Bosuan Network Technology",
   "events": [
@@ -3130,6 +3436,13 @@
  },
  {
   "a": "Nvidia",
+  "b": "Reflection AI",
+  "events": [
+   "TR018"
+  ]
+ },
+ {
+  "a": "Nvidia",
   "b": "Rosen Law Firm",
   "events": [
    "L005",
@@ -3170,6 +3483,13 @@
    "E218",
    "E225",
    "N003"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Saudi PIF",
+  "events": [
+   "TR021"
   ]
  },
  {
@@ -3416,6 +3736,13 @@
   "events": [
    "EU013",
    "EU015"
+  ]
+ },
+ {
+  "a": "Saudi PIF",
+  "b": "Senate Finance",
+  "events": [
+   "TR022"
   ]
  },
  {

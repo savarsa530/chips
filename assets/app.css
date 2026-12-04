@@ -303,3 +303,14 @@ dl.glossary dd { margin: 0; color: var(--ink-2); }
 .stake .stake-note { font-size: .9rem; border-left: 3px solid var(--line); padding-left: 8px; }
 .stake .scope-note { font-size: .82rem; color: var(--ink-2); font-style: italic; }
 .pill.contested { font-size: .75rem; }
+
+/* Actors: Trump family business ties */
+details.family { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 14px; margin: 0 0 18px; }
+details.family summary { cursor: pointer; }
+.fam-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 10px; margin-top: 10px; }
+.fam-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; background: var(--bg); min-width: 0; }
+.fam-card h4 { margin: 0 0 6px; font-size: 1rem; }
+.fam-card dl { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: .88rem; }
+.fam-card dt { color: var(--ink-2); }
+.fam-card dd { margin: 0; overflow-wrap: anywhere; }
+.fam-card .src { font-size: .8rem; margin-top: 8px; color: var(--ink-2); overflow-wrap: anywhere; }

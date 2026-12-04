@@ -1285,7 +1285,7 @@
   "note": "Board seat: Kenneth Glueck",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Oracle owns about 15% of the new US TikTok company and holds a board seat"
  },
  {
   "id": "X063",
@@ -1306,7 +1306,7 @@
   "note": "Board seat: Egon Durban",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Silver Lake owns about 15% of the new US TikTok company and holds a board seat"
  },
  {
   "id": "X064",
@@ -1327,7 +1327,7 @@
   "note": "Abu Dhabi state-linked fund; board seat David Scott",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "MGX, an Abu Dhabi state-linked fund, owns about 15% of the new US TikTok company"
  },
  {
   "id": "X065",
@@ -1348,7 +1348,7 @@
   "note": "Plus share held via affiliates of ByteDance's existing investors",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "ByteDance keeps just under 20% of the new US TikTok company"
  },
  {
   "id": "X066",
@@ -1370,7 +1370,7 @@
   "note": "Reportedly cancelled; date disputed",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Oracle leased AI computing to Tencent (reportedly cancelled; the date is disputed)"
  },
  {
   "id": "X067",
@@ -1391,7 +1391,7 @@
   "note": "",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Aolani Cloud hosts Nvidia B200 chips for ByteDance in Malaysia"
  },
  {
   "id": "X068",
@@ -1412,7 +1412,7 @@
   "note": "~70% of DayOne revenue",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "ByteDance is the main customer of DayOne's data centers (about 70% of its revenue)"
  },
  {
   "id": "X069",
@@ -1433,7 +1433,7 @@
   "note": "Second-largest client",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Oracle is DayOne's second-largest data-center customer"
  },
  {
   "id": "X070",
@@ -1454,7 +1454,7 @@
   "note": "~$45M; anonymous-source reporting; recipient unnamed",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Larry Ellison reportedly gave about $45 million to an unnamed pro-Trump nonprofit"
  },
  {
   "id": "X071",
@@ -1475,7 +1475,7 @@
   "note": "$16M; part to a future library",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Paramount settled Donald Trump's lawsuit for $16 million, part of it to his future library"
  },
  {
   "id": "X072",
@@ -1496,6 +1496,321 @@
   "note": "Amount not reported",
   "contested": false,
   "dashed_by_origin": false,
-  "sentence": ""
+  "sentence": "Oracle sponsors Freedom 250 (amount not reported)"
+ },
+ {
+  "id": "X073",
+  "source": "Donald Trump Jr.",
+  "target": "1789 Capital",
+  "as_written": "",
+  "relation": "partner",
+  "class": "financial",
+  "start": "",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "TR018"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "trump/proposed-edges.csv",
+  "note": "Benefits from earnings; not on investment committee (reported).",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Donald Trump Jr. is a partner at the venture firm 1789 Capital"
+ },
+ {
+  "id": "X074",
+  "source": "1789 Capital",
+  "target": "Nvidia",
+  "as_written": "",
+  "relation": "co investor in same companies",
+  "class": "financial",
+  "start": "",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "TR018"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "trump/proposed-edges.csv",
+  "note": "Shared portfolio companies, not ownership of each other.",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "1789 Capital and Nvidia have invested in the same AI companies (not in each other)"
+ },
+ {
+  "id": "X075",
+  "source": "Eric Trump",
+  "target": "American Bitcoin",
+  "as_written": "",
+  "relation": "officer and investor",
+  "class": "financial",
+  "start": "",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "TR019"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "trump/proposed-edges.csv",
+  "note": "",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Eric Trump is an officer and investor in American Bitcoin"
+ },
+ {
+  "id": "X076",
+  "source": "Hut 8",
+  "target": "Nvidia",
+  "as_written": "",
+  "relation": "expected tenant",
+  "class": "financial",
+  "start": "2026-05",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "TR019"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "trump/proposed-edges.csv",
+  "note": "Unconfirmed; counterparty unnamed in Hut 8 announcement.",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Hut 8 says Nvidia is expected to lease its Texas data center (unconfirmed)"
+ },
+ {
+  "id": "X077",
+  "source": "Nvidia",
+  "target": "Nintendo",
+  "as_written": "",
+  "relation": "chip supplier",
+  "class": "commercial",
+  "start": "2025-04-03",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK001"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Custom SoC in Switch 2",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Nvidia makes the custom chip inside the Nintendo Switch 2"
+ },
+ {
+  "id": "X078",
+  "source": "Nvidia",
+  "target": "Volvo Cars",
+  "as_written": "",
+  "relation": "chip supplier",
+  "class": "commercial",
+  "start": "2026-11-13",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "HK002"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Drive AGX Orin in EX90/ES90/EX60 (shipping)",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Nvidia car computers are in Volvo's EX90, ES90 and EX60"
+ },
+ {
+  "id": "X079",
+  "source": "Nvidia",
+  "target": "Xiaomi",
+  "as_written": "",
+  "relation": "chip supplier",
+  "class": "commercial",
+  "start": "2026-11-13",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "HK002"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Two Drive Orin in top SU7 versions (shipping); Chinese automaker",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Nvidia car computers are in top versions of Xiaomi's SU7"
+ },
+ {
+  "id": "X080",
+  "source": "Nvidia",
+  "target": "BYD",
+  "as_written": "",
+  "relation": "chip supplier",
+  "class": "commercial",
+  "start": "2026-11-13",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "HK002"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Drive/Orin for driver assistance; Thor for future; Chinese automaker",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "BYD uses Nvidia car computers for driver assistance"
+ },
+ {
+  "id": "X081",
+  "source": "Nvidia",
+  "target": "Toyota",
+  "as_written": "",
+  "relation": "planned chip supplier",
+  "class": "commercial",
+  "start": "2025-01-06",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK002"
+  ],
+  "basis_text": [],
+  "status": "proposed_dashed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Planned ('will build'); draw dashed",
+  "contested": false,
+  "dashed_by_origin": true,
+  "sentence": "Toyota plans to build future driver-assistance systems on Nvidia chips"
+ },
+ {
+  "id": "X082",
+  "source": "Nvidia",
+  "target": "Mercedes-Benz",
+  "as_written": "",
+  "relation": "software supplier",
+  "class": "commercial",
+  "start": "2026-01-05",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK002"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "DRIVE AV software in CLA",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Mercedes-Benz uses Nvidia driving software in the CLA"
+ },
+ {
+  "id": "X083",
+  "source": "Nvidia",
+  "target": "OpenAI",
+  "as_written": "",
+  "relation": "letter of intent investment",
+  "class": "financial",
+  "start": "2025-09-22",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK004"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Up to $100B intent; LOI, not finalized per source",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Nvidia signed a letter of intent to invest up to $100 billion in OpenAI (not final)"
+ },
+ {
+  "id": "X084",
+  "source": "US Department of Energy",
+  "target": "Nvidia",
+  "as_written": "",
+  "relation": "public private partner",
+  "class": "government",
+  "start": "2025-10-28",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK005"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Solstice/Equinox at Argonne; cost split unstated",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "The Energy Department is building its largest AI supercomputer with Nvidia"
+ },
+ {
+  "id": "X085",
+  "source": "US Department of Energy",
+  "target": "Oracle",
+  "as_written": "",
+  "relation": "public private partner",
+  "class": "government",
+  "start": "2025-10-28",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK005"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Same partnership; Oracle already in Teter/TikTok cluster",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "The Energy Department is building its largest AI supercomputer with Oracle"
+ },
+ {
+  "id": "X086",
+  "source": "TSMC",
+  "target": "Nvidia",
+  "as_written": "",
+  "relation": "foundry",
+  "class": "supply_chain",
+  "start": "2025-10-17",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "HK008"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Arizona wafer; packaging in Taiwan [REP]",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "TSMC makes Nvidia's chips, including the first US-made wafer in Arizona"
+ },
+ {
+  "id": "X087",
+  "source": "Shandong Chengxiang Electronic Technology",
+  "target": "Shandong Artificial Intelligence Institute",
+  "as_written": "",
+  "relation": "seller of record",
+  "class": "diversion",
+  "start": "2024-01-14",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "HK009"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "hooks/proposed-edges.csv",
+  "note": "Last hop only; upstream source unknown",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Shandong Chengxiang Electronic Technology sold restricted Nvidia chips to the Shandong AI Institute (its own supplier is unknown)"
  }
 ]

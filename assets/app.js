@@ -678,7 +678,21 @@
     const q = $("#ac-search").value.trim().toLowerCase();
     const relCount = new Map();
     edges.forEach((e) => { relCount.set(e.source, (relCount.get(e.source) || 0) + 1); relCount.set(e.target, (relCount.get(e.target) || 0) + 1); });
-    $("#ac-list").innerHTML = D.groups.map((g) => {
+    const fam = (D.family || []).filter((f) => !q || Object.values(f).join(" ").toLowerCase().includes(q));
+    const rank = (v) => /^yes/i.test(v) ? 0 : /indirect|competitor/i.test(v) ? 1 : 2;
+    const grades = (g) => (g || "").split("/").map((x) => x.trim()).filter((x) => GRADE_NAME[x]).map(badge).join(" ");
+    const famHtml = fam.length ? `<details class="family" ${q ? "open" : ""}><summary><strong>Trump family business ties</strong> <span class="meta">(${fam.length}, tracked even where there is no Nvidia link)</span></summary>
+      <p class="intro">Companies and funds connected to members of the President's family, from public reporting and filings. "Link to Nvidia" says whether any source ties the company to Nvidia, and how. Dollar figures are shown one at a time and never added together.</p>
+      <div class="fam-list">${fam.slice().sort((a, b) => rank(a.nvidia_link) - rank(b.nvidia_link)).map((f) => `<div class="fam-card">
+        <h4>${esc(f.entity)}</h4>
+        <dl><dt>Family member</dt><dd>${esc(f.family_member)}</dd>
+        ${f.role ? `<dt>Role</dt><dd>${esc(f.role)}</dd>` : ""}
+        ${f.sector ? `<dt>Business</dt><dd>${esc(f.sector)}</dd>` : ""}
+        <dt>Link to Nvidia</dt><dd><span class="pill ${rank(f.nvidia_link) === 0 ? "" : "prop"}">${esc(f.nvidia_link || "none found")}</span>${f.nvidia_link_type ? ` ${esc(f.nvidia_link_type)}` : ""}</dd>
+        ${f.federal_action_reported ? `<dt>Federal action reported</dt><dd>${esc(f.federal_action_reported)}</dd>` : ""}
+        ${f.notes ? `<dt>Notes</dt><dd>${tagify(f.notes)}</dd>` : ""}</dl>
+        <div class="src">${grades(f.confidence)} ${esc(f.source)}${safeUrl(f.source_url) ? ` · <a href="${esc(f.source_url)}" rel="noopener noreferrer" target="_blank">link</a>` : ""}</div></div>`).join("")}</div></details>` : "";
+    $("#ac-list").innerHTML = famHtml + D.groups.map((g) => {
       const ns = D.nodes.filter((n) => n.group === g.id && (!q || (n.id + " " + n.label).toLowerCase().includes(q))).sort((a, b) => b.events - a.events || a.id.localeCompare(b.id));
       if (!ns.length) return "";
       return `<section class="actor-group"><h3><span class="dot" style="background:var(--g-${g.id})"></span>${esc(g.name)} <span class="meta">(${ns.length})</span></h3>
