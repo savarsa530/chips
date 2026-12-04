@@ -387,7 +387,7 @@ if os.path.exists(fp):
         for i in st.get("events", []):
             if i not in events: warn(f"front door: unknown event {i}")
     for st in front.get("stakes", []):
-        for i in st.get("note_events", []):
+        for i in st.get("note_events", []) + (st.get("callout") or {}).get("events", []):
             if i not in events: warn(f"front door: unknown event {i}")
     for g in (front.get("chips") or {}).get("groups", []):
         for it in g["items"]:
