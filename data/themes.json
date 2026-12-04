@@ -73,5 +73,70 @@
   "id": "legislation",
   "name": "Legislation",
   "definition": "Bills to make controls statutory (Chip Security, GAIN AI, AI OVERWATCH, MEGA Act) and NDAA vehicles."
+ },
+ {
+  "id": "weapons_end_use",
+  "name": "Chips found in weapons",
+  "definition": "Records of Nvidia or other chips turning up in weapons or military use."
+ },
+ {
+  "id": "weapons",
+  "name": "Weapons and drones",
+  "definition": "Weapons, drones and the parts found in them."
+ },
+ {
+  "id": "chips_in_general",
+  "name": "Chips in general",
+  "definition": "Background on chips that aren't Nvidia's, for context."
+ },
+ {
+  "id": "political_money",
+  "name": "Political money",
+  "definition": "Donations, settlements and payments involving politicians."
+ },
+ {
+  "id": "everyday_recognition",
+  "name": "Nvidia in everyday life",
+  "definition": "Nvidia products ordinary people already own or use."
+ },
+ {
+  "id": "sanctions",
+  "name": "Sanctions",
+  "definition": "US government sanctions on companies or people."
+ },
+ {
+  "id": "china_iran",
+  "name": "China and Iran",
+  "definition": "China's role in Iran's access to technology."
+ },
+ {
+  "id": "china_russia",
+  "name": "China and Russia",
+  "definition": "China's role in Russia's access to technology."
+ },
+ {
+  "id": "foreign_influence",
+  "name": "Foreign influence",
+  "definition": "Foreign governments' efforts to influence US companies or officials."
+ },
+ {
+  "id": "PRC_countermeasure",
+  "name": "China's countermeasures",
+  "definition": "Steps Beijing took in response to US chip rules."
+ },
+ {
+  "id": "supply_chain",
+  "name": "Supply chain",
+  "definition": "Where chips are made and how they move."
+ },
+ {
+  "id": "everyday_government",
+  "name": "Government as customer",
+  "definition": "The US government as Nvidia's partner or customer."
+ },
+ {
+  "id": "ownership",
+  "name": "Ownership",
+  "definition": "Who owns which company."
  }
 ]

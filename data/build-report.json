@@ -6,7 +6,7 @@
    "source": "Nvidia",
    "target": "Super Micro Computer",
    "relation": "compliance assurance re",
-   "why": "Withdrawn by the consolidated layer: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not."
+   "why": "Withdrawn: Withdrawn: the lawsuit, read in full, doesn't mention Supermicro or Dell."
   }
  ],
  "do_not_draw_resolution": [
@@ -353,7 +353,7 @@
     "Iran"
    ],
    "class": "lead",
-   "plain": "No Nvidia part has been documented in an Iranian weapon in the sources read so far. Newer reporting complicates this (see contradiction CX-TT-07)."
+   "plain": "No Nvidia part has been documented in an Iranian weapon in the sources read so far. Newer reporting complicates this (see the dispute \"Is any Nvidia product documented in weapons Iran uses?\")."
   },
   {
    "i": 21,
@@ -697,6 +697,7 @@
   "PRC Foreign Ministry -> PRC MFA": 1,
   "Commerce -> Commerce/BIS": 1,
   "Stephen C. Neal -> Stephen Neal": 1,
+  "Ajay K. Puri -> Ajay Puri": 1,
   "Nvidia (Jetson Orin) -> Nvidia Jetson Orin (product)": 2,
   "Commerce/BIS (Megaspeed case agents) -> Commerce/BIS": 2,
   "Commerce/BIS and interagency officials -> Commerce/BIS": 2
@@ -1095,7 +1096,7 @@
  ],
  "shared_event_pairs_blocked": {
   "Century Litong + Century Longteng": 1,
-  "Nvidia + Super Micro Computer": 4,
+  "Nvidia + Super Micro Computer": 5,
   "Donald Trump + Nvidia": 29,
   "Donald Trump + Tim Teter": 2,
   "Nvidia + Russia (armed forces)": 4,
@@ -1105,19 +1106,20 @@
   "Beihang University + Super Micro Computer": 2,
   "Alibaba + Tim Teter": 2,
   "Megaspeed International + Zhejiang Lab": 1,
-  "ByteDance + Tim Teter": 1
+  "ByteDance + Tim Teter": 1,
+  "Iran + Nvidia": 1
  },
  "counts": {
-  "events_total": 446,
+  "events_total": 460,
   "events_dossier": 270,
-  "events_proposed": 176,
+  "events_proposed": 190,
   "proposed_upgrades_attached_to_dossier_rows": 6,
-  "nodes": 245,
+  "nodes": 257,
   "edges_drawable": 85,
   "edges_excluded": 1,
   "unproven_leads": 4,
-  "shared_event_pairs": 509,
-  "contradictions": 69,
+  "shared_event_pairs": 564,
+  "contradictions": 71,
   "do_not_draw_rows": 43
  }
 }

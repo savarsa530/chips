@@ -23,6 +23,9 @@ A source-graded map of the evidence base: actors, sourced relationships, a linke
 | `data-src/front-door.json` | Hand-kept: the Start page wording, the "why it reaches you" facts and the question walk-throughs (which events, actors, connections and contradictions each step lights up). The export warns if any id in it doesn't exist. |
 | `data-src/display-names.csv`, `edge-sentences.csv`, `glossary.csv` | Hand-kept: plain names for agencies, each connection written as a sentence, and the tap-to-explain glossary |
 | `data-src/dnd-classes.csv`, `unproven-links.csv` | Hand-kept: sorts each do-not-draw row into "ruled out" (never drawn) or "lead, not proven" (an opt-in, visibly marked layer), plus extra leads |
+| `data-src/public-events.csv` | Hand-kept: the reader-facing wording for each event that needs it: plain title, text and source, plus the **Contested** or **Caveat** label, its one-sentence explanation, and the dispute it links to. Keyed by event id (`E209~upgrade` for a newer source attached to an original row). Blank cells keep the original wording. The export warns if a contested event has no label. |
+| `data-src/public-contradictions.csv` | Hand-kept: plain wording for each dispute (topic, each side, where it stands). `visibility = research-only` keeps an entry in the data but off the page. |
+| `data-src/public-edge-notes.csv`, `public-family.csv`, `theme-names.csv` | Hand-kept: plain notes for connections and the family table, and names for themes that newer rows use |
 | `data-src/aliases.csv` | Hand-kept: spellings shown as one node (for example Stephen C. Neal and Stephen Neal) |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
@@ -42,6 +45,10 @@ The page follows the **Public Record** design system (paper and ink, Newsreader 
 
 - **Source chips.** Every record ID is shown with an icon for what kind of record it is, taken from the event's `type`: `testimony/hearing` is a statement, `reporting/revelation` a news report, `market_move` data, and `disclosure/filing`, `legal_action`, `prosecution`, `rule/regulation` and `congressional_oversight` a filing. Anything else falls back on its grade. The icon describes the record; the grade badge says how solid it is.
 - **Photos.** Things and everyday life only, never anyone named in the records; at most two per page, never wider than 360px; the caption says what the picture is and, where a reader could assume otherwise, what it isn't; every photo shows its credit.
+
+## Public text and research notes
+
+Every record keeps two versions. The page shows the public one: plain words, the source named in plain words, and no internal shorthand. The original research wording (lead numbers, notes to ourselves, which research pass a row came from, the original `contested` flag) stays in the data under each record's `research` field, which the page never displays. Nothing is deleted. Where a record has no hand-written public version, the export tidies its source line (for example "(original report)" is dropped and "WSJ" becomes "The Wall Street Journal") and leaves its text as it was.
 
 ## Rules the export enforces
 

@@ -5,6 +5,8 @@
 (function () {
   "use strict";
   const D = window.NV_DATA;
+  // research-only entries stay in the data files but are not shown on the page
+  D.contradictions = D.contradictions.filter((c) => c.public !== false);
   if (!D) { document.getElementById("main").textContent = "Data file missing: run build/export_data.py."; return; }
 
   // ------------------------------------------------------------ helpers
@@ -12,10 +14,10 @@
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
   const GRADE_TEXT = {
-    DOC: "Primary document: a filing, registry entry, docket or transcript.",
-    REP: "Reporting: news or secondary sources, not the underlying document.",
-    INF: "Inference: drawn by this project from the evidence. Not established fact.",
-    SPEC: "Speculation. Not established fact. Hidden unless you turn it on.",
+    DOC: "Document: we read the original record ourselves, such as a filing, court record, registry entry or official transcript.",
+    REP: "Reported: a news outlet or other secondary source said this; we haven't seen the original document.",
+    INF: "Our inference: our own reading of the evidence, not established fact.",
+    SPEC: "Speculation: a possibility, not established fact. Hidden unless you turn it on.",
   };
   const GRADE_NAME = { DOC: "Document", REP: "Reported", INF: "Our inference", SPEC: "Speculation" };
   const lab = (id) => (nodesById.get(id) || { label: id }).label || id;
@@ -477,11 +479,16 @@
   }
 
   // ------------------------------------------------------------ cards
+  // a link from a record to the dispute that explains its "contested" or "caveat" label
+  function cxLink(id) {
+    const c = D.contradictions.find((x) => x.id === id);
+    return c ? `<a href="#contradictions" data-cx-go="${esc(id)}">See both sides: ${esc(c.topic)}</a>` : "";
+  }
   function eventCard(ev, compact) {
     const status = [];
-    if (ev.origin === "proposed") status.push(`<span class="pill prop" title="Added by later research (${esc(ev.source_thread)}); not yet merged into the original dossier.">new research</span>`);
-    if (ev.contested) status.push(`<span class="pill warn">contested</span>`);
-    const st = { needs_verification: "needs verification", scheduled: "scheduled (future date)", debunk_log: "debunked rumor, logged so it isn't re-imported", point_in_time: "true as of a point in time", superseded: "superseded" }[ev.status];
+    if (ev.contested) status.push(`<span class="pill warn" title="${esc(ev.label_text)}">contested</span>`);
+    else if (ev.caveat) status.push(`<span class="pill" title="${esc(ev.label_text)}">caveat</span>`);
+    const st = { needs_verification: "not yet confirmed", scheduled: "scheduled (future date)", debunk_log: "debunked rumor", point_in_time: "true as of its date", superseded: "replaced by a later record" }[ev.status];
     if (st) status.push(`<span class="pill warn">${esc(st)}</span>`);
     if (ev.proposed_upgrade) status.push(`<span class="pill prop">newer source: ${esc(GRADE_NAME[ev.proposed_upgrade.grade])}</span>`);
     const kind = srcKind(ev);
@@ -490,29 +497,27 @@
       return `<div class="card compact"><button type="button" class="open" data-open-event="${esc(ev.id)}">${head}<h4>${esc(ev.title)}</h4></button></div>`;
     }
     const url = safeUrl(ev.url);
-    const amt = ev.amount ? `<div class="amount" title="Amounts are never added together; each keeps its own kind."><b>${fmtMoney(ev.amount.usd_billions)}</b> · ${esc(ev.amount.kind || "kind not stated in the dossier row; read the description")}</div>` : "";
+    const amt = ev.amount ? `<div class="amount" title="Amounts are never added together; each keeps its own kind."><b>${fmtMoney(ev.amount.usd_billions)}</b> · ${esc(ev.amount.kind || "see the description for what this amount is")}</div>` : "";
     const actors = ev.actors.map((a) => `<button type="button" class="chip" data-node="${esc(a)}">${esc(lab(a))}</button>`).join("");
     const th = ev.themes.map((t) => `<span class="chip theme">${esc(themeName[t] || t)}</span>`).join("");
     let extra = "";
     if (ev.proposed_upgrade) {
       const u = ev.proposed_upgrade;
-      extra += `<div class="upgrade"><strong>Proposed ${esc(u.proposal_type)} (${badge(u.grade)}, not yet merged):</strong> ${tagify(u.title)}. ${tagify(u.desc)}<div class="src">Source: ${esc(u.source)}${safeUrl(u.url) ? ` · <a href="${esc(u.url)}" rel="noopener noreferrer" target="_blank">link</a>` : ""}${u.flag ? `<br>Note: ${esc(u.flag)}` : ""}</div></div>`;
+      extra += `<div class="upgrade"><strong>Newer source (${badge(u.grade)}):</strong> ${tagify(u.title)}. ${tagify(u.desc)}${u.label_text ? ` <em>${esc(u.label === "contested" ? "Contested: " : "Caveat: ")}${esc(u.label_text)}</em>${u.label_cx ? ` ${cxLink(u.label_cx)}` : ""}` : ""}<div class="src">Source: ${esc(u.source)}${safeUrl(u.url) ? ` · <a href="${esc(u.url)}" rel="noopener noreferrer" target="_blank">link</a>` : ""}</div></div>`;
     }
     const links = [];
-    if (ev.modifies && eventsById.has(ev.modifies)) links.push(`${esc(ev.proposal_type || "modifies")} of <button type="button" class="link-btn" data-open-event="${esc(ev.modifies)}">${esc(ev.modifies)}</button>`);
-    (ev.modified_by || []).forEach((id) => links.push(`modified by <button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>`));
-    if (ev.superseded_by) links.push(`superseded by ${ev.superseded_by.split(/[;+ ]+/).filter(Boolean).map((id) => eventsById.has(id) ? `<button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>` : esc(id)).join(", ")}`);
-    if (ev.related && ev.related.length) links.push(`related: ${ev.related.map((id) => eventsById.has(id) ? `<button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>` : esc(id)).join(", ")}`);
+    if (ev.modifies && eventsById.has(ev.modifies)) links.push(`updates <button type="button" class="link-btn" data-open-event="${esc(ev.modifies)}">${esc(ev.modifies)}</button>`);
+    (ev.modified_by || []).forEach((id) => links.push(`updated by <button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>`));
+    if (ev.superseded_by) links.push(`replaced by ${ev.superseded_by.split(/[;+ ]+/).filter(Boolean).map((id) => eventsById.has(id) ? `<button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>` : esc(id)).join(", ")}`);
+    if (ev.related && ev.related.length) links.push(`see also: ${ev.related.map((id) => eventsById.has(id) ? `<button type="button" class="link-btn" data-open-event="${esc(id)}">${esc(id)}</button>` : esc(id)).join(", ")}`);
     return `<article class="card">${head}<h3>${esc(ev.title)}</h3>
       <p class="desc">${glossify(tagify(ev.desc))}</p>${amt}
+      ${ev.label_text ? `<div class="callout ${ev.contested ? "warn" : "soft"}"><strong>${ev.contested ? "Contested" : "Caveat"}:</strong> ${esc(ev.label_text)}${ev.label_cx ? ` ${cxLink(ev.label_cx)}` : ""}</div>` : ""}
       ${actors ? `<div class="chips" aria-label="Actors">${actors}</div>` : ""}
       ${th ? `<div class="chips" aria-label="Themes">${th}</div>` : ""}
       ${extra}
       <div class="src"><strong>Source (${esc(GRADE_NAME[ev.grade])}):</strong> ${esc(ev.source || "not given")}${url ? ` · <a href="${esc(url)}" rel="noopener noreferrer" target="_blank">open source ↗</a>` : " · no link in the data"}
-      ${ev.flag ? `<br><strong>Consolidation note:</strong> ${esc(ev.flag)}` : ""}
-      ${ev.note ? `<br><strong>Thread note:</strong> ${esc(ev.note)}` : ""}
-      ${links.length ? `<br>${links.join(" · ")}` : ""}
-      <br><span class="meta">${ev.origin === "dossier" ? "From the original research file" : `Added by later research (${esc(ev.source_thread)}), not yet merged into the original file`}</span></div>
+      ${links.length ? `<br>${links.join(" · ")}` : ""}</div>
     </article>`;
   }
 
@@ -595,19 +600,18 @@
       const basis = e.basis_ids.map((id) => eventsById.get(id)).filter(Boolean);
       p.innerHTML = `<h2>${edgeLine(e)}</h2>
         <div class="row" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center;margin:6px 0">${badge(e.grade)}<span class="meta">${esc(GRADE_TEXT[e.grade])}</span></div>
-        ${e.contested ? '<div class="callout warn">Contested. See the note and the Contradictions tab.</div>' : ""}
+        ${e.contested ? '<div class="callout warn"><strong>Contested:</strong> the sources disagree; the note below says who disputes it.</div>' : ""}
         <table class="data"><tbody>
           <tr><th scope="row">When</th><td>${esc(fmtEdgeDate(e.start, e.end))}</td></tr>
           <tr><th scope="row">Kind</th><td>${esc(e.class.replace(/_/g, " "))}</td></tr>
-          <tr><th scope="row">Status</th><td>${esc(e.status.replace(/_/g, " "))} (proposed by research threads, not yet in the original dossier)</td></tr>
           ${e.note ? `<tr><th scope="row">Note</th><td>${glossify(tagify(e.note))}</td></tr>` : ""}
           ${e.as_written ? `<tr><th scope="row">As written</th><td>${esc(e.as_written)}</td></tr>` : ""}
           ${e.basis_text.length ? `<tr><th scope="row">Other basis</th><td>${esc(e.basis_text.join("; "))}</td></tr>` : ""}
-          <tr><th scope="row">Row</th><td>${esc(e.id)} · ${esc(e.origin)}</td></tr>
+          <tr><th scope="row">Record</th><td>${esc(e.id)}</td></tr>
         </tbody></table>
         <p><button type="button" class="chip" data-node="${esc(e.source)}">${esc(lab(e.source))}</button> <button type="button" class="chip" data-node="${esc(e.target)}">${esc(lab(e.target))}</button></p>
         <h3>Evidence (${basis.length} event${basis.length === 1 ? "" : "s"})</h3>
-        ${basis.map((ev) => eventCard(ev, false)).join("") || '<p class="meta">This row cites no event id; see "Other basis".</p>'}`;
+        ${basis.map((ev) => eventCard(ev, false)).join("") || '<p class="meta">No single record backs this connection; see "Other basis".</p>'}`;
       return;
     }
     if (state.sel.type === "co") {
@@ -684,6 +688,14 @@
       else if (sb.dataset.storyExit !== undefined) { if (state.view !== "map") go("map"); storyExit(); }
       else if (sb.dataset.goto) go(sb.dataset.goto);
       if (dlg.open) dlg.close();
+      return;
+    }
+    const cg = e.target.closest("[data-cx-go]");
+    if (cg) {
+      e.preventDefault();
+      if (dlg.open) { dlgReturn = null; dlg.close(); }
+      state.cxActor = ""; go("contradictions");
+      const el = document.getElementById("cx-" + cg.dataset.cxGo); if (el) el.scrollIntoView({ block: "start" });
       return;
     }
     const ac = e.target.closest("[data-ac-profile],[data-ac-group],[data-ac-open],[data-cx-actor]");
@@ -794,7 +806,7 @@
       <div class="voices">${c.sides.map(voice).join("")}</div>
       ${note ? `<p class="cx-note"><strong>${c.status_kind === "open" ? "Where it stands" : "How it was settled"}:</strong> ${tagify(note)}</p>` : ""}
       ${rest.length ? `<div class="meta-row cx-recs"><span class="meta">Also see</span>${srcChips(rest)}</div>` : ""}
-      ${compact ? "" : `<p class="meta">From: ${esc(c.origin)}</p>`}</article>`;
+      </article>`;
   }
   // people and organizations who appear in at least two disputes, for the "About" filter
   const cxActors = () => D.nodes.map((n) => [n, cxFor(n).length]).filter(([, k]) => k >= 2).sort((a, b) => b[1] - a[1]);
@@ -937,12 +949,13 @@
       <p>Grades written inside a description, such as <mark class="tag INF">[INF]</mark>, are highlighted where they appear, so an inference inside a reported row stays visible.${noSpec ? " No row in the current data is graded SPEC, so turning SPEC on changes nothing yet." : ""}</p>
       <h3>What is on the map, and what is not</h3>
       <ul>
-        <li><strong>Lines</strong> come only from the relationships file (<code>consolidated/edges-combined.csv</code>), where each row names its basis.</li>
+        <li><strong>Lines</strong> come only from the list of sourced relationships, and each one names the records behind it.</li>
         <li><strong>Shared-event links</strong> (off by default) join actors named in the same event. They are not relationships, and the page says so wherever they show.</li>
         <li><strong>Never drawn:</strong> every link the evidence rules out, in any layer. That includes Company-1 → Megaspeed, DeepSeek → Megaspeed, Company-1 → Nvidia, Megaspeed or its data centers → Russian or Iranian weapons, and the withdrawn Nvidia → Supermicro "compliance assurance" link.</li>
         <li><strong>Two men named Chang:</strong> only Steven Chang, the SDNY co-defendant, is an actor here. The Nvidia Taiwan manager surnamed Chang is a different man and is never merged with him.</li>
-        <li><strong>Money:</strong> every dollar figure appears on its own with its kind (revenue, donation, sale proceeds, and so on). Nothing is ever added up, because guarantees, equity, revenue and market swings are different things. Rows from the original dossier don't state a kind, so the page says so.</li>
-        <li><strong>Proposed rows:</strong> ${r.events_proposed} events come from research threads and have not been merged into the original ${r.events_dossier}-row dossier. They are marked <span class="pill prop">new research</span>. Upgrades to dossier rows are shown beside the original row, not in place of it.</li>
+        <li><strong>Money:</strong> every dollar figure appears on its own with its kind (revenue, donation, sale proceeds, and so on). Nothing is ever added up, because guarantees, equity, revenue and market swings are different things. Where a record doesn't say what kind of amount it is, the page tells you to read the description.</li>
+        <li><strong>Contested and caveat:</strong> a record marked <span class="pill warn">contested</span> says in one sentence who disagrees, and links to the dispute, where every side is shown side by side. A <span class="pill">caveat</span> is a limit on how to read the record (different counts, different time spans), not a dispute.</li>
+        <li><strong>Newer sources:</strong> when a later document confirms or adds to a record, it is shown beside the original record, not in place of it.</li>
       </ul>
       <h3>Leads, not proven (${leads.length + D.do_not_draw.filter((d) => d.class === "lead").length})</h3>
       <p>Things a source points at but doesn't establish. None is drawn as a relationship. The ones with an actor at both ends can be shown on the map as faint purple lines with "Show leads that aren't proven".</p>
@@ -954,13 +967,13 @@
       <div class="table-scroll"><table class="data"><thead><tr><th>Link</th><th>Why</th></tr></thead><tbody>
       ${D.do_not_draw.filter((d) => d.class !== "lead").map((d) => `<tr><td>${esc(d.source)} ✕ ${esc(d.target)}</td><td>${esc(d.plain || d.why)}</td></tr>`).join("")}</tbody></table></div>
       <h3>Withheld from the map (${D.excluded_edges.length})</h3>
-      <div class="table-scroll"><table class="data"><thead><tr><th>Proposed link</th><th>Grade</th><th>Why it is not drawn</th></tr></thead><tbody>
+      <div class="table-scroll"><table class="data"><thead><tr><th>Link</th><th>Grade</th><th>Why it is not drawn</th></tr></thead><tbody>
       ${D.excluded_edges.map((e) => `<tr><td>${esc(e.sentence || `${e.source} → ${e.relation} → ${e.target}`)}</td><td>${badge(e.grade)}</td><td>${esc(e.excluded_reason)}</td></tr>`).join("")}</tbody></table></div>
 
       <h3>Words used here</h3>
       <dl class="glossary">${(D.glossary || []).map((g) => `<dt>${esc(g.term)}</dt><dd>${esc(g.meaning)}</dd>`).join("")}</dl>
       <h3>Data</h3>
-      <p>${r.events_total} events (${r.events_dossier} from the dossier, ${r.events_proposed} proposed), ${r.nodes} actors, ${r.edges_drawable} sourced relationships, ${r.contradictions} contradictions. Generated ${esc(D.generated)}. Event dates run from ${esc(fmtDate(minDate, "day"))} to ${esc(fmtDate(maxDate, "day"))}; dates after today are scheduled court dates.</p>
+      <p>${r.events_total} events, ${r.nodes} actors, ${r.edges_drawable} sourced relationships, ${r.contradictions} contradictions. Generated ${esc(D.generated)}. Event dates run from ${esc(fmtDate(minDate, "day"))} to ${esc(fmtDate(maxDate, "day"))}; dates after today are scheduled court dates.</p>
       <p>Raw data: <a href="data/events.json">events</a>, <a href="data/edges.json">relationships</a>, <a href="data/excluded-edges.json">withheld links</a>, <a href="data/do-not-draw.json">do-not-draw</a>, <a href="data/contradictions.json">contradictions</a>, <a href="data/nodes.json">actors</a>, <a href="data/build-report.json">build report</a>.</p>`;
   }
 
@@ -1001,7 +1014,7 @@
     const F = D.front;
     if (!F) { $("#view-start").innerHTML = ""; return; }
     const ids = (list, cls) => srcChips(list, cls);
-    const meta = (grade, contested, evs, cls) => `<div class="meta-row">${grade ? badge(grade) : ""}${contested ? '<span class="badge CONTESTED">Contested</span>' : ""}${ids(evs, cls)}</div>`;
+    const meta = (grade, contested, evs, cls, caveat) => `<div class="meta-row">${grade ? badge(grade) : ""}${contested ? '<span class="badge CONTESTED">Contested</span>' : ""}${caveat ? `<span class="pill" title="${esc(caveat)}">Caveat</span>` : ""}${ids(evs, cls)}</div>${caveat ? `<p class="meta">${esc(caveat)}</p>` : ""}`;
     const qIndex = (id) => F.questions.findIndex((q) => q.id === id);
     const arrow = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
     const down = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';
@@ -1010,7 +1023,7 @@
       <div class="sec-split"><div class="sec-head"><h2 id="chips-h">${esc(C.title)}</h2><p class="sec-lede">${esc(C.lede)}</p></div>${photoFig("chips")}</div>
       <div class="chip-panels">${C.groups.map((g) => { const dark = g.scope === "nvidia"; return `<div class="chip-panel ${dark ? "dark" : "general"}">
         <div class="panel-head"><span class="tag ${dark ? "tag-nvidia" : "tag-general"}">${dark ? "Nvidia" : "Not Nvidia"}</span><h3>${esc(dark ? "The most powerful kind" : "Chips in general")}</h3>${g.intro ? `<p>${esc(g.intro)}</p>` : ""}</div>
-        <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p>${meta(it.grade, it.contested, it.events, dark ? "on-dark" : "")}</li>`).join("")}</ul></div>`; }).join("")}</div>
+        <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p>${meta(it.grade, it.contested, it.events, dark ? "on-dark" : "", it.caveat)}</li>`).join("")}</ul></div>`; }).join("")}</div>
       <div class="bridge"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M5 13l7 7 7-7"/></svg><p>${esc(C.bridge)}</p></div>
     </div></section>` : "";
     const callout = (c) => c ? `<div class="s-callout ${esc(c.kind)}"><p class="s-callout-label">${esc(c.label)}</p><p class="s-callout-text">${esc(c.text)}${c.events && c.events.length ? " " + ids(c.events, c.kind === "separate" ? "on-dark" : "") : ""}</p></div>` : "";
@@ -1122,7 +1135,7 @@
   $("#ac-search").addEventListener("input", () => renderActors());
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (state.view === "map") drawStrip(); }, 150); });
 
-  $("#foot").innerHTML = `<p class="foot-line">You decide what it means.</p>Data generated ${esc(D.generated)} from the project's consolidated evidence layer. Every claim shows its grade and source; inference and speculation are marked. <a href="#about">Rules and withheld links</a>.`;
+  $("#foot").innerHTML = `<p class="foot-line">You decide what it means.</p>Data generated ${esc(D.generated)} from the project's evidence files. Every claim shows its grade and source; inference and speculation are marked. <a href="#about">Rules and withheld links</a>.`;
   buildFilters();
   buildLegend();
   if (window.matchMedia("(max-width: 900px)").matches) $("#filters-wrap").open = false;

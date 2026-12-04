@@ -109,7 +109,8 @@
   "a": "Ajay Puri",
   "b": "Colette Kress",
   "events": [
-   "L009"
+   "L009",
+   "N023"
   ]
  },
  {
@@ -123,7 +124,8 @@
   "a": "Ajay Puri",
   "b": "Jensen Huang",
   "events": [
-   "L009"
+   "L009",
+   "N023"
   ]
  },
  {
@@ -135,6 +137,13 @@
  },
  {
   "a": "Ajay Puri",
+  "b": "Megaspeed International",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
   "b": "Moore Law",
   "events": [
    "L009"
@@ -142,9 +151,30 @@
  },
  {
   "a": "Ajay Puri",
+  "b": "Nvidia",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "PwC",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
   "b": "Squitieri & Fearon",
   "events": [
    "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Super Micro Computer",
+  "events": [
+   "N023"
   ]
  },
  {
@@ -368,7 +398,9 @@
   "a": "Alice Huang",
   "b": "Dave McCormick",
   "events": [
-   "H019"
+   "H019",
+   "H028",
+   "H032"
   ]
  },
  {
@@ -425,7 +457,11 @@
    "H001",
    "H010",
    "H011",
-   "H019"
+   "H019",
+   "H025",
+   "H028",
+   "H030",
+   "H032"
   ]
  },
  {
@@ -440,6 +476,13 @@
   "b": "Kang Wei",
   "events": [
    "E007"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Lisa Blunt Rochester",
+  "events": [
+   "H025"
   ]
  },
  {
@@ -474,7 +517,8 @@
    "P003",
    "H001",
    "TT009",
-   "L014"
+   "L014",
+   "H030"
   ]
  },
  {
@@ -485,6 +529,13 @@
    "E071",
    "E236",
    "P003"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Ruben Gallego",
+  "events": [
+   "H030"
   ]
  },
  {
@@ -523,7 +574,8 @@
   "events": [
    "E131",
    "TT009",
-   "H019"
+   "H019",
+   "H032"
   ]
  },
  {
@@ -704,6 +756,20 @@
   ]
  },
  {
+  "a": "Audit Committee",
+  "b": "Nvidia",
+  "events": [
+   "N024"
+  ]
+ },
+ {
+  "a": "Audit Committee",
+  "b": "PwC",
+  "events": [
+   "N024"
+  ]
+ },
+ {
   "a": "Baidu",
   "b": "ByteDance",
   "events": [
@@ -771,6 +837,20 @@
   "b": "Wuhan University of Technology",
   "events": [
    "EU012"
+  ]
+ },
+ {
+  "a": "Bernie Moreno",
+  "b": "Department of War",
+  "events": [
+   "H031"
+  ]
+ },
+ {
+  "a": "Bernie Moreno",
+  "b": "Jensen Huang",
+  "events": [
+   "H031"
   ]
  },
  {
@@ -1109,7 +1189,8 @@
    "E198",
    "L003",
    "L009",
-   "L013"
+   "L013",
+   "N023"
   ]
  },
  {
@@ -1135,6 +1216,13 @@
  },
  {
   "a": "Colette Kress",
+  "b": "Megaspeed International",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Colette Kress",
   "b": "Moore Law",
   "events": [
    "L009"
@@ -1149,7 +1237,8 @@
    "E204",
    "L003",
    "N001",
-   "N003"
+   "N003",
+   "N023"
   ]
  },
  {
@@ -1164,6 +1253,13 @@
   "b": "Persis Drell",
   "events": [
    "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "PwC",
+  "events": [
+   "N023"
   ]
  },
  {
@@ -1192,6 +1288,13 @@
   "b": "Steve Schnipper",
   "events": [
    "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Super Micro Computer",
+  "events": [
+   "N023"
   ]
  },
  {
@@ -1309,7 +1412,8 @@
    "E086",
    "TT010",
    "EU004",
-   "H005"
+   "H005",
+   "H026"
   ]
  },
  {
@@ -1342,7 +1446,8 @@
    "TT009",
    "TT011",
    "L004",
-   "H005"
+   "H005",
+   "H026"
   ]
  },
  {
@@ -1550,9 +1655,17 @@
  },
  {
   "a": "DOJ",
+  "b": "Donald Trump",
+  "events": [
+   "H029"
+  ]
+ },
+ {
+  "a": "DOJ",
   "b": "Elizabeth Warren",
   "events": [
-   "H018"
+   "H018",
+   "H029"
   ]
  },
  {
@@ -1566,7 +1679,8 @@
   "a": "DOJ",
   "b": "Jensen Huang",
   "events": [
-   "H018"
+   "H018",
+   "H029"
   ]
  },
  {
@@ -1585,6 +1699,13 @@
    "E162",
    "E211",
    "E251"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "SEC",
+  "events": [
+   "H029"
   ]
  },
  {
@@ -1642,14 +1763,17 @@
   "a": "Dave McCormick",
   "b": "Jensen Huang",
   "events": [
-   "H019"
+   "H019",
+   "H028",
+   "H032"
   ]
  },
  {
   "a": "Dave McCormick",
   "b": "Tim Teter",
   "events": [
-   "H019"
+   "H019",
+   "H032"
   ]
  },
  {
@@ -1779,10 +1903,18 @@
   ]
  },
  {
+  "a": "Department of War",
+  "b": "Jensen Huang",
+  "events": [
+   "H031"
+  ]
+ },
+ {
   "a": "Donald Trump",
   "b": "Elizabeth Warren",
   "events": [
-   "H016"
+   "H016",
+   "H029"
   ]
  },
  {
@@ -1864,7 +1996,8 @@
    "TR003",
    "H006",
    "H012",
-   "H017"
+   "H017",
+   "H029"
   ]
  },
  {
@@ -1917,6 +2050,13 @@
   "b": "Raphael Warnock",
   "events": [
    "H012"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "SEC",
+  "events": [
+   "H029"
   ]
  },
  {
@@ -2039,7 +2179,8 @@
   "events": [
    "E085",
    "H005",
-   "H018"
+   "H018",
+   "H029"
   ]
  },
  {
@@ -2068,6 +2209,13 @@
   "b": "Pete Ricketts",
   "events": [
    "H014"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "SEC",
+  "events": [
+   "H029"
   ]
  },
  {
@@ -2273,6 +2421,41 @@
   "b": "Steve Schnipper",
   "events": [
    "L013"
+  ]
+ },
+ {
+  "a": "He Lifeng",
+  "b": "Jensen Huang",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "He Lifeng",
+  "b": "Jim Banks",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "He Lifeng",
+  "b": "Li Qiang",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "He Lifeng",
+  "b": "Wang Wentao",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "He Lifeng",
+  "b": "Xi Jinping",
+  "events": [
+   "H023"
   ]
  },
  {
@@ -2584,6 +2767,13 @@
  },
  {
   "a": "Iran",
+  "b": "Jim Banks",
+  "events": [
+   "H027"
+  ]
+ },
+ {
+  "a": "Iran",
   "b": "US State Department",
   "events": [
    "TT025"
@@ -2714,6 +2904,14 @@
  },
  {
   "a": "Jensen Huang",
+  "b": "Jim Banks",
+  "events": [
+   "H022",
+   "H023"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
   "b": "John Kennedy",
   "events": [
    "H010"
@@ -2757,9 +2955,23 @@
  },
  {
   "a": "Jensen Huang",
+  "b": "Li Qiang",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
   "b": "Lifshitz Law",
   "events": [
    "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Lisa Blunt Rochester",
+  "events": [
+   "H025"
   ]
  },
  {
@@ -2803,7 +3015,18 @@
    "H004",
    "H005",
    "H013",
-   "N008"
+   "H024",
+   "H026",
+   "H030",
+   "N008",
+   "N023"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mellanox",
+  "events": [
+   "H022"
   ]
  },
  {
@@ -2856,7 +3079,9 @@
    "L015",
    "N012",
    "H012",
-   "L019"
+   "H022",
+   "L019",
+   "N023"
   ]
  },
  {
@@ -2871,6 +3096,20 @@
   "b": "Persis Drell",
   "events": [
    "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Pete Ricketts",
+  "events": [
+   "H024"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "PwC",
+  "events": [
+   "N023"
   ]
  },
  {
@@ -2897,9 +3136,24 @@
  },
  {
   "a": "Jensen Huang",
+  "b": "Ruben Gallego",
+  "events": [
+   "H030"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "SAMR",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
   "b": "SEC",
   "events": [
-   "H013"
+   "H013",
+   "H029"
   ]
  },
  {
@@ -2910,6 +3164,7 @@
    "E255",
    "E256",
    "E260",
+   "H021",
    "N008",
    "N009",
    "N010"
@@ -2931,6 +3186,13 @@
  },
  {
   "a": "Jensen Huang",
+  "b": "Super Micro Computer",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
   "b": "The Diulio Firm",
   "events": [
    "L009"
@@ -2947,6 +3209,7 @@
   "a": "Jensen Huang",
   "b": "Tim Scott",
   "events": [
+   "H021",
    "N010"
   ]
  },
@@ -2963,7 +3226,23 @@
    "N012",
    "EU004",
    "H004",
-   "H019"
+   "H019",
+   "H022",
+   "H032"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Wang Wentao",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Xi Jinping",
+  "events": [
+   "H023"
   ]
  },
  {
@@ -2978,6 +3257,56 @@
   "b": "Tim Teter",
   "events": [
    "L003"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Li Qiang",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Mellanox",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Nvidia",
+  "events": [
+   "H022",
+   "H027"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "SAMR",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Tim Teter",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Wang Wentao",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "Jim Banks",
+  "b": "Xi Jinping",
+  "events": [
+   "H023"
   ]
  },
  {
@@ -3048,6 +3377,20 @@
   "b": "Russia (armed forces)",
   "events": [
    "EU017"
+  ]
+ },
+ {
+  "a": "Li Qiang",
+  "b": "Wang Wentao",
+  "events": [
+   "H023"
+  ]
+ },
+ {
+  "a": "Li Qiang",
+  "b": "Xi Jinping",
+  "events": [
+   "H023"
   ]
  },
  {
@@ -3232,7 +3575,29 @@
    "H002",
    "P003",
    "H003",
-   "TT011"
+   "TT011",
+   "N023"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Pete Ricketts",
+  "events": [
+   "H024"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "PwC",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Ruben Gallego",
+  "events": [
+   "H030"
   ]
  },
  {
@@ -3268,6 +3633,13 @@
  },
  {
   "a": "Megaspeed International",
+  "b": "Super Micro Computer",
+  "events": [
+   "N023"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
   "b": "Swiftdata",
   "events": [
    "E011",
@@ -3298,6 +3670,27 @@
   "b": "Withida Bihan",
   "events": [
    "L014"
+  ]
+ },
+ {
+  "a": "Mellanox",
+  "b": "Nvidia",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Mellanox",
+  "b": "SAMR",
+  "events": [
+   "H022"
+  ]
+ },
+ {
+  "a": "Mellanox",
+  "b": "Tim Teter",
+  "events": [
+   "H022"
   ]
  },
  {
@@ -3429,6 +3822,14 @@
  },
  {
   "a": "Nvidia",
+  "b": "PwC",
+  "events": [
+   "N024",
+   "N023"
+  ]
+ },
+ {
+  "a": "Nvidia",
   "b": "Raphael Warnock",
   "events": [
    "H012"
@@ -3462,7 +3863,8 @@
   "b": "SAMR",
   "events": [
    "E064",
-   "E132"
+   "E132",
+   "H022"
   ]
  },
  {
@@ -3558,7 +3960,8 @@
    "EU003",
    "TT013",
    "L003",
-   "N012"
+   "N012",
+   "H022"
   ]
  },
  {
@@ -3703,6 +4106,13 @@
   ]
  },
  {
+  "a": "PwC",
+  "b": "Super Micro Computer",
+  "events": [
+   "N023"
+  ]
+ },
+ {
   "a": "Qualcomm",
   "b": "Tim Teter",
   "events": [
@@ -3739,6 +4149,13 @@
   ]
  },
  {
+  "a": "SAMR",
+  "b": "Tim Teter",
+  "events": [
+   "H022"
+  ]
+ },
+ {
   "a": "Saudi PIF",
   "b": "Senate Finance",
   "events": [
@@ -3764,6 +4181,7 @@
   "a": "Senate Banking",
   "b": "Tim Scott",
   "events": [
+   "H021",
    "N010",
    "N011"
   ]
@@ -3932,6 +4350,13 @@
    "E116",
    "N016",
    "N017"
+  ]
+ },
+ {
+  "a": "Wang Wentao",
+  "b": "Xi Jinping",
+  "events": [
+   "H023"
   ]
  }
 ]
