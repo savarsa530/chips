@@ -759,11 +759,24 @@
   function renderStart() {
     const F = D.front;
     if (!F) { $("#view-start").innerHTML = ""; return; }
+    const srcBtns = (ids) => { ids = ids || []; if (!ids.length) return ""; if (ids.length === 1) return `<button type="button" class="link-btn" data-open-event="${esc(ids[0])}">source</button>`;
+      return `<span class="srcs">sources ${ids.map((id, i) => `<button type="button" class="link-btn" data-open-event="${esc(id)}" aria-label="source ${i + 1}">${i + 1}</button>`).join(" ")}</span>`; };
+    const qIndex = (id) => F.questions.findIndex((q) => q.id === id);
+    const C = F.chips;
+    const chips = C ? `<section class="chips-sec" aria-labelledby="chips-h"><h2 id="chips-h">${esc(C.title)}</h2>
+      <p class="lede">${esc(C.lede)}</p>
+      <div class="chip-groups">${C.groups.map((g) => `<div class="chip-group ${esc(g.scope)}"><h3>${esc(g.label)}</h3>
+        ${g.intro ? `<p>${esc(g.intro)}</p>` : ""}
+        <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p><div class="row">${badge(it.grade)}${it.contested ? ' <span class="pill contested">figures differ</span>' : ""} ${srcBtns(it.events)}</div></li>`).join("")}</ul></div>`).join("")}</div>
+      <p class="bridge">${esc(C.bridge)}</p></section>` : "";
     $("#view-start").innerHTML = `<h1 class="headline">${esc(F.headline)}</h1>
       <p class="lede">${esc(F.intro)}</p>
+      ${chips}
       <h2>${esc(F.stakes_title || "Why it reaches you")}</h2>
-      <div class="stakes">${F.stakes.map((s) => `<div class="stake"><p>${esc(s.text)}</p>
-        <div class="row">${badge(s.grade)}${s.events.map((id) => `<button type="button" class="link-btn" data-open-event="${esc(id)}">source</button>`).join(" ")}</div></div>`).join("")}</div>
+      <div class="stakes">${F.stakes.map((s) => { const qi = s.question ? qIndex(s.question) : -1; return `<div class="stake">${s.title ? `<h3>${esc(s.title)}</h3>` : ""}<p>${esc(s.text)}</p>
+        ${s.scope ? `<p class="scope-note">${esc(s.scope)}</p>` : ""}
+        ${s.note ? `<p class="stake-note">${esc(s.note)} ${srcBtns(s.note_events)}</p>` : ""}
+        <div class="row">${badge(s.grade)}${srcBtns(s.events)}${qi >= 0 ? ` <button type="button" class="link-btn" data-story-start="${qi}">Walk through it →</button>` : ""}</div></div>`; }).join("")}</div>
       <h2>Start with a question</h2>
       <div class="questions">${F.questions.map((q, qi) => `<button type="button" class="q-card" data-story-start="${qi}">
         <span><span class="q-title">${esc(q.title)}</span><span class="q-meta">${q.steps.length} steps, each with its sources</span></span><span class="go" aria-hidden="true">Walk through →</span></button>`).join("")}</div>

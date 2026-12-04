@@ -284,3 +284,22 @@ dl.glossary dd { margin: 0; color: var(--ink-2); }
 .map-wrap.story-on .map-note { display: none; }
 .q-card .q-title, .q-card .q-meta { display: block; }
 @media (min-width: 901px) { .map-wrap { display: flex; flex-direction: column; } #graph { flex: 1 1 auto; height: auto; min-height: 420px; } }
+
+/* Start page: what's a chip */
+.chips-sec { margin: 8px 0 18px; }
+.chip-groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.chip-group { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 14px; }
+.chip-group.nvidia { border-left: 4px solid var(--accent); }
+.chip-group.general { border-left: 4px solid var(--line); }
+.chip-group h3 { margin: 0 0 6px; font-size: 1.02rem; }
+.chip-group > p { margin: 0 0 6px; }
+.chip-group ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px; }
+.chip-group li p { margin: 0 0 4px; }
+.chip-group .row, .stake .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .82rem; }
+.scope-tag { display: inline-block; font-size: .72rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; padding: 1px 6px; border-radius: 4px; vertical-align: 2px; background: var(--line); color: var(--ink); }
+.scope-tag.nvidia { background: var(--accent); color: var(--bg); }
+.bridge { font-size: 1.05rem; font-weight: 600; margin: 14px 0 4px; }
+.stake h3 { margin: 0; font-size: 1rem; }
+.stake .stake-note { font-size: .9rem; border-left: 3px solid var(--line); padding-left: 8px; }
+.stake .scope-note { font-size: .82rem; color: var(--ink-2); font-style: italic; }
+.pill.contested { font-size: .75rem; }

@@ -223,6 +223,40 @@
   "note": ""
  },
  {
+  "id": "HK006",
+  "date": "2021-12-30",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Chip shortage pushed used-car prices up nearly 40% in 2021 (chips in general, not Nvidia)",
+  "desc": "Lead S013, opened. Michigan Public: new-vehicle production 'nose-dived from the computer chip shortage'; 'a nearly 40% increase in used car prices in 2021' per BLS CPI. Axios (Jan 13 2022): up 37% Dec-over-Dec (BLS via FRED). CS Monitor/AP (Jun 2021): 73 models of 1-3-year-old cars sold at auction above original sticker; Black Book +30%. No source mentions Nvidia. Automotive shortage was mostly legacy chips (see HK007). Using this under an Nvidia door would be a bait and switch.",
+  "actors": [
+   "automakers",
+   "US Bureau of Labor Statistics"
+  ],
+  "actors_as_written": [
+   "automakers",
+   "US Bureau of Labor Statistics"
+  ],
+  "themes": [
+   "chips_in_general"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "Michigan Public (Samilton, Dec 30 2021); Axios (Jan 13 2022); CS Monitor/AP (Jun 2021)",
+  "url": "https://www.michiganpublic.org/transportation-infrastructure/2021-12-30/used-car-prices-skyrocket-in-2021-due-to-new-car-shortage ; https://www.axios.com/2022/01/13/inflation-used-car-prices-surge ; https://csmonitor.com/Business/2021/0623/Why-used-cars-are-suddenly-costing-more-than-when-they-were-new",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "E001",
   "date": "2022-01-01",
   "precision": "approx",
@@ -325,6 +359,40 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK007",
+  "date": "2022-10-01",
+  "precision": "month",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Chicago Fed: a gas car has 1,000+ chips, 95% of them older 'legacy' chips",
+  "desc": "Lead S014, opened. Chicago Fed Letter No. 473 (Oct 2022), 'Why the Automotive Chip Crisis Isn't Over (Yet)', by Kristin Dziczek: 'Roland Berger estimates that of the more than 1,000 semiconductors in an average internal combustion engine vehicle, 95% are considered mature or legacy chips.' No Nvidia or GPU mention. This cuts against tying the car-price story to Nvidia: the shortage was in the cheap older chips, not the advanced AI chips this project tracks.",
+  "actors": [
+   "Federal Reserve Bank of Chicago",
+   "Roland Berger"
+  ],
+  "actors_as_written": [
+   "Federal Reserve Bank of Chicago",
+   "Roland Berger"
+  ],
+  "themes": [
+   "chips_in_general"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "Chicago Fed Letter No. 473 (Dziczek, Oct 2022)",
+  "url": "https://www.chicagofed.org/publications/chicago-fed-letter/2022/473",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
@@ -534,6 +602,53 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK011",
+  "date": "2023-01-04",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "CNN: 40 of 52 parts in one Iranian Shahed-136 came from 13 US companies (Nvidia not among those named)",
+  "desc": "Lead S020, opened via mirrors (kvia.com refuses fetches). CNN (Natasha Bertrand) on a Ukrainian intelligence assessment: 'Of the 52 components Ukrainians removed from the Iranian Shahed-136 drone, 40 appear to have been manufactured by 13 different American companies'. Named: Texas Instruments, Analog Devices, NXP USA, Onsemi, Hemisphere GNSS, International Rectifier (Infineon). Nvidia not named on any page read. Chips in general; a real 'US parts in enemy drones' hook, but not about Nvidia.",
+  "actors": [
+   "Iran",
+   "Ukraine GUR",
+   "Texas Instruments",
+   "Analog Devices",
+   "NXP USA",
+   "Onsemi",
+   "Hemisphere GNSS",
+   "Infineon"
+  ],
+  "actors_as_written": [
+   "Iran",
+   "Ukraine GUR",
+   "Texas Instruments",
+   "Analog Devices",
+   "NXP USA",
+   "Onsemi",
+   "Hemisphere GNSS",
+   "Infineon"
+  ],
+  "themes": [
+   "chips_in_general",
+   "weapons"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "CNN via Business & Human Rights Resource Centre; Euromaidan Press; CTV",
+  "url": "https://business-humanrights.org/en/latest-news/ukraine-single-iranian-attack-drone-found-to-contain-parts-from-more-than-dozen-us-companies-recent-investigation-shows-incl-cos-comments ; https://euromaidanpress.com/2023/01/04/ukraine-finds-components-from-at-least-13-us-companies-in-a-single-iranian-drone/",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
@@ -1294,6 +1409,168 @@
   "origin": "proposed",
   "source_thread": "end-use",
   "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK009",
+  "date": "2024-01-14",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Reuters tender review: more buyers named, and neither Nvidia nor its approved retailers were the suppliers",
+  "desc": "Lead S016, opened. Overlaps EU005-EU007 (same Reuters story); adds buyers not in project: Chongqing University (1 A100, tender required 'brand new'), Shandong Artificial Intelligence Institute (5 A100s, 290,000 yuan, from Shandong Chengxiang Electronic Technology), an unnamed PLA entity in Wuxi (3 A100s + 1 H100), a MIIT lab (1 H100), Tsinghua (2 H100s). 'Neither Nvidia nor retailers approved by the company were among the suppliers identified'; 'It was not clear how the suppliers have procured their Nvidia chips.' Nvidia: will act on unlawful resale. Yuan amount not converted or summed.",
+  "actors": [
+   "Chongqing University",
+   "Shandong Artificial Intelligence Institute",
+   "Shandong Chengxiang Electronic Technology",
+   "People's Liberation Army",
+   "Ministry of Industry and Information Technology",
+   "Tsinghua University",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Chongqing University",
+   "Shandong Artificial Intelligence Institute",
+   "Shandong Chengxiang Electronic Technology",
+   "People's Liberation Army",
+   "Ministry of Industry and Information Technology",
+   "Tsinghua University",
+   "Nvidia"
+  ],
+  "themes": [
+   "diversion_smuggling"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "Reuters via The Globe and Mail; Bloomberg stub",
+  "url": "https://www.theglobeandmail.com/business/international-business/article-chinas-military-and-government-acquire-nvidia-chips-despite-us-ban/ ; https://www.bloomberg.com/news/articles/2024-01-14/chinese-government-bought-nvidia-chips-despite-us-ban-reuters",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK010",
+  "date": "2024-04-01",
+  "precision": "approx",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Reuters/SCMP: Chinese research bodies got restricted Nvidia chips inside Super Micro, Dell and Gigabyte servers via 11 little-known retailers",
+  "desc": "Lead S017, opened and split. The lead merged two stories. This row is the 2024 one (SCMP 3260021, Reuters-based; exact date not in the text read; ~Apr 2024 is INF from article number). Buyers named: Chinese Academy of Sciences, Shandong Artificial Intelligence Institute, Hubei Earthquake Administration; not all universities and none called military-linked in the text read. 'The 11 sellers of the Nvidia chips were little-known Chinese retailers'; tenders fulfilled Nov 20 to Feb 28. Server makers 'said they complied with applicable US laws, but would investigate further'. Reuters could not tell whether pre-ban stockpiles were used. Not a Dell/Gigabyte/Supermicro sale edge. The lead's Yahoo link is the Mar 2026 Reuters story, already EU009/EU010.",
+  "actors": [
+   "Chinese Academy of Sciences",
+   "Shandong Artificial Intelligence Institute",
+   "Hubei Earthquake Administration",
+   "Super Micro Computer",
+   "Dell",
+   "Gigabyte",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Chinese Academy of Sciences",
+   "Shandong Artificial Intelligence Institute",
+   "Hubei Earthquake Administration",
+   "Super Micro Computer",
+   "Dell",
+   "Gigabyte",
+   "Nvidia"
+  ],
+  "themes": [
+   "diversion_smuggling"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "SCMP (Reuters-based)",
+  "url": "https://scmp.com/tech/tech-war/article/3260021/tech-war-china-acquired-us-restricted-nvidia-ai-chips-super-micro-dell-and-gigabyte-technology",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK013",
+  "date": "2024-04-12",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "US intelligence (via AP): China surged machine tool and microelectronics sales to Russia",
+  "desc": "Lead S022, opened. AP/PBS: 'China has surged sales to Russia of machine tools, microelectronics and other technology'; nearly 70% of Russia's ~$900M Q4 2023 machine-tool imports came from China. Two anonymous senior officials. Carnegie (Sher, May 6 2024) consistent. No Nvidia, GPU or AI-chip mention. Context only.",
+  "actors": [
+   "China",
+   "Russia",
+   "US intelligence"
+  ],
+  "actors_as_written": [
+   "China",
+   "Russia",
+   "US intelligence"
+  ],
+  "themes": [
+   "weapons",
+   "china_russia"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "AP via PBS NewsHour (Madhani, Apr 12 2024); Carnegie Politika (May 6 2024)",
+  "url": "https://www.pbs.org/newshour/world/u-s-intelligence-shows-china-is-surging-equipment-sales-to-russia-to-help-war-effort-in-ukraine-ap-says ; https://carnegieendowment.org/russia-eurasia/politika/2024/05/behind-the-scenes-chinas-increasing-role-in-russias-defense-industry",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK014",
+  "date": "2024-05-06",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Carnegie: China supplied about 90% of Russia's 2023 imports of G7 'high-priority' battlefield goods",
+  "desc": "Lead S023, opened and re-anchored. The lead's Moscow Times link is dated May 1 2026 (canonical URL), not Aug 4 2026, and was not read in full. Carnegie (Sher, May 6 2024), from Chinese customs data: 'China was responsible for approximately 90 percent of Russia's imports of goods covered under the G7's' high-priority list. That list is narrower than 'sanctioned tech'. No Nvidia mention. Context only.",
+  "actors": [
+   "China",
+   "Russia",
+   "Carnegie Endowment"
+  ],
+  "actors_as_written": [
+   "China",
+   "Russia",
+   "Carnegie Endowment"
+  ],
+  "themes": [
+   "weapons",
+   "china_russia"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "source": "Carnegie Politika (Sher, May 6 2024); Moscow Times citing Bloomberg (May 1 2026, not read in full)",
+  "url": "https://carnegieendowment.org/russia-eurasia/politika/2024/05/behind-the-scenes-chinas-increasing-role-in-russias-defense-industry ; https://www.themoscowtimes.com/2026/08/04/china-now-supplies-90-of-russias-sanctioned-tech-imports-bloomberg",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -2193,6 +2470,40 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK001",
+  "date": "2025-04-03",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Nvidia makes the custom chip inside the Nintendo Switch 2",
+  "desc": "Lead S008, opened. Nvidia blog: Switch 2 runs on a 'custom NVIDIA processor featuring an NVIDIA GPU', the result of work 'from system and chip design to a custom GPU'. Tom's Hardware: 'Nvidia, which makes the custom system on a chip'; Nvidia also powered the original Switch (Tegra X1). Recognition hook only: shows readers already own Nvidia products. Says nothing about Nvidia's China or political conduct.",
+  "actors": [
+   "Nvidia",
+   "Nintendo"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "Nintendo"
+  ],
+  "themes": [
+   "everyday_recognition"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "NVIDIA Blog (Muni Anda, Apr 3 2025); Tom's Hardware (Freedman, Apr 3 2025)",
+  "url": "https://blogs.nvidia.com/blog/nintendo-switch-2/ ; https://www.tomshardware.com/video-games/nintendo/nvidia-confirms-nintendo-switch-2-socs-ai-ray-tracing-features-keeps-real-specs-to-itself-for-now",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
@@ -3640,6 +3951,45 @@
   "note": ""
  },
  {
+  "id": "HK004",
+  "date": "2025-09-22",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "investment/guarantee",
+  "title": "OpenAI and Nvidia sign letter of intent for at least 10 GW of Nvidia systems",
+  "desc": "Lead S011, opened. Nvidia release: 'a letter of intent'; 'deploy at least 10 gigawatts of NVIDIA systems'; Nvidia 'intends to invest up to $100 billion in OpenAI progressively as each gigawatt is deployed'; first gigawatt in H2 2026 on Vera Rubin; details to be finalized. An intent to invest, not a purchase or revenue; never sum. The lead's 'ChatGPT runs largely on Nvidia' is NOT supported by either page: the 2023 Nvidia video says Azure's supercomputer was 'developed by NVIDIA and Microsoft Azure ... to host ChatGPT' but gives no share. Say 'ChatGPT was built and hosted on Nvidia-powered Microsoft computers' (DOC, 2023), not 'largely'. Whether the LOI was finalized was not checked.",
+  "actors": [
+   "Nvidia",
+   "OpenAI",
+   "Microsoft"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "OpenAI",
+   "Microsoft"
+  ],
+  "themes": [
+   "everyday_recognition"
+  ],
+  "amount": {
+   "usd_billions": 100.0,
+   "kind": null
+  },
+  "grade": "DOC",
+  "contested": false,
+  "source": "NVIDIA press release (Sep 22 2025); NVIDIA Technical Blog (Jun 12 2023)",
+  "url": "https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems ; https://developer.nvidia.com/blog/new-video-what-runs-chatgpt/",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "E066",
   "date": "2025-09-26",
   "precision": "day",
@@ -3896,6 +4246,40 @@
   "note": ""
  },
  {
+  "id": "HK008",
+  "date": "2025-10-17",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "First US-made Nvidia Blackwell wafer at TSMC Arizona; final packaging still in Taiwan",
+  "desc": "Lead S015, opened. Nvidia blog: 'the first NVIDIA Blackwell wafer produced on U.S. soil'. Axios confirms the event. Tom's Hardware subtitle: 'But advanced packaging is still conducted in Taiwan'; its body (read via summary only, not verbatim) says wafers go back to Taiwan and Nvidia had made its chips 'exclusively in Taiwan' apart from an early IBM exception. 'Mostly made in Taiwan' is REP; confirm verbatim before publishing.",
+  "actors": [
+   "Nvidia",
+   "TSMC"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "TSMC"
+  ],
+  "themes": [
+   "supply_chain"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "NVIDIA Blog (Oct 17 2025) [DOC]; Axios (Oct 17 2025); Tom's Hardware (Shilov, Oct 18 2025) [REP]",
+  "url": "https://blogs.nvidia.com/blog/tsmc-blackwell-manufacturing/ ; https://axios.com/2025/10/17/nvidia-tsmc-blackwell-wafer-arizona ; https://tomshardware.com/tech-industry/semiconductors/nvidia-and-tsmc-produce-the-first-blackwell-wafer-made-in-the-u-s-chips-still-need-to-be-shipped-back-to-taiwan-to-complete-the-final-product",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "E073",
   "date": "2025-10-26",
   "precision": "day",
@@ -3923,6 +4307,44 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK005",
+  "date": "2025-10-28",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "investment/guarantee",
+  "title": "Energy Department partners with Nvidia and Oracle on its largest AI supercomputer",
+  "desc": "Lead S012, opened (date corrected from 'Oct 2025' to Oct 28). DOE: 'a landmark public-private partnership to deliver the DOE's largest AI supercomputer'; Solstice with 100,000 Nvidia Blackwell GPUs and Equinox with 10,000, at Argonne; Equinox due 2026; model 'enables shared investments and shared computing power between government and industry'. Who pays and who owns is NOT stated. Argonne page failed to load. Hook: the government that sets Nvidia's export rules is also its partner and customer (that framing is INF).",
+  "actors": [
+   "US Department of Energy",
+   "Nvidia",
+   "Oracle",
+   "Argonne National Laboratory"
+  ],
+  "actors_as_written": [
+   "US Department of Energy",
+   "Nvidia",
+   "Oracle",
+   "Argonne National Laboratory"
+  ],
+  "themes": [
+   "everyday_government"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "DOE press release (Oct 28 2025)",
+  "url": "https://www.energy.gov/articles/energy-department-announces-new-partnership-nvidia-and-oracle-build-largest-doe-ai",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
@@ -5724,6 +6146,43 @@
   "note": ""
  },
  {
+  "id": "HK015",
+  "date": "2026-03-16",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "rule/regulation",
+  "title": "USCC: Chinese semiconductors and other parts found in Iranian drones; timeline of China's role after Operation Epic Fury",
+  "desc": "Lead S024, opened. USCC fact sheet (Mar 16 2026): 'Chinese components—including sensors, voltage converters, and semiconductors—have been found in Iranian drones'. USCC timeline (Sept 1 2026): Operation Epic Fury began Feb 28 2026; China helps Iran 'acquire dual-use technologies necessary for Iran's drones, ballistic missiles'. Timeline only partly read verbatim. No Nvidia mention: these are Chinese parts, not US ones. Congressional commission staff research = DOC of what USCC says, not an adjudicated finding.",
+  "actors": [
+   "US-China Economic and Security Review Commission",
+   "China",
+   "Iran"
+  ],
+  "actors_as_written": [
+   "US-China Economic and Security Review Commission",
+   "China",
+   "Iran"
+  ],
+  "themes": [
+   "weapons",
+   "china_iran"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "USCC fact sheet (Mar 16 2026); USCC timeline (Sept 1 2026)",
+  "url": "https://www.uscc.gov/sites/default/files/2026-03/China-Iran_Fact_Sheet_A_Short_Primer_on_the_Relationship.pdf ; https://www.uscc.gov/research/enabling-iran-timeline-chinas-role-during-and-after-operation-epic-fury",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "E116",
   "date": "2026-03-17",
   "precision": "day",
@@ -6202,6 +6661,47 @@
   "note": "[gap #1] The Nov 2, 2026 date was later vacated. The March 2027 (Fortune) and May 2027 dates remain unverified on the docket. Nvidia is not mentioned in the transcript."
  },
  {
+  "id": "HK017",
+  "date": "2026-04-03",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Think tanks trace Iran's drone parts to Chinese suppliers; a Chinese chip now replaces a US one in Shaheds",
+  "desc": "Lead S026, opened. Jamestown China Brief (Apr 3 2026; byline Nye and Sun, page metadata says Dennis Yang): components 'trace to the civilian manufacturing ecosystem' of China; a Chinese firm supplies 'integrated circuits that functionally replace U.S.-manufactured Xilinx Kintex-7' chips once found in Shaheds. Atlantic Council (Donovan and Ezratty, Mar 25 2026): an 'Axis of Evasion' of China, Russia and Iran. Analysis, not records. No Nvidia mention.",
+  "actors": [
+   "Jamestown Foundation",
+   "Atlantic Council",
+   "China",
+   "Iran",
+   "Xilinx"
+  ],
+  "actors_as_written": [
+   "Jamestown Foundation",
+   "Atlantic Council",
+   "China",
+   "Iran",
+   "Xilinx"
+  ],
+  "themes": [
+   "weapons",
+   "china_iran"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "Jamestown China Brief Vol 26 Iss 7; Atlantic Council dispatch",
+  "url": "https://jamestown.org/prc-supply-chain-ecosystem-behind-irans-drone-campaign/ ; https://www.atlanticcouncil.org/dispatches/from-drones-to-rocket-fuel-china-and-russia-are-helping-iran-through-supply-chains/",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
   "id": "N017",
   "date": "2026-04-09",
   "precision": "day",
@@ -6269,6 +6769,53 @@
   "origin": "proposed",
   "source_thread": "teter",
   "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK012",
+  "date": "2026-04-16",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Ukraine intelligence: nearly 60% of parts it has catalogued in Russian and Iranian-design weapons come from US-headquartered firms",
+  "desc": "Lead S021, opened. Türkiye Today, GUR official response: 'Nearly 60% of all components are manufactured by enterprises headquartered in the United States'; the article's own lead says 'foreign components'. Base: 5,626 components in 195 weapon types (2,805 in 79 drone types). 'Headquartered' is not 'made in the US'. Nvidia is one of five US firms the article lists (with TI, Analog Devices, Micron, Xilinx). DroneXL (Mar 2 2026) does NOT carry the 60% figure. Scope ambiguous, so contested.",
+  "actors": [
+   "Ukraine GUR",
+   "Russia",
+   "Iran",
+   "Nvidia",
+   "Texas Instruments",
+   "Analog Devices",
+   "Micron",
+   "Xilinx"
+  ],
+  "actors_as_written": [
+   "Ukraine GUR",
+   "Russia",
+   "Iran",
+   "Nvidia",
+   "Texas Instruments",
+   "Analog Devices",
+   "Micron",
+   "Xilinx"
+  ],
+  "themes": [
+   "chips_in_general",
+   "weapons"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "source": "Türkiye Today (Kokcu, Apr 16 2026); DroneXL (Mar 2 2026)",
+  "url": "https://www.turkiyetoday.com/world/60-of-russian-iranian-drone-parts-are-us-made-says-ukrainian-intelligence-3218207 ; https://dronexl.co/2026/03/02/ukraine-gur-russian-drones-foreign-parts/",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -6407,6 +6954,54 @@
   "origin": "proposed",
   "source_thread": "end-use",
   "proposal_type": "new",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK016",
+  "date": "2026-05-08",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "sanction",
+  "title": "Treasury sanctions 10 people and companies in China, Hong Kong, UAE, Belarus and Iran for aiding Iran's weapons and Shahed drones",
+  "desc": "Lead S025, opened. Reuters via The Star (May 9 2026): sanctions on '10 individuals and companies ... over accusations they aided Iran's efforts to secure weapons and the raw materials needed to build its Shahed drones'. Named: Yushita Shanghai International Trade, Hitex Insulation Ningbo, Pishgam Electronic Safeh, Elite Energy FZCO (Dubai), HK Hesin Industry, Mustad Ltd (HK), Armory Alliance (Belarus). No chips or Nvidia. Treasury release itself not opened (would be DOC).",
+  "actors": [
+   "US Treasury",
+   "Yushita Shanghai International Trade",
+   "Hitex Insulation Ningbo",
+   "Pishgam Electronic Safeh",
+   "Elite Energy FZCO",
+   "HK Hesin Industry",
+   "Mustad Ltd",
+   "Armory Alliance"
+  ],
+  "actors_as_written": [
+   "US Treasury",
+   "Yushita Shanghai International Trade",
+   "Hitex Insulation Ningbo",
+   "Pishgam Electronic Safeh",
+   "Elite Energy FZCO",
+   "HK Hesin Industry",
+   "Mustad Ltd",
+   "Armory Alliance"
+  ],
+  "themes": [
+   "weapons",
+   "sanctions",
+   "china_iran"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "source": "Reuters via The Star (May 9 2026)",
+  "url": "https://www.thestar.com.my/news/world/2026/05/09/us-imposes-sanctions-on-companies-it-accuses-of-aiding-iran039s-weapons-sector",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
   "modifies": "",
   "related": [],
   "status": "active",
@@ -7946,6 +8541,40 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK003",
+  "date": "2026-09-11",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "About 9 in 10 desktop graphics cards shipped are Nvidia's (Jon Peddie Research)",
+  "desc": "Lead S010, opened. Tom's Hardware (Sep 11 2026) citing JPR: Q2 2026 desktop add-in card shipments 12.5M units; 'Nvidia remained the undisputed leader of the market with around 90% market share'. PCWorld (Mar 9 2026), JPR Q4 2025: body says 'over 90 percent'; the 94% appears only in the headline. Unit shipments, not revenue. Use '9 in 10', not 94%. JPR's own release not opened.",
+  "actors": [
+   "Nvidia",
+   "Jon Peddie Research"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "Jon Peddie Research"
+  ],
+  "themes": [
+   "everyday_recognition"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "source": "Tom's Hardware (Shilov, Sep 11 2026); PCWorld (Hachman, Mar 9 2026)",
+  "url": "https://www.tomshardware.com/pc-components/gpus/desktop-graphics-card-shipments-hit-four-year-high-of-12-5-million-despite-increasing-prices-nvidia-takes-90-percent-share-as-gamers-rush-to-beat-looming-price-spikes ; https://www.pcworld.com/article/3079686/nvidia-dominates-pc-graphics-cards-eating-94-of-the-market.html",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
@@ -10264,6 +10893,52 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": "",
+  "flag": "",
+  "note": ""
+ },
+ {
+  "id": "HK002",
+  "date": "2026-11-13",
+  "precision": "day",
+  "thread": "HOOKS",
+  "type": "reporting/revelation",
+  "title": "Nvidia car computers are in Volvo, Polestar, Xiaomi and other models; Mercedes and Toyota are building on them",
+  "desc": "Lead S009, opened. Il Sole 24 Ore (Nov 13 2026): Volvo EX90 launched on Drive AGX Orin and Xavier; ES90 and EX60 use Orin; Polestar 3 uses Nvidia; Xiaomi SU7 top versions use two Drive Orin; Lynk & Co 900 uses Drive Thor; BYD uses Drive/Orin for driver-assistance and picked Thor for future cars. Toyota 'has chosen' Orin 'to develop future' systems (planned, not shipping per source). Mercedes CLA: Nvidia DRIVE AV software 'expected by end of this year' (Nvidia blog, Jan 2026). Nvidia CES 2025 release lists BYD, JLR, Li Auto, Lucid, Mercedes-Benz, NIO, Rivian, Volvo, Xiaomi, ZEEKR as adopting DRIVE AGX. Mix of shipping and planned; say which. Recognition hook only.",
+  "actors": [
+   "Nvidia",
+   "Mercedes-Benz",
+   "Volvo Cars",
+   "Polestar",
+   "Toyota",
+   "BYD",
+   "Xiaomi",
+   "Geely"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "Mercedes-Benz",
+   "Volvo Cars",
+   "Polestar",
+   "Toyota",
+   "BYD",
+   "Xiaomi",
+   "Geely"
+  ],
+  "themes": [
+   "everyday_recognition"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "source": "Il Sole 24 Ore (Pini, Nov 13 2026) [REP]; NVIDIA Blog (Jan 5 2026) [DOC]; NVIDIA press release (Jan 6 2025) [DOC]",
+  "url": "https://en.ilsole24ore.com/art/nvidia-is-featured-in-cars-from-mercedes-volvo-and-toyota-as-well-as-chinese-brands-such-as-geely-xiaomi-and-byd-AJ0sU6FC ; https://blogs.nvidia.com/blog/drive-av-software-mercedes-benz-cla/ ; https://investor.nvidia.com/news/press-release-details/2025/Toyota-Aurora-and-Continental-Join-Growing-List-of-NVIDIA-Partners-Rolling-Out-Next-Generation-Highly-Automated-and-Autonomous-Vehicle-Fleets/",
+  "origin": "proposed",
+  "source_thread": "hooks",
+  "proposal_type": "",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": "",
   "flag": "",
   "note": ""
