@@ -116,17 +116,26 @@
     return ev.grade === "DOC" ? "filing" : ev.grade === "REP" ? "news" : "";
   }
   const srcSvg = (k) => `<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${SRC_ICON[k]}</svg>`;
-  // one record: a chip that opens it; ids not in the data render as plain text
-  function srcChip(id, more, cls) {
+  // The outlet or record a reader would recognise ("Bloomberg", "SDNY indictment"), from the event's source line.
+  // Empty when the source line is too long or vague to shorten cleanly; the chip then shows the record id.
+  function outletName(ev) {
+    const s = String(ev.source || "").split(";")[0].replace(/\s*\([^)]*\)/g, "").replace(/\s+via\s+.*$/i, "").split(",")[0]
+      .replace(/\s+\d{1,2}(:\d\d)?\s*[ap]m$/i, "").replace(/\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?\s+\d{1,2},?\s+\d{4}$/, "").replace(/\s+\d{4}-\d+$/, "").trim();
+    return s && s.length <= 26 && !/^(reporting|implied)\b/i.test(s) ? s : "";
+  }
+  // one record: a chip that opens it; ids not in the data render as plain text.
+  // named: show the outlet instead of the record id (the id stays in the tooltip, for screen readers and in the record itself).
+  function srcChip(id, more, cls, named) {
     const ev = eventsById.get(id);
     if (!ev) return `<span class="src-chip none">${esc(id)}</span>`;
     const k = srcKind(ev);
     const what = k ? SRC_LABEL[k] : "Record";
-    return `<button type="button" class="src-chip${cls ? " " + cls : ""}" data-open-event="${esc(id)}" title="${esc(what)} · ${esc(fmtDate(ev.date, ev.precision))}">${k ? srcSvg(k) : ""}<span class="sr-only">${esc(what)}, record </span>${esc(id)}${more ? `<span class="more">+${more}</span>` : ""}</button>`;
+    const name = named ? outletName(ev) : "";
+    return `<button type="button" class="src-chip${cls ? " " + cls : ""}" data-open-event="${esc(id)}" title="${esc(what)} · ${esc(fmtDate(ev.date, ev.precision))} · record ${esc(id)}">${k ? srcSvg(k) : ""}<span class="sr-only">${esc(what)}, ${name ? "" : "record "}</span>${esc(name || id)}${name ? `<span class="sr-only">, record ${esc(id)}</span>` : ""}${more ? `<span class="more">+${more}</span>` : ""}</button>`;
   }
-  const srcChips = (list, cls) => (list || []).map((id) => srcChip(id, 0, cls)).join("");
+  const srcChips = (list, cls, named) => (list || []).map((id) => srcChip(id, 0, cls, named)).join("");
   // several records behind one claim: the first, then "+n"
-  const srcFirst = (list) => (list && list.length ? srcChip(list[0], list.length - 1) : "");
+  const srcFirst = (list, named) => (list && list.length ? srcChip(list[0], list.length - 1, "", named) : "");
 
   // ------------------------------------------------------------ photos (assets/photos.js, hand-kept)
   function photoFig(key) {
@@ -613,12 +622,32 @@
 
   // ------------------------------------------------------------ dialog
   const dlg = $("#dlg");
-  function openEvent(id) {
+  let dlgReturn = null; // the control that opened the dialog, focused again on close
+  function showDlg(from) {
+    if (!dlg.open) dlgReturn = from || document.activeElement;
+    if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute("open", "");
+    $("#dlg-body").scrollTop = 0;
+  }
+  function openEvent(id, from) {
     const ev = eventsById.get(id);
     if (!ev) return;
-    $("#dlg-body").innerHTML = eventCard(ev, false);
-    if (typeof dlg.showModal === "function") { if (!dlg.open) dlg.showModal(); } else dlg.setAttribute("open", "");
+    // opened from inside a profile: keep a way back to it
+    const back = dlg.open && dlg.classList.contains("wide") && state.acProfile ? nodesById.get(state.acProfile) : null;
+    dlg.classList.remove("wide");
+    dlg.setAttribute("aria-label", "Event detail");
+    $("#dlg-body").innerHTML = (back ? `<button type="button" class="link-btn dlg-back" data-ac-profile="${esc(back.id)}">← Back to ${esc(back.label)}</button>` : "") + eventCard(ev, false);
+    showDlg(from);
   }
+  function openProfile(id, from) {
+    const n = nodesById.get(id);
+    if (!n) return;
+    state.acProfile = id;
+    dlg.classList.add("wide");
+    dlg.setAttribute("aria-label", `Profile: ${n.label}`);
+    $("#dlg-body").innerHTML = `<div class="prof">${profile(n)}</div>`;
+    showDlg(from);
+  }
+  dlg.addEventListener("close", () => { if (dlgReturn && document.contains(dlgReturn)) dlgReturn.focus({ preventScroll: true }); dlgReturn = null; });
   $("#dlg-close").onclick = () => dlg.close();
   dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close(); });
 
@@ -660,20 +689,20 @@
     const ac = e.target.closest("[data-ac-profile],[data-ac-group],[data-ac-open],[data-cx-actor]");
     if (ac) {
       e.preventDefault();
-      if (ac.dataset.acProfile) { state.acProfile = ac.dataset.acProfile; renderActors(); const pr = $("#ac-profile"); if (pr) { pr.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); pr.focus({ preventScroll: true }); } }
-      else if (ac.dataset.acGroup) { state.acGroup = state.acGroup === ac.dataset.acGroup ? "" : ac.dataset.acGroup; renderActors(); }
+      if (ac.dataset.acProfile) openProfile(ac.dataset.acProfile, ac);
+      else if (ac.dataset.acGroup !== undefined) { state.acGroup = state.acGroup === ac.dataset.acGroup ? "" : ac.dataset.acGroup; renderActors(); }
       else if (ac.dataset.acOpen) { state.acOpen.add(ac.dataset.acOpen); renderActors(); }
-      else if (ac.dataset.cxActor) { state.cxActor = ac.dataset.cxActor; go("contradictions"); const id = ac.dataset.cxId; if (id) { const el = document.getElementById("cx-" + id); if (el) el.scrollIntoView({ block: "start" }); } }
+      else if (ac.dataset.cxActor) { if (dlg.open) { dlgReturn = null; dlg.close(); } state.cxActor = ac.dataset.cxActor; go("contradictions"); const id = ac.dataset.cxId; if (id) { const el = document.getElementById("cx-" + id); if (el) el.scrollIntoView({ block: "start" }); } }
       return;
     }
     const t = e.target.closest("[data-node],[data-edge],[data-open-event],[data-tl-node],[data-clear-sel]");
     if (!t) return;
-    if (t.dataset.openEvent) { e.preventDefault(); openEvent(t.dataset.openEvent); return; }
+    if (t.dataset.openEvent) { e.preventDefault(); openEvent(t.dataset.openEvent, t); return; }
     if (t.dataset.clearSel !== undefined) { e.preventDefault(); select(null); return; }
-    if (t.dataset.tlNode) { e.preventDefault(); state.sel = { type: "node", id: t.dataset.tlNode }; go("timeline"); return; }
-    if (dlg.open) dlg.close();
+    if (t.dataset.tlNode) { e.preventDefault(); if (dlg.open) { dlgReturn = null; dlg.close(); } state.sel = { type: "node", id: t.dataset.tlNode }; go("timeline"); return; }
+    if (dlg.open) { dlgReturn = null; dlg.close(); }
     if (t.dataset.node) { e.preventDefault(); if (state.view !== "map") go("map", true); select({ type: "node", id: t.dataset.node }); }
-    else if (t.dataset.edge) { e.preventDefault(); select({ type: "edge", id: t.dataset.edge }); }
+    else if (t.dataset.edge) { e.preventDefault(); if (state.view !== "map") go("map", true); select({ type: "edge", id: t.dataset.edge }); }
   });
 
   // ------------------------------------------------------------ list views
@@ -806,18 +835,32 @@
     if (first && !INTERNAL_NOTE.test(first) && first.length <= 90) return first;
     return groupName[n.group] || "";
   }
-  const tieLine = (e) => `<span class="tie-line ${e.contested ? "CON" : esc(e.grade)}" aria-hidden="true"></span>`;
-  const tieGradeText = (e) => (e.contested ? "Contested" : GRADE_NAME[e.grade] || e.grade);
-  function bestTie(n) {
+  const tieBadge = (e) => (e.contested ? `<span class="badge CONTESTED">Contested</span>` : badge(e.grade));
+    function bestTie(n) {
     const rank = { DOC: 0, REP: 1, INF: 2, SPEC: 3 };
     return edges.filter((e) => e.source === n.id || e.target === n.id).sort((a, b) => (rank[a.grade] - rank[b.grade]) || String(b.start).localeCompare(String(a.start)))[0];
   }
+  // "Why they matter" lines are hand-written (assets/why.js). The badge is the weakest grade among the records cited,
+  // so a line never looks more solid than its weakest source.
+  const GRADE_RANK = { DOC: 0, REP: 1, INF: 2, SPEC: 3 };
+  function whyBlock(n) {
+    const w = (window.NV_WHY || {})[n.id];
+    if (!w || !w.text) return "";
+    const ids = (w.sources || []).filter((id) => eventsById.has(id));
+    const weakest = ids.map((id) => eventsById.get(id).grade).filter((g) => g in GRADE_RANK).sort((a, b) => GRADE_RANK[b] - GRADE_RANK[a])[0];
+    return `<p class="ac-why">${esc(w.text)}</p>${ids.length ? `<div class="meta-row">${weakest ? badge(weakest) : ""}${srcChips(ids, "", true)}</div>` : ""}`;
+  }
+  const dash = (k) => (k ? k : "—");
   function actorCard(n) {
     const t = bestTie(n);
+    const why = whyBlock(n);
+    const lead = why
+      || (t ? `<p class="ac-line">${t.sentence ? esc(t.sentence) : edgeLine(t)}</p><div class="meta-row">${badge(t.grade)}${srcFirst(t.basis_ids, true)}</div>`
+        : `<p class="ac-line">Named in ${n.events} records, but no source yet ties ${n.kind === "person" ? "them" : "it"} directly to another name here.</p>`);
     return `<li class="ac-card" style="--side:var(--g-${esc(n.group)})">
       <div class="ac-who">${mono(n)}<div><h4>${esc(n.label)}</h4><p class="meta">${esc(roleLine(n))}</p></div></div>
-      ${t ? `<p class="ac-line">${t.sentence ? esc(t.sentence) : edgeLine(t)}</p><div class="meta-row">${badge(t.grade)}${srcFirst(t.basis_ids)}</div>` : `<p class="ac-line">Named in ${n.events} records, but no source yet ties ${n.kind === "person" ? "them" : "it"} directly to another name here.</p>`}
-      <dl class="ac-counts"><div><dt>Records</dt><dd>${n.events}</dd></div><div><dt>Sourced ties</dt><dd>${relCount.get(n.id) || 0}</dd></div><div><dt>Disputed accounts</dt><dd>${cxFor(n).length}</dd></div></dl>
+      ${lead}
+      <dl class="ac-counts"><div><dt>Records</dt><dd>${n.events}</dd></div><div><dt>Ties</dt><dd>${dash(relCount.get(n.id))}</dd></div><div><dt>Disputed</dt><dd>${dash(cxFor(n).length)}</dd></div></dl>
       <button type="button" class="link-btn" data-ac-profile="${esc(n.id)}">See ${n.kind === "person" ? "their" : "its"} ties and disputes</button></li>`;
   }
   function profile(n) {
@@ -829,11 +872,11 @@
     const cx = cxFor(n);
     const evs = nodeEvents(n.id);
     const dated = mine.filter((e) => e.start);
-    return `<div class="ac-prof-head">${mono(n, "lg")}<div><p class="eyebrow">Profile · ${esc(groupName[n.group])}</p><h3>${esc(n.label)}</h3>${n.note && !INTERNAL_NOTE.test(n.note) ? `<p class="sec-lede">${esc(n.note)}</p>` : ""}
+    return `<div class="ac-prof-head">${mono(n, "lg")}<div><p class="eyebrow">Profile · ${esc(groupName[n.group])}</p><h3 id="prof-h">${esc(n.label)}</h3>${n.note && !INTERNAL_NOTE.test(n.note) ? `<p class="sec-lede">${esc(n.note)}</p>` : ""}
         <div class="btn-row"><button type="button" class="btn" data-node="${esc(n.id)}">Show on the map</button><a class="btn" href="#timeline" data-tl-node="${esc(n.id)}">${evs.length} records on the timeline</a></div></div></div>
-      <div class="tie-key"><strong>How to read a tie</strong>${["DOC", "REP", "INF", "CON"].map((g) => `<span><span class="tie-line ${g}" aria-hidden="true"></span>${g === "CON" ? "Contested" : GRADE_NAME[g]}</span>`).join("")}<span>${srcSvg("filing")} filing ${srcSvg("news")} news report ${srcSvg("statement")} statement</span></div>
+      <div class="tie-key"><strong>How to read a tie</strong><span>The label says how solid it is:</span>${["DOC", "REP", "INF"].map(badge).join("")}<span class="badge CONTESTED">Contested</span><span>The icon says what kind of record:</span><span>${srcSvg("filing")} filing ${srcSvg("news")} news report ${srcSvg("statement")} statement</span></div>
       ${mine.length ? `<p class="meta">${mine.length} sourced tie${mine.length === 1 ? "" : "s"}${dated.length ? `, dated ${esc(fmtStart(dated.map((e) => e.start).sort()[0]))} to ${esc(fmtStart(dated.map((e) => e.start).sort().pop()))}` : ""}.</p>
-      <div class="tie-groups">${groups.filter(([, l]) => l.length).map(([title, l]) => `<section class="tie-group"><h4>${esc(title)} <span class="meta">${l.length}</span></h4><ul>${l.slice().sort(byDate).map((e) => `<li class="tie">${tieLine(e)}<button type="button" class="tie-text" data-edge="${esc(e.id)}"><span class="sr-only">${esc(tieGradeText(e))}: </span>${esc(e.sentence || `${lab(e.source)} ${e.relation} ${lab(e.target)}`)}</button>${srcFirst(e.basis_ids)}<span class="tie-when">${esc(e.end && e.end !== e.start ? fmtEdgeDate(e.start, e.end) : fmtStart(e.start))}</span></li>`).join("")}</ul></section>`).join("")}</div>`
+      <div class="tie-groups">${groups.filter(([, l]) => l.length).map(([title, l]) => `<section class="tie-group"><h4>${esc(title)} <span class="meta">${l.length}</span></h4><ul>${l.slice().sort(byDate).map((e) => `<li class="tie">${tieBadge(e)}<button type="button" class="tie-text" data-edge="${esc(e.id)}">${esc(e.sentence || `${lab(e.source)} ${e.relation} ${lab(e.target)}`)}</button>${srcFirst(e.basis_ids, true)}<span class="tie-when">${esc(e.end && e.end !== e.start ? fmtEdgeDate(e.start, e.end) : fmtStart(e.start))}</span></li>`).join("")}</ul></section>`).join("")}</div>`
         : `<p class="callout soft">Named in ${n.events} records, but no source yet ties ${n.kind === "person" ? "them" : "it"} directly to another name here.</p>`}
       ${cx.length ? `<h4 class="ac-sub">Where accounts of ${esc(n.label)} don't match <span class="meta">${cx.length}</span></h4>
         <ul class="cx-rows">${cx.slice(0, 5).map((c) => `<li>${statusMark(c.status_kind)}<a href="#contradictions" data-cx-actor="${esc(n.id)}" data-cx-id="${esc(c.id)}">${esc(c.topic)}</a><span class="meta">${c.sides.length} accounts</span></li>`).join("")}</ul>
@@ -844,18 +887,15 @@
     const groups = D.groups.map((g) => [g, D.nodes.filter((n) => n.group === g.id)]).filter(([, l]) => l.length).sort((a, b) => b[1].length - a[1].length);
     const total = D.nodes.length;
     const top = D.nodes.filter((n) => n.id !== SUBJECT).slice().sort((a, b) => b.events - a.events).slice(0, 7);
-    if (!state.acProfile || !nodesById.has(state.acProfile)) {
-      state.acProfile = D.nodes.filter((n) => n.kind === "person").slice().sort((a, b) => (relCount.get(b.id) || 0) - (relCount.get(a.id) || 0))[0].id;
-    }
     $("#ac-top").innerHTML = `<div class="ac-hero"><div class="sec-head"><p class="eyebrow">Who's who</p>
         <h2 id="ac-h">${total} names appear in these records. Start with the ${top.length} who come up most.</h2>
         <p class="sec-lede">People here are tied to each other only by a court filing, a government record or news reporting, and every tie says which. No one is linked just for showing up in the same story.</p></div>${photoFig("actors")}</div>
-      <section class="ac-sides" aria-labelledby="ac-sides-h"><div class="ac-sides-head"><h3 id="ac-sides-h">Which side of the story they're on</h3><p class="meta">All ${total}, one block per name. Choose a side to list only them below.</p></div>
-        <div class="sides-bar" role="group" aria-label="Filter the list by side">${groups.map(([g, l]) => `<button type="button" data-ac-group="${esc(g.id)}" aria-pressed="${state.acGroup === g.id}" aria-label="${esc(g.name)}: ${l.length}" style="flex:${l.length} 1 0;background:var(--g-${esc(g.id)})"></button>`).join("")}</div>
-        <ul class="sides-key">${groups.map(([g, l]) => `<li><button type="button" data-ac-group="${esc(g.id)}" aria-pressed="${state.acGroup === g.id}"><span class="dot" style="background:var(--g-${esc(g.id)})"></span>${esc(g.name)}<strong>${l.length}</strong></button></li>`).join("")}</ul></section>
       <section class="ac-seven" aria-labelledby="ac-seven-h"><h3 id="ac-seven-h">The ${top.length} who come up most</h3><p class="meta">Ranked by how many records name them, ${esc(SUBJECT)} itself aside. A circle is a person; a square is an organization.</p>
-        <ol class="ac-cards">${top.map(actorCard).join("")}</ol></section>
-      <section class="ac-profile" id="ac-profile" aria-live="polite" tabindex="-1">${profile(nodesById.get(state.acProfile))}</section>`;
+        <ol class="ac-cards">${top.map(actorCard).join("")}</ol></section>`;
+    // side filter sits right above the list it filters
+    $("#ac-sides").innerHTML = `<p class="ac-sides-label" id="ac-sides-l">Show one side</p><ul class="sides-key" aria-labelledby="ac-sides-l">
+        <li><button type="button" data-ac-group="" aria-pressed="${!state.acGroup}"><span class="dot all" aria-hidden="true"></span>Everyone<strong>${total}</strong></button></li>
+        ${groups.map(([g, l]) => `<li><button type="button" data-ac-group="${esc(g.id)}" aria-pressed="${state.acGroup === g.id}"><span class="dot" style="background:var(--g-${esc(g.id)})" aria-hidden="true"></span>${esc(g.name)}<strong>${l.length}</strong></button></li>`).join("")}</ul>`;
     const fam = (D.family || []).filter((f) => !q || Object.values(f).join(" ").toLowerCase().includes(q));
     const rank = (v) => /^yes/i.test(v) ? 0 : /indirect|competitor/i.test(v) ? 1 : 2;
     const grades = (g) => (g || "").split("/").map((x) => x.trim()).filter((x) => GRADE_NAME[x]).map(badge).join(" ");
@@ -878,13 +918,13 @@
       const open = q || state.acGroup === g.id || state.acOpen.has(g.id);
       const shown = open ? ns : ns.slice(0, LIMIT);
       return `<section class="actor-group"><h4><span class="dot" style="background:var(--g-${esc(g.id)})"></span>${esc(g.name)} <span class="meta">${ns.length}</span></h4>
-        <div class="table-scroll"><table class="data ac-table"><thead><tr><th scope="col">Name</th><th scope="col">Who they are</th><th scope="col">Records</th><th scope="col" class="num">Ties</th><th scope="col" class="num">Disputed</th></tr></thead><tbody>
-        ${shown.map((n) => { const k = cxFor(n).length; return `<tr><th scope="row"><button type="button" class="link-btn" data-ac-profile="${esc(n.id)}">${esc(n.label)}</button></th><td>${esc(roleLine(n))}</td><td><span class="ev-bar"><span style="width:${Math.max(4, Math.round((Math.min(n.events, maxEv) / maxEv) * 120))}px;background:var(--g-${esc(g.id)})" aria-hidden="true"></span>${n.events}</span></td><td class="num">${relCount.get(n.id) || 0}</td><td class="num">${k || "—"}</td></tr>`; }).join("")}
+        <div class="table-scroll"><table class="data ac-table"><thead><tr><th scope="col">Name</th><th scope="col">Records</th><th scope="col" class="num">Ties</th><th scope="col" class="num">Disputed</th></tr></thead><tbody>
+        ${shown.map((n) => { const k = cxFor(n).length; const role = roleLine(n); return `<tr><th scope="row"><button type="button" class="link-btn" data-ac-profile="${esc(n.id)}">${esc(n.label)}</button>${role && role !== g.name ? `<span class="ac-role">${esc(role)}</span>` : ""}</th><td><span class="ev-bar"><span style="width:${Math.max(4, Math.round((Math.min(n.events, maxEv) / maxEv) * 120))}px;background:var(--g-${esc(g.id)})" aria-hidden="true"></span>${n.events}</span></td><td class="num">${dash(relCount.get(n.id))}</td><td class="num">${dash(k)}</td></tr>`; }).join("")}
         </tbody></table></div>
         ${ns.length > shown.length ? `<button type="button" class="link-btn" data-ac-open="${esc(g.id)}">Show all ${ns.length}</button>` : ""}</section>`;
     }).join("");
-    $("#ac-filter-note").innerHTML = state.acGroup ? `Showing ${esc(groupName[state.acGroup])} only. <button type="button" class="link-btn" data-ac-group="${esc(state.acGroup)}">Show every side</button>` : "";
-    $("#ac-list").innerHTML = famHtml + (list || '<p class="meta">No names match.</p>');
+    $("#ac-filter-note").innerHTML = state.acGroup ? `Showing ${esc(groupName[state.acGroup])} only. <button type="button" class="link-btn" data-ac-group="">Show everyone</button>` : "";
+    $("#ac-list").innerHTML = (list || '<p class="meta">No names match.</p>') + famHtml;
   }
 
   function renderAbout() {
