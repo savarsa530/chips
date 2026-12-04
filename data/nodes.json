@@ -60,6 +60,15 @@
   "not_drawn": []
  },
  {
+  "id": "Analog Devices",
+  "group": "other",
+  "kind": "",
+  "label": "Analog Devices",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
   "id": "Andy Kim",
   "group": "washington",
   "kind": "person",
@@ -127,6 +136,42 @@
   "group": "market",
   "kind": "company",
   "label": "Apple",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Argonne National Laboratory",
+  "group": "other",
+  "kind": "",
+  "label": "Argonne National Laboratory",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Armory Alliance",
+  "group": "other",
+  "kind": "",
+  "label": "Armory Alliance",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Atlantic Council",
+  "group": "other",
+  "kind": "",
+  "label": "Atlantic Council",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "BYD",
+  "group": "other",
+  "kind": "",
+  "label": "BYD",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -220,6 +265,15 @@
   "not_drawn": []
  },
  {
+  "id": "Carnegie Endowment",
+  "group": "other",
+  "kind": "",
+  "label": "Carnegie Endowment",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Catherine Cortez Masto",
   "group": "washington",
   "kind": "person",
@@ -284,6 +338,33 @@
   "group": "market",
   "kind": "company",
   "label": "Charles Schwab",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "China",
+  "group": "other",
+  "kind": "",
+  "label": "China",
+  "note": "",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Chinese Academy of Sciences",
+  "group": "other",
+  "kind": "",
+  "label": "Chinese Academy of Sciences",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Chongqing University",
+  "group": "other",
+  "kind": "",
+  "label": "Chongqing University",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -429,7 +510,7 @@
   "kind": "company",
   "label": "Dell",
   "note": "",
-  "events": 2,
+  "events": 3,
   "not_drawn": [
    23
   ]
@@ -467,6 +548,15 @@
   "not_drawn": []
  },
  {
+  "id": "Elite Energy FZCO",
+  "group": "other",
+  "kind": "",
+  "label": "Elite Energy FZCO",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Elizabeth Warren",
   "group": "washington",
   "kind": "person",
@@ -482,6 +572,15 @@
   "label": "Federal Reserve",
   "note": "",
   "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Federal Reserve Bank of Chicago",
+  "group": "other",
+  "kind": "",
+  "label": "Federal Reserve Bank of Chicago",
+  "note": "",
+  "events": 1,
   "not_drawn": []
  },
  {
@@ -503,15 +602,33 @@
   "not_drawn": []
  },
  {
+  "id": "Geely",
+  "group": "other",
+  "kind": "",
+  "label": "Geely",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Gigabyte",
   "group": "server_makers",
   "kind": "company",
   "label": "Gigabyte",
   "note": "",
-  "events": 1,
+  "events": 2,
   "not_drawn": [
    23
   ]
+ },
+ {
+  "id": "HK Hesin Industry",
+  "group": "other",
+  "kind": "",
+  "label": "HK Hesin Industry",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
  },
  {
   "id": "Harbin Institute of Technology",
@@ -531,6 +648,24 @@
   "label": "Harvey C. Jones",
   "note": "Nvidia director.",
   "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Hemisphere GNSS",
+  "group": "other",
+  "kind": "",
+  "label": "Hemisphere GNSS",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Hitex Insulation Ningbo",
+  "group": "other",
+  "kind": "",
+  "label": "Hitex Insulation Ningbo",
+  "note": "",
+  "events": 1,
   "not_drawn": []
  },
  {
@@ -609,6 +744,15 @@
   "not_drawn": []
  },
  {
+  "id": "Hubei Earthquake Administration",
+  "group": "other",
+  "kind": "",
+  "label": "Hubei Earthquake Administration",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "IREN",
   "group": "market",
   "kind": "company",
@@ -628,6 +772,15 @@
    16,
    17
   ]
+ },
+ {
+  "id": "Infineon",
+  "group": "other",
+  "kind": "",
+  "label": "Infineon",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
  },
  {
   "id": "Inspur",
@@ -655,7 +808,7 @@
   "kind": "state",
   "label": "Iran",
   "note": "",
-  "events": 1,
+  "events": 5,
   "not_drawn": [
    16,
    17,
@@ -677,6 +830,15 @@
   "kind": "person",
   "label": "Jack Reed",
   "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Jamestown Foundation",
+  "group": "other",
+  "kind": "",
+  "label": "Jamestown Foundation",
+  "note": "",
   "events": 1,
   "not_drawn": []
  },
@@ -732,6 +894,15 @@
   "group": "washington",
   "kind": "person",
   "label": "John Rizzo",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Jon Peddie Research",
+  "group": "other",
+  "kind": "",
+  "label": "Jon Peddie Research",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -971,12 +1142,39 @@
   ]
  },
  {
+  "id": "Mercedes-Benz",
+  "group": "other",
+  "kind": "",
+  "label": "Mercedes-Benz",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Michael Burry",
   "group": "market",
   "kind": "person",
   "label": "Michael Burry",
   "note": "",
   "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Micron",
+  "group": "other",
+  "kind": "",
+  "label": "Micron",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Microsoft",
+  "group": "other",
+  "kind": "",
+  "label": "Microsoft",
+  "note": "",
+  "events": 1,
   "not_drawn": []
  },
  {
@@ -998,6 +1196,15 @@
   "not_drawn": []
  },
  {
+  "id": "Ministry of Industry and Information Technology",
+  "group": "other",
+  "kind": "",
+  "label": "Ministry of Industry and Information Technology",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Monitoring Analytics",
   "group": "other",
   "kind": "",
@@ -1011,6 +1218,33 @@
   "group": "litigants",
   "kind": "law firm",
   "label": "Moore Law",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Mustad Ltd",
+  "group": "other",
+  "kind": "",
+  "label": "Mustad Ltd",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "NXP USA",
+  "group": "other",
+  "kind": "",
+  "label": "NXP USA",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Nintendo",
+  "group": "other",
+  "kind": "",
+  "label": "Nintendo",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -1039,7 +1273,7 @@
   "kind": "company",
   "label": "Nvidia",
   "note": "",
-  "events": 172,
+  "events": 181,
   "not_drawn": [
    2,
    9,
@@ -1104,12 +1338,21 @@
   "not_drawn": []
  },
  {
+  "id": "Onsemi",
+  "group": "other",
+  "kind": "",
+  "label": "Onsemi",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "OpenAI",
   "group": "market",
   "kind": "company",
   "label": "OpenAI",
   "note": "",
-  "events": 10,
+  "events": 11,
   "not_drawn": []
  },
  {
@@ -1118,7 +1361,7 @@
   "kind": "company",
   "label": "Oracle",
   "note": "",
-  "events": 5,
+  "events": 6,
   "not_drawn": [
    31,
    34,
@@ -1171,6 +1414,15 @@
   "not_drawn": []
  },
  {
+  "id": "People's Liberation Army",
+  "group": "other",
+  "kind": "",
+  "label": "People's Liberation Army",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Persis Drell",
   "group": "nvidia",
   "kind": "person",
@@ -1185,6 +1437,24 @@
   "kind": "person",
   "label": "Pete Ricketts",
   "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Pishgam Electronic Safeh",
+  "group": "other",
+  "kind": "",
+  "label": "Pishgam Electronic Safeh",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Polestar",
+  "group": "other",
+  "kind": "",
+  "label": "Polestar",
+  "note": "",
   "events": 1,
   "not_drawn": []
  },
@@ -1252,6 +1522,15 @@
   "not_drawn": []
  },
  {
+  "id": "Roland Berger",
+  "group": "other",
+  "kind": "",
+  "label": "Roland Berger",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Rosen Law Firm",
   "group": "litigants",
   "kind": "law firm",
@@ -1266,7 +1545,7 @@
   "kind": "state",
   "label": "Russia",
   "note": "",
-  "events": 3,
+  "events": 6,
   "not_drawn": [
    16,
    17
@@ -1376,6 +1655,24 @@
   "not_drawn": [
    23
   ]
+ },
+ {
+  "id": "Shandong Artificial Intelligence Institute",
+  "group": "other",
+  "kind": "",
+  "label": "Shandong Artificial Intelligence Institute",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Shandong Chengxiang Electronic Technology",
+  "group": "other",
+  "kind": "",
+  "label": "Shandong Chengxiang Electronic Technology",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
  },
  {
   "id": "Shanghai Longteng",
@@ -1498,7 +1795,7 @@
   "kind": "company",
   "label": "Supermicro",
   "note": "",
-  "events": 18,
+  "events": 19,
   "not_drawn": [
    13,
    20,
@@ -1524,6 +1821,15 @@
   "not_drawn": [
    17
   ]
+ },
+ {
+  "id": "TSMC",
+  "group": "other",
+  "kind": "",
+  "label": "TSMC",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
  },
  {
   "id": "Taiwan Keelung prosecutors",
@@ -1558,6 +1864,15 @@
   "kind": "company",
   "label": "Tesari",
   "note": "Research firm.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Texas Instruments",
+  "group": "other",
+  "kind": "",
+  "label": "Texas Instruments",
+  "note": "",
   "events": 2,
   "not_drawn": []
  },
@@ -1637,12 +1952,21 @@
   "not_drawn": []
  },
  {
+  "id": "Toyota",
+  "group": "other",
+  "kind": "",
+  "label": "Toyota",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Tsinghua University",
   "group": "china_org",
   "kind": "university",
   "label": "Tsinghua University",
   "note": "",
-  "events": 1,
+  "events": 2,
   "not_drawn": []
  },
  {
@@ -1659,6 +1983,24 @@
   "group": "washington",
   "kind": "agency",
   "label": "US Air Force",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US Bureau of Labor Statistics",
+  "group": "other",
+  "kind": "",
+  "label": "US Bureau of Labor Statistics",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US Department of Energy",
+  "group": "other",
+  "kind": "",
+  "label": "US Department of Energy",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -1682,10 +2024,37 @@
   "not_drawn": []
  },
  {
+  "id": "US Treasury",
+  "group": "other",
+  "kind": "",
+  "label": "US Treasury",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "US Treasury/OFAC",
   "group": "washington",
   "kind": "agency",
   "label": "Treasury sanctions office (OFAC)",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US intelligence",
+  "group": "other",
+  "kind": "",
+  "label": "US intelligence",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US-China Economic and Security Review Commission",
+  "group": "other",
+  "kind": "",
+  "label": "US-China Economic and Security Review Commission",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -1705,7 +2074,7 @@
   "kind": "agency",
   "label": "Ukraine's military intelligence (GUR)",
   "note": "Ukraine military intelligence.",
-  "events": 2,
+  "events": 4,
   "not_drawn": []
  },
  {
@@ -1722,6 +2091,15 @@
   "group": "china_org",
   "kind": "university",
   "label": "University of Electronic Science and Technology of China",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Volvo Cars",
+  "group": "other",
+  "kind": "",
+  "label": "Volvo Cars",
   "note": "",
   "events": 1,
   "not_drawn": []
@@ -1765,6 +2143,33 @@
   "not_drawn": []
  },
  {
+  "id": "Xiaomi",
+  "group": "other",
+  "kind": "",
+  "label": "Xiaomi",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Xilinx",
+  "group": "other",
+  "kind": "",
+  "label": "Xilinx",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Yushita Shanghai International Trade",
+  "group": "other",
+  "kind": "",
+  "label": "Yushita Shanghai International Trade",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Zhejiang Lab",
   "group": "china_org",
   "kind": "lab",
@@ -1774,6 +2179,15 @@
   "not_drawn": [
    3
   ]
+ },
+ {
+  "id": "automakers",
+  "group": "other",
+  "kind": "",
+  "label": "automakers",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
  },
  {
   "id": "xAI/SpaceX",

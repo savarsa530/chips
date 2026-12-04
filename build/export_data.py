@@ -145,7 +145,7 @@ for r in read_csv(os.path.join(CONS, "proposed-events-combined.csv")):
         events[ev["id"]] = ev
 
 # extra thread folders not yet in the consolidated layer (read-only)
-for extra in ("stakes/proposed-events.csv",):
+for extra in ("stakes/proposed-events.csv", "hooks/proposed-events.csv"):
     ep = os.path.join(ROOT, extra)
     if os.path.exists(ep):
         for r in read_csv(ep):
@@ -349,6 +349,9 @@ blocked_co = Counter()
 for ev in events.values():
     if ev["status"] in ("superseded", "debunk_log"):
         continue
+    # background rows (everyday chips, household stakes) explain context; they never link actors
+    if ev["thread"] in ("HOOKS", "STAKES"):
+        continue
     acts = sorted(set(ev["actors"]))
     for i in range(len(acts)):
         for j in range(i + 1, len(acts)):
@@ -383,6 +386,13 @@ if os.path.exists(fp):
     for st in front.get("stakes", []):
         for i in st.get("events", []):
             if i not in events: warn(f"front door: unknown event {i}")
+    for st in front.get("stakes", []):
+        for i in st.get("note_events", []):
+            if i not in events: warn(f"front door: unknown event {i}")
+    for g in (front.get("chips") or {}).get("groups", []):
+        for it in g["items"]:
+            for i in it.get("events", []):
+                if i not in events: warn(f"front door chips: unknown event {i}")
     for q in front.get("questions", []):
         for stp in q["steps"]:
             for i in stp.get("events", []):
