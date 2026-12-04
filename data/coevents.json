@@ -1,0 +1,3617 @@
+[
+ {
+  "a": "1789 Capital",
+  "b": "Nvidia",
+  "events": [
+   "E144"
+  ]
+ },
+ {
+  "a": "AMD",
+  "b": "Commerce/BIS",
+  "events": [
+   "E036",
+   "E100"
+  ]
+ },
+ {
+  "a": "AMD",
+  "b": "Donald Trump",
+  "events": [
+   "E052",
+   "E088",
+   "E102"
+  ]
+ },
+ {
+  "a": "AMD",
+  "b": "Intel",
+  "events": [
+   "E088"
+  ]
+ },
+ {
+  "a": "AMD",
+  "b": "Nvidia",
+  "events": [
+   "E052",
+   "E088",
+   "E100",
+   "E102"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Colette Kress",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Flor Angela Vanegas",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Jensen Huang",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Mark A. Stevens",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Moore Law",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Akamai",
+  "b": "Apple",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Akamai",
+  "b": "Cooley LLP",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Akamai",
+  "b": "Limelight Networks",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Akamai",
+  "b": "Tim Teter",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Alice Huang",
+  "events": [
+   "E001",
+   "L014"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Andy Kim",
+  "events": [
+   "H007"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Apex Enterprise Solutions",
+  "events": [
+   "E230",
+   "E239",
+   "P004"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Baidu",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Brooke Seawell",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "ByteDance",
+  "events": [
+   "E009",
+   "E065",
+   "H007"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "CAC",
+  "events": [
+   "E065"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Commerce/BIS",
+  "events": [
+   "E214",
+   "E230",
+   "L004",
+   "H007"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Eddie Wu",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Elizabeth Warren",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "House Foreign Affairs",
+  "events": [
+   "E214"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Inspur",
+  "events": [
+   "L004"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Megaspeed International",
+  "events": [
+   "E001",
+   "E206",
+   "E230",
+   "E239",
+   "L004",
+   "N007",
+   "L014"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Nvidia",
+  "events": [
+   "E001",
+   "E009",
+   "E065",
+   "E206",
+   "E239",
+   "TT013"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Speedmatrix",
+  "events": [
+   "P004"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Tencent",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Withida Bihan",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Alibaba",
+  "b": "Zhejiang Lab",
+  "events": [
+   "N007"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Century Litong",
+  "events": [
+   "E006"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Century Longteng",
+  "events": [
+   "E006"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Chris Van Hollen",
+  "events": [
+   "H011"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Commerce/BIS",
+  "events": [
+   "E047",
+   "E071",
+   "TT009"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Dave McCormick",
+  "events": [
+   "H019"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Donald Trump",
+  "events": [
+   "E124",
+   "E129"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Eddie Wu",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Howard Lutnick",
+  "events": [
+   "H010"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Huang Le Ltd",
+  "events": [
+   "P001",
+   "P003"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "TT009"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Jensen Huang",
+  "events": [
+   "E007",
+   "E015",
+   "E018",
+   "E042",
+   "E071",
+   "E131",
+   "E170",
+   "E177",
+   "E245",
+   "E261",
+   "H001",
+   "H010",
+   "H011",
+   "H019"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "John Kennedy",
+  "events": [
+   "H010"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Kang Wei",
+  "events": [
+   "E007"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "MSS",
+  "events": [
+   "E170",
+   "E185",
+   "E232",
+   "E234"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Marco Rubio",
+  "events": [
+   "E124",
+   "E129"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Megaspeed International",
+  "events": [
+   "E001",
+   "E047",
+   "E055",
+   "E071",
+   "E170",
+   "E188",
+   "P001",
+   "P003",
+   "H001",
+   "TT009",
+   "L014"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Nvidia",
+  "events": [
+   "E001",
+   "E071",
+   "E236",
+   "P003"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Singapore MHA/SPF",
+  "events": [
+   "E047",
+   "E113",
+   "E188"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Strider Technologies",
+  "events": [
+   "E220"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Swiftdata",
+  "events": [
+   "P003"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Tan Yong Pong",
+  "events": [
+   "P003"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Tim Teter",
+  "events": [
+   "E131",
+   "TT009",
+   "H019"
+  ]
+ },
+ {
+  "a": "Alice Huang",
+  "b": "Withida Bihan",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Andy Kim",
+  "b": "ByteDance",
+  "events": [
+   "H007"
+  ]
+ },
+ {
+  "a": "Andy Kim",
+  "b": "Commerce/BIS",
+  "events": [
+   "H007"
+  ]
+ },
+ {
+  "a": "Andy Kim",
+  "b": "Megaspeed International",
+  "events": [
+   "H002"
+  ]
+ },
+ {
+  "a": "Andy Kim",
+  "b": "Nvidia",
+  "events": [
+   "H002"
+  ]
+ },
+ {
+  "a": "Andy Kim",
+  "b": "Tim Teter",
+  "events": [
+   "H007"
+  ]
+ },
+ {
+  "a": "Angela Alsobrooks",
+  "b": "Jensen Huang",
+  "events": [
+   "H013"
+  ]
+ },
+ {
+  "a": "Angela Alsobrooks",
+  "b": "Megaspeed International",
+  "events": [
+   "H013"
+  ]
+ },
+ {
+  "a": "Angela Alsobrooks",
+  "b": "SEC",
+  "events": [
+   "H013"
+  ]
+ },
+ {
+  "a": "Anthropic",
+  "b": "Nvidia",
+  "events": [
+   "E075"
+  ]
+ },
+ {
+  "a": "Anwar Ibrahim",
+  "b": "Malaysia MITI",
+  "events": [
+   "P010"
+  ]
+ },
+ {
+  "a": "Aolani Cloud",
+  "b": "ByteDance",
+  "events": [
+   "TT042"
+  ]
+ },
+ {
+  "a": "Aolani Cloud",
+  "b": "Nvidia",
+  "events": [
+   "TT042"
+  ]
+ },
+ {
+  "a": "Apex Enterprise Solutions",
+  "b": "Commerce/BIS",
+  "events": [
+   "E230"
+  ]
+ },
+ {
+  "a": "Apex Enterprise Solutions",
+  "b": "Megaspeed International",
+  "events": [
+   "E230",
+   "E239"
+  ]
+ },
+ {
+  "a": "Apex Enterprise Solutions",
+  "b": "Nvidia",
+  "events": [
+   "E239"
+  ]
+ },
+ {
+  "a": "Apex Enterprise Solutions",
+  "b": "Speedmatrix",
+  "events": [
+   "P004"
+  ]
+ },
+ {
+  "a": "Apollo/BlackRock/Blackstone/Brookfield/Goldman/KKR",
+  "b": "Nvidia",
+  "events": [
+   "E138",
+   "E193"
+  ]
+ },
+ {
+  "a": "Apple",
+  "b": "Cooley LLP",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Apple",
+  "b": "Limelight Networks",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Apple",
+  "b": "Tim Teter",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Baidu",
+  "b": "ByteDance",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "Baidu",
+  "b": "Nvidia",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "Baidu",
+  "b": "Tencent",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Dell",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Gigabyte",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Northwestern Polytechnical University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Nvidia",
+  "events": [
+   "EU009"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Shenzhen University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Beihang University",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Brooke Seawell",
+  "b": "Elizabeth Warren",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Brooke Seawell",
+  "b": "Nvidia",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Brooke Seawell",
+  "b": "Tim Teter",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "CAC",
+  "events": [
+   "E065"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Commerce/BIS",
+  "events": [
+   "H007"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "DayOne",
+  "events": [
+   "TT044"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Egon Durban",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Kenneth Glueck",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "MGX",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Nvidia",
+  "events": [
+   "E009",
+   "E065",
+   "TT042"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Silver Lake",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "Tencent",
+  "events": [
+   "E009"
+  ]
+ },
+ {
+  "a": "ByteDance",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "CAC",
+  "b": "Nvidia",
+  "events": [
+   "E051",
+   "E057",
+   "E065"
+  ]
+ },
+ {
+  "a": "CNBC",
+  "b": "Chang Guang Satellite Technology",
+  "events": [
+   "TT030"
+  ]
+ },
+ {
+  "a": "CNBC",
+  "b": "Nvidia",
+  "events": [
+   "TT030"
+  ]
+ },
+ {
+  "a": "CNBC",
+  "b": "Tesari",
+  "events": [
+   "TT030"
+  ]
+ },
+ {
+  "a": "California AG",
+  "b": "Jensen Huang",
+  "events": [
+   "L015"
+  ]
+ },
+ {
+  "a": "California AG",
+  "b": "Nvidia",
+  "events": [
+   "E270",
+   "L015"
+  ]
+ },
+ {
+  "a": "Cantor Fitzgerald",
+  "b": "Howard Lutnick",
+  "events": [
+   "E023",
+   "E095",
+   "E160",
+   "E207"
+  ]
+ },
+ {
+  "a": "Cantor Fitzgerald",
+  "b": "Nvidia",
+  "events": [
+   "E023"
+  ]
+ },
+ {
+  "a": "Catherine Cortez Masto",
+  "b": "Jensen Huang",
+  "events": [
+   "H008"
+  ]
+ },
+ {
+  "a": "Century Litong",
+  "b": "Megaspeed International",
+  "events": [
+   "N006"
+  ]
+ },
+ {
+  "a": "Century Longteng",
+  "b": "Kang Wei",
+  "events": [
+   "E002",
+   "E199"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "Houthis",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "IRGC",
+  "events": [
+   "TT021",
+   "TT024"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "Iran",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "PRC MFA",
+  "events": [
+   "TT021"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "Russia",
+  "events": [
+   "TT020"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "Tesari",
+  "events": [
+   "TT023",
+   "TT030"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "US Air Force",
+  "events": [
+   "TT024"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "US State Department",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "Chang Guang Satellite Technology",
+  "b": "US Treasury/OFAC",
+  "events": [
+   "TT020"
+  ]
+ },
+ {
+  "a": "Charles Keating",
+  "b": "Cooley LLP",
+  "events": [
+   "TT003"
+  ]
+ },
+ {
+  "a": "Charles Keating",
+  "b": "Stephen Neal",
+  "events": [
+   "TT003"
+  ]
+ },
+ {
+  "a": "Charles Keating",
+  "b": "Tim Teter",
+  "events": [
+   "TT003"
+  ]
+ },
+ {
+  "a": "Charles R. Breyer",
+  "b": "Lisa J. Cisneros",
+  "events": [
+   "L016"
+  ]
+ },
+ {
+  "a": "Charles R. Breyer",
+  "b": "Nvidia",
+  "events": [
+   "L022"
+  ]
+ },
+ {
+  "a": "Charles R. Breyer",
+  "b": "Richard Seeborg",
+  "events": [
+   "L017"
+  ]
+ },
+ {
+  "a": "Charles Schwab",
+  "b": "Horne Teter Family Living Trust",
+  "events": [
+   "TT016"
+  ]
+ },
+ {
+  "a": "Charles Schwab",
+  "b": "Tim Teter",
+  "events": [
+   "TT016"
+  ]
+ },
+ {
+  "a": "Chris Van Hollen",
+  "b": "Jensen Huang",
+  "events": [
+   "H011"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Flor Angela Vanegas",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Harvey C. Jones",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Jensen Huang",
+  "events": [
+   "E143",
+   "E156",
+   "E187",
+   "E198",
+   "L003",
+   "L009",
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Jessica Berliner",
+  "events": [
+   "L003"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Lifshitz Law",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Mark A. Stevens",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Moore Law",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Nvidia",
+  "events": [
+   "E153",
+   "E187",
+   "E204",
+   "L003",
+   "N001",
+   "N003"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "OpenAI",
+  "events": [
+   "E153"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Persis Drell",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Reich Radcliffe & Hoover",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "SEC",
+  "events": [
+   "N003"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "Tim Teter",
+  "events": [
+   "L003",
+   "L009"
+  ]
+ },
+ {
+  "a": "Colette Kress",
+  "b": "UBS",
+  "events": [
+   "N001"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "DOJ",
+  "events": [
+   "E054",
+   "E202"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Dell",
+  "events": [
+   "P005"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Donald Trump",
+  "events": [
+   "TT010"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Elizabeth Warren",
+  "events": [
+   "H005"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Harbin Institute of Technology",
+  "events": [
+   "EU007"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "House Foreign Affairs",
+  "events": [
+   "E214",
+   "E250"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Howard Lutnick",
+  "events": [
+   "E037",
+   "E066",
+   "E086"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Inspur",
+  "events": [
+   "L004"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "E054",
+   "E182",
+   "E250",
+   "TT009"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Jensen Huang",
+  "events": [
+   "E066",
+   "E071",
+   "E086",
+   "TT010",
+   "EU004",
+   "H005"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Malaysia MITI",
+  "events": [
+   "P015"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Mark Kistenmacher",
+  "events": [
+   "L001"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Megaspeed International",
+  "events": [
+   "E017",
+   "E021",
+   "E041",
+   "E047",
+   "E071",
+   "E202",
+   "E226",
+   "E230",
+   "H003",
+   "TT009",
+   "TT011",
+   "L004",
+   "H005"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Mike Rounds",
+  "events": [
+   "H003"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Nvidia",
+  "events": [
+   "E004",
+   "E012",
+   "E013",
+   "E035",
+   "E041",
+   "E054",
+   "E071",
+   "E100",
+   "E109",
+   "E112",
+   "EU007",
+   "L001",
+   "P005",
+   "TT008",
+   "H003",
+   "TT011"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Senate Banking",
+  "events": [
+   "E226"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Singapore MHA/SPF",
+  "events": [
+   "E047"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Super Micro Computer",
+  "events": [
+   "E061",
+   "E092",
+   "P005"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Tim Teter",
+  "events": [
+   "E054",
+   "E182",
+   "TT008",
+   "TT009",
+   "TT010",
+   "TT011",
+   "EU004",
+   "H007"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "Willy Sun",
+  "events": [
+   "E092"
+  ]
+ },
+ {
+  "a": "Company-1",
+  "b": "Super Micro Computer",
+  "events": [
+   "N014",
+   "N015"
+  ]
+ },
+ {
+  "a": "Company-1",
+  "b": "Wally Liaw",
+  "events": [
+   "N014"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "Limelight Networks",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "Nvidia",
+  "events": [
+   "EU001",
+   "EU002"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "ParkerVision",
+  "events": [
+   "TT004"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "Qualcomm",
+  "events": [
+   "TT004"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "Stephen Neal",
+  "events": [
+   "TT003"
+  ]
+ },
+ {
+  "a": "Cooley LLP",
+  "b": "Tim Teter",
+  "events": [
+   "TT002",
+   "TT003",
+   "TT004",
+   "TT005",
+   "EU001",
+   "EU002"
+  ]
+ },
+ {
+  "a": "CoreWeave",
+  "b": "IREN",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "CoreWeave",
+  "b": "Jensen Huang",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "CoreWeave",
+  "b": "Nscale",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "CoreWeave",
+  "b": "Nvidia",
+  "events": [
+   "E005",
+   "E069",
+   "E107"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Elizabeth Warren",
+  "events": [
+   "H018"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "E054"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Jensen Huang",
+  "events": [
+   "H018"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Megaspeed International",
+  "events": [
+   "E202",
+   "E251"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Nvidia",
+  "events": [
+   "E054",
+   "E162",
+   "E211",
+   "E251"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Singapore MHA/SPF",
+  "events": [
+   "E048"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Steven Chang",
+  "events": [
+   "E116",
+   "N016"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Super Micro Computer",
+  "events": [
+   "E048",
+   "E116",
+   "E119"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Tim Teter",
+  "events": [
+   "E054"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Wally Liaw",
+  "events": [
+   "E116",
+   "E119",
+   "N016",
+   "N017"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Willy Sun",
+  "events": [
+   "E116",
+   "N016",
+   "N017",
+   "N004"
+  ]
+ },
+ {
+  "a": "Dave McCormick",
+  "b": "Jensen Huang",
+  "events": [
+   "H019"
+  ]
+ },
+ {
+  "a": "Dave McCormick",
+  "b": "Tim Teter",
+  "events": [
+   "H019"
+  ]
+ },
+ {
+  "a": "David D. Lee",
+  "b": "Jensen Huang",
+  "events": [
+   "L012"
+  ]
+ },
+ {
+  "a": "David D. Lee",
+  "b": "Nvidia",
+  "events": [
+   "L012"
+  ]
+ },
+ {
+  "a": "David D. Lee",
+  "b": "The Liu Law Firm",
+  "events": [
+   "L008",
+   "L012"
+  ]
+ },
+ {
+  "a": "David Ellison",
+  "b": "Donald Trump",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "David Ellison",
+  "b": "Paramount Global",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "David Ellison",
+  "b": "Skydance",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "DayOne",
+  "b": "Oracle",
+  "events": [
+   "TT044"
+  ]
+ },
+ {
+  "a": "DayOne",
+  "b": "Speedmatrix",
+  "events": [
+   "P016"
+  ]
+ },
+ {
+  "a": "DeepSeek",
+  "b": "House China Select",
+  "events": [
+   "E033"
+  ]
+ },
+ {
+  "a": "DeepSeek",
+  "b": "Nvidia",
+  "events": [
+   "E033",
+   "E090",
+   "E111"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Gigabyte",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Northwestern Polytechnical University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Nvidia",
+  "events": [
+   "P005"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Shenzhen University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Super Micro Computer",
+  "events": [
+   "P005",
+   "EU012"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Dell",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Elizabeth Warren",
+  "events": [
+   "H016"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "House Foreign Affairs",
+  "events": [
+   "E242"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Howard Lutnick",
+  "events": [
+   "E029",
+   "E034",
+   "E093",
+   "E128",
+   "E174"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Intel",
+  "events": [
+   "E088"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "JD Vance",
+  "events": [
+   "E223",
+   "E235",
+   "E262",
+   "TR010",
+   "H006"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Jack Reed",
+  "events": [
+   "H017"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Jay Clayton",
+  "events": [
+   "N019"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "E128"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Jensen Huang",
+  "events": [
+   "E029",
+   "E034",
+   "E068",
+   "E130",
+   "E158",
+   "E165",
+   "E183",
+   "E219",
+   "E227",
+   "E235",
+   "E242",
+   "E243",
+   "E262",
+   "E267",
+   "TT010",
+   "TR003",
+   "H006",
+   "H012",
+   "H017"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "John Rizzo",
+  "events": [
+   "H017"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Larry Ellison",
+  "events": [
+   "TT050"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Marco Rubio",
+  "events": [
+   "E124",
+   "E129",
+   "E203"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Mark Warner",
+  "events": [
+   "H006"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Paramount Global",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Raphael Warnock",
+  "events": [
+   "H012"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Scott Bessent",
+  "events": [
+   "E174"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Skydance",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Steven Cheung",
+  "events": [
+   "TR009"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "TikTok USDS",
+  "events": [
+   "TT041"
+  ]
+ },
+ {
+  "a": "Donald Trump",
+  "b": "Todd Blanche",
+  "events": [
+   "E223"
+  ]
+ },
+ {
+  "a": "Eddie Wu",
+  "b": "Megaspeed International",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Eddie Wu",
+  "b": "Withida Bihan",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Egon Durban",
+  "b": "Kenneth Glueck",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Egon Durban",
+  "b": "MGX",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Egon Durban",
+  "b": "Oracle",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Egon Durban",
+  "b": "Silver Lake",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Egon Durban",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Jensen Huang",
+  "events": [
+   "E085",
+   "H005",
+   "H018"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Megaspeed International",
+  "events": [
+   "H005"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Nvidia",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Nvidia board",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Pete Ricketts",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Senate Banking",
+  "events": [
+   "E266"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Tim Scott",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "Elizabeth Warren",
+  "b": "Tim Teter",
+  "events": [
+   "TT013"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "Jensen Huang",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "Mark A. Stevens",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "Moore Law",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Flor Angela Vanegas",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Freedom 250",
+  "b": "Oracle",
+  "events": [
+   "TT053"
+  ]
+ },
+ {
+  "a": "Gigabyte",
+  "b": "Northwestern Polytechnical University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Gigabyte",
+  "b": "Shenzhen University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Gigabyte",
+  "b": "Super Micro Computer",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Gigabyte",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Gigabyte",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Harbin Institute of Technology",
+  "b": "Nvidia",
+  "events": [
+   "EU007"
+  ]
+ },
+ {
+  "a": "Harbin Institute of Technology",
+  "b": "Tsinghua University",
+  "events": [
+   "EU006"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Jensen Huang",
+  "events": [
+   "E186",
+   "E208",
+   "L013"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Kimberly Powell",
+  "events": [
+   "E186"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Lifshitz Law",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Nvidia",
+  "events": [
+   "E184"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Persis Drell",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Reich Radcliffe & Hoover",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Harvey C. Jones",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Horne Teter Family Living Trust",
+  "b": "Tim Teter",
+  "events": [
+   "TT012",
+   "TT014",
+   "TT015",
+   "TT016"
+  ]
+ },
+ {
+  "a": "House China Select",
+  "b": "House Foreign Affairs",
+  "events": [
+   "E173",
+   "E240",
+   "E248"
+  ]
+ },
+ {
+  "a": "House China Select",
+  "b": "Jensen Huang",
+  "events": [
+   "E173",
+   "E240",
+   "E248"
+  ]
+ },
+ {
+  "a": "House China Select",
+  "b": "Nvidia",
+  "events": [
+   "E033"
+  ]
+ },
+ {
+  "a": "House China Select",
+  "b": "Tim Teter",
+  "events": [
+   "E248"
+  ]
+ },
+ {
+  "a": "House Foreign Affairs",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "E139",
+   "E250",
+   "E269"
+  ]
+ },
+ {
+  "a": "House Foreign Affairs",
+  "b": "Jensen Huang",
+  "events": [
+   "E173",
+   "E240",
+   "E241",
+   "E242",
+   "E248"
+  ]
+ },
+ {
+  "a": "House Foreign Affairs",
+  "b": "Tim Teter",
+  "events": [
+   "E248"
+  ]
+ },
+ {
+  "a": "House Intelligence",
+  "b": "Jensen Huang",
+  "events": [
+   "E238",
+   "E252"
+  ]
+ },
+ {
+  "a": "House Ways and Means",
+  "b": "Howard Lutnick",
+  "events": [
+   "E191"
+  ]
+ },
+ {
+  "a": "House Ways and Means",
+  "b": "Senate Finance",
+  "events": [
+   "E191"
+  ]
+ },
+ {
+  "a": "Houthis",
+  "b": "Iran",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "Houthis",
+  "b": "US State Department",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Jeffrey Kessler",
+  "events": [
+   "E128"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Jensen Huang",
+  "events": [
+   "E029",
+   "E034",
+   "E040",
+   "E066",
+   "E086",
+   "E120",
+   "E142",
+   "E155",
+   "E192",
+   "H010"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "John Kennedy",
+  "events": [
+   "H010"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Nvidia",
+  "events": [
+   "E023"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Scott Bessent",
+  "events": [
+   "E174",
+   "E195"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Senate Banking",
+  "events": [
+   "E115",
+   "E192",
+   "E195",
+   "E247",
+   "E253",
+   "H015",
+   "N011"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Senate Finance",
+  "events": [
+   "E191"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Thom Tillis",
+  "events": [
+   "H015",
+   "N011"
+  ]
+ },
+ {
+  "a": "Howard Lutnick",
+  "b": "Tim Scott",
+  "events": [
+   "N011"
+  ]
+ },
+ {
+  "a": "Huang Le Ltd",
+  "b": "Megaspeed International",
+  "events": [
+   "P001",
+   "P003"
+  ]
+ },
+ {
+  "a": "Huang Le Ltd",
+  "b": "Nvidia",
+  "events": [
+   "P003"
+  ]
+ },
+ {
+  "a": "Huang Le Ltd",
+  "b": "Swiftdata",
+  "events": [
+   "P003"
+  ]
+ },
+ {
+  "a": "Huang Le Ltd",
+  "b": "Tan Yong Pong",
+  "events": [
+   "P003"
+  ]
+ },
+ {
+  "a": "IREN",
+  "b": "Jensen Huang",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "IREN",
+  "b": "Nscale",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "IRGC",
+  "b": "PRC MFA",
+  "events": [
+   "TT021"
+  ]
+ },
+ {
+  "a": "IRGC",
+  "b": "US Air Force",
+  "events": [
+   "TT024"
+  ]
+ },
+ {
+  "a": "Inspur",
+  "b": "Megaspeed International",
+  "events": [
+   "L004"
+  ]
+ },
+ {
+  "a": "Intel",
+  "b": "Nvidia",
+  "events": [
+   "E062",
+   "E088",
+   "E135"
+  ]
+ },
+ {
+  "a": "Iran",
+  "b": "US State Department",
+  "events": [
+   "TT025"
+  ]
+ },
+ {
+  "a": "JD Vance",
+  "b": "Jensen Huang",
+  "events": [
+   "E235",
+   "E262",
+   "H006"
+  ]
+ },
+ {
+  "a": "JD Vance",
+  "b": "Mark Warner",
+  "events": [
+   "H006"
+  ]
+ },
+ {
+  "a": "JD Vance",
+  "b": "Nvidia",
+  "events": [
+   "TR010"
+  ]
+ },
+ {
+  "a": "JD Vance",
+  "b": "Todd Blanche",
+  "events": [
+   "E223"
+  ]
+ },
+ {
+  "a": "Jack Reed",
+  "b": "Jensen Huang",
+  "events": [
+   "H017"
+  ]
+ },
+ {
+  "a": "Jack Reed",
+  "b": "John Rizzo",
+  "events": [
+   "H017"
+  ]
+ },
+ {
+  "a": "Jay Clayton",
+  "b": "ODNI",
+  "events": [
+   "N018"
+  ]
+ },
+ {
+  "a": "Jay Clayton",
+  "b": "OGE",
+  "events": [
+   "N020"
+  ]
+ },
+ {
+  "a": "Jay Clayton",
+  "b": "SDNY",
+  "events": [
+   "N018"
+  ]
+ },
+ {
+  "a": "Jay Clayton",
+  "b": "Senate Intelligence",
+  "events": [
+   "N022"
+  ]
+ },
+ {
+  "a": "Jeffrey Kessler",
+  "b": "Megaspeed International",
+  "events": [
+   "TT009"
+  ]
+ },
+ {
+  "a": "Jeffrey Kessler",
+  "b": "Nvidia",
+  "events": [
+   "E054"
+  ]
+ },
+ {
+  "a": "Jeffrey Kessler",
+  "b": "Tim Teter",
+  "events": [
+   "E054",
+   "E182",
+   "TT009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Jessica Berliner",
+  "events": [
+   "L003"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "John Kennedy",
+  "events": [
+   "H010"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "John Rizzo",
+  "events": [
+   "H017"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Kang Wei",
+  "events": [
+   "E007"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Katie Britt",
+  "events": [
+   "H009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Kevin Cramer",
+  "events": [
+   "H020"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Kimberly Powell",
+  "events": [
+   "E186",
+   "L011"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Lifshitz Law",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "MSS",
+  "events": [
+   "E170"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mark A. Stevens",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mark Kistenmacher",
+  "events": [
+   "L005",
+   "L011"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mark Warner",
+  "events": [
+   "H006"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Megaspeed International",
+  "events": [
+   "E071",
+   "E170",
+   "E257",
+   "E259",
+   "H001",
+   "H004",
+   "H005",
+   "H013",
+   "N008"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mike Crapo",
+  "events": [
+   "N009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Mike Rounds",
+  "events": [
+   "H004"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Moore Law",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Nscale",
+  "events": [
+   "E161"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Nvidia",
+  "events": [
+   "E068",
+   "E070",
+   "E071",
+   "E117",
+   "E179",
+   "E187",
+   "E227",
+   "E258",
+   "L002",
+   "L003",
+   "TR003",
+   "L005",
+   "L010",
+   "L011",
+   "L012",
+   "L015",
+   "N012",
+   "H012",
+   "L019"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "OpenAI",
+  "events": [
+   "E148"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Persis Drell",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Raphael Warnock",
+  "events": [
+   "H012"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Reich Radcliffe & Hoover",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Rosen Law Firm",
+  "events": [
+   "L005",
+   "L011"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "SEC",
+  "events": [
+   "H013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Senate Banking",
+  "events": [
+   "E192",
+   "E255",
+   "E256",
+   "E260",
+   "N008",
+   "N009",
+   "N010"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "The Liu Law Firm",
+  "events": [
+   "L012"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Tim Scott",
+  "events": [
+   "N010"
+  ]
+ },
+ {
+  "a": "Jensen Huang",
+  "b": "Tim Teter",
+  "events": [
+   "E131",
+   "E248",
+   "E259",
+   "TT010",
+   "L003",
+   "L009",
+   "N012",
+   "EU004",
+   "H004",
+   "H019"
+  ]
+ },
+ {
+  "a": "Jessica Berliner",
+  "b": "Nvidia",
+  "events": [
+   "L003"
+  ]
+ },
+ {
+  "a": "Jessica Berliner",
+  "b": "Tim Teter",
+  "events": [
+   "L003"
+  ]
+ },
+ {
+  "a": "Kenneth Glueck",
+  "b": "MGX",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Kenneth Glueck",
+  "b": "Oracle",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Kenneth Glueck",
+  "b": "Silver Lake",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Kenneth Glueck",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Kimberly Powell",
+  "b": "Mark Kistenmacher",
+  "events": [
+   "L011"
+  ]
+ },
+ {
+  "a": "Kimberly Powell",
+  "b": "Nvidia",
+  "events": [
+   "L011"
+  ]
+ },
+ {
+  "a": "Kimberly Powell",
+  "b": "Rosen Law Firm",
+  "events": [
+   "L011"
+  ]
+ },
+ {
+  "a": "Lawrence Wong",
+  "b": "Singapore MHA/SPF",
+  "events": [
+   "P014"
+  ]
+ },
+ {
+  "a": "Leetop",
+  "b": "Nvidia",
+  "events": [
+   "EU017"
+  ]
+ },
+ {
+  "a": "Leetop",
+  "b": "Russia (armed forces)",
+  "events": [
+   "EU017"
+  ]
+ },
+ {
+  "a": "Lifshitz Law",
+  "b": "Persis Drell",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Lifshitz Law",
+  "b": "Reich Radcliffe & Hoover",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Lifshitz Law",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Limelight Networks",
+  "b": "Tim Teter",
+  "events": [
+   "TT005"
+  ]
+ },
+ {
+  "a": "Lockheed Missiles and Space",
+  "b": "Tim Teter",
+  "events": [
+   "TT001"
+  ]
+ },
+ {
+  "a": "Lotos",
+  "b": "Malachor Electronics",
+  "events": [
+   "TT029"
+  ]
+ },
+ {
+  "a": "Lotos",
+  "b": "Nvidia",
+  "events": [
+   "TT029"
+  ]
+ },
+ {
+  "a": "Lotos",
+  "b": "Russia",
+  "events": [
+   "TT029"
+  ]
+ },
+ {
+  "a": "MGX",
+  "b": "Oracle",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "MGX",
+  "b": "Silver Lake",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "MGX",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "MSS",
+  "b": "Megaspeed International",
+  "events": [
+   "E170"
+  ]
+ },
+ {
+  "a": "Malachor Electronics",
+  "b": "Nvidia",
+  "events": [
+   "TT029"
+  ]
+ },
+ {
+  "a": "Malachor Electronics",
+  "b": "Russia",
+  "events": [
+   "TT029"
+  ]
+ },
+ {
+  "a": "Malaysia MITI",
+  "b": "Megaspeed International",
+  "events": [
+   "P009"
+  ]
+ },
+ {
+  "a": "Malaysia MITI",
+  "b": "Speedmatrix",
+  "events": [
+   "P008",
+   "P009"
+  ]
+ },
+ {
+  "a": "Mark A. Stevens",
+  "b": "Moore Law",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Mark A. Stevens",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Mark A. Stevens",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Mark A. Stevens",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Mark Kistenmacher",
+  "b": "Nvidia",
+  "events": [
+   "L001",
+   "L005",
+   "L011"
+  ]
+ },
+ {
+  "a": "Mark Kistenmacher",
+  "b": "Rosen Law Firm",
+  "events": [
+   "L005",
+   "L011"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Mike Rounds",
+  "events": [
+   "H003",
+   "H004"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Nvidia",
+  "events": [
+   "E001",
+   "E011",
+   "E041",
+   "E046",
+   "E071",
+   "E206",
+   "E212",
+   "E239",
+   "E251",
+   "H002",
+   "P003",
+   "H003",
+   "TT011"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "SEC",
+  "events": [
+   "H013"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Senate Banking",
+  "events": [
+   "E226",
+   "N008"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Singapore MHA/SPF",
+  "events": [
+   "E030",
+   "E047",
+   "E188"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Speedmatrix",
+  "events": [
+   "P009"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Swiftdata",
+  "events": [
+   "E011",
+   "P003"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Tan Yong Pong",
+  "events": [
+   "E011",
+   "P003"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Tim Teter",
+  "events": [
+   "E046",
+   "E259",
+   "TT009",
+   "TT011",
+   "H004"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Withida Bihan",
+  "events": [
+   "L014"
+  ]
+ },
+ {
+  "a": "Michael Burry",
+  "b": "Nvidia",
+  "events": [
+   "E076",
+   "E079"
+  ]
+ },
+ {
+  "a": "Mike Crapo",
+  "b": "Senate Banking",
+  "events": [
+   "N009"
+  ]
+ },
+ {
+  "a": "Mike Rounds",
+  "b": "Nvidia",
+  "events": [
+   "H003"
+  ]
+ },
+ {
+  "a": "Mike Rounds",
+  "b": "Tim Teter",
+  "events": [
+   "H004"
+  ]
+ },
+ {
+  "a": "Monitoring Analytics",
+  "b": "PJM Interconnection",
+  "events": [
+   "S006"
+  ]
+ },
+ {
+  "a": "Moore Law",
+  "b": "Squitieri & Fearon",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Moore Law",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Moore Law",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Northwestern Polytechnical University",
+  "b": "Shaanxi Bosuan Network Technology",
+  "events": [
+   "EU011"
+  ]
+ },
+ {
+  "a": "Northwestern Polytechnical University",
+  "b": "Shenzhen University",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Northwestern Polytechnical University",
+  "b": "Super Micro Computer",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Northwestern Polytechnical University",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Northwestern Polytechnical University",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "OpenAI",
+  "events": [
+   "E063",
+   "E114",
+   "E141",
+   "E145",
+   "E146",
+   "E153",
+   "E166"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Oracle",
+  "events": [
+   "TT043"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "PRC Customs",
+  "events": [
+   "E150",
+   "E175"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Raphael Warnock",
+  "events": [
+   "H012"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Rosen Law Firm",
+  "events": [
+   "L005",
+   "L011"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Russia",
+  "events": [
+   "TT029",
+   "TT026"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "SAMR",
+  "events": [
+   "E064",
+   "E132"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "SB Energy / SoftBank",
+  "events": [
+   "E114",
+   "E146",
+   "E147",
+   "E166"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "SEC",
+  "events": [
+   "E210",
+   "E218",
+   "E225",
+   "N003"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Steven Cheung",
+  "events": [
+   "TR009"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Swiftdata",
+  "events": [
+   "E011",
+   "P003"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Taiwan Keelung prosecutors",
+  "events": [
+   "E149"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Tan Yong Pong",
+  "events": [
+   "E011",
+   "P003"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Tencent",
+  "events": [
+   "E009",
+   "TT043"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Tesari",
+  "events": [
+   "TT023",
+   "TT030"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "The Liu Law Firm",
+  "events": [
+   "L012"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Tim Teter",
+  "events": [
+   "E046",
+   "E054",
+   "EU001",
+   "EU002",
+   "TT008",
+   "TT011",
+   "EU003",
+   "TT013",
+   "L003",
+   "N012"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "UBS",
+  "events": [
+   "N001"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Ukraine",
+  "events": [
+   "TT026"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Ukraine GUR",
+  "events": [
+   "EU013",
+   "EU015"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "Wally Liaw",
+  "events": [
+   "E022"
+  ]
+ },
+ {
+  "a": "Nvidia",
+  "b": "xAI/SpaceX",
+  "events": [
+   "E098",
+   "E108",
+   "E136"
+  ]
+ },
+ {
+  "a": "Nvidia board",
+  "b": "Pete Ricketts",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "Nvidia board",
+  "b": "Tim Scott",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "ODNI",
+  "b": "SDNY",
+  "events": [
+   "N018"
+  ]
+ },
+ {
+  "a": "OpenAI",
+  "b": "SB Energy / SoftBank",
+  "events": [
+   "E114",
+   "E146",
+   "E166",
+   "E178"
+  ]
+ },
+ {
+  "a": "Oracle",
+  "b": "Silver Lake",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Oracle",
+  "b": "Tencent",
+  "events": [
+   "E217",
+   "TT043"
+  ]
+ },
+ {
+  "a": "Oracle",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Paramount Global",
+  "b": "Skydance",
+  "events": [
+   "TT051",
+   "TT052"
+  ]
+ },
+ {
+  "a": "ParkerVision",
+  "b": "Qualcomm",
+  "events": [
+   "TT004"
+  ]
+ },
+ {
+  "a": "ParkerVision",
+  "b": "Tim Teter",
+  "events": [
+   "TT004"
+  ]
+ },
+ {
+  "a": "Persis Drell",
+  "b": "Reich Radcliffe & Hoover",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Persis Drell",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Pete Ricketts",
+  "b": "Tim Scott",
+  "events": [
+   "H014"
+  ]
+ },
+ {
+  "a": "Polymarket",
+  "b": "Public Citizen",
+  "events": [
+   "TR013"
+  ]
+ },
+ {
+  "a": "Qualcomm",
+  "b": "Tim Teter",
+  "events": [
+   "TT004"
+  ]
+ },
+ {
+  "a": "Reich Radcliffe & Hoover",
+  "b": "Steve Schnipper",
+  "events": [
+   "L013"
+  ]
+ },
+ {
+  "a": "Russia",
+  "b": "US Treasury/OFAC",
+  "events": [
+   "TT020"
+  ]
+ },
+ {
+  "a": "Russia",
+  "b": "Ukraine",
+  "events": [
+   "TT026"
+  ]
+ },
+ {
+  "a": "Russia (armed forces)",
+  "b": "Ukraine GUR",
+  "events": [
+   "EU013",
+   "EU015"
+  ]
+ },
+ {
+  "a": "Scott Bessent",
+  "b": "Senate Banking",
+  "events": [
+   "E195"
+  ]
+ },
+ {
+  "a": "Senate Banking",
+  "b": "Thom Tillis",
+  "events": [
+   "H015",
+   "N011"
+  ]
+ },
+ {
+  "a": "Senate Banking",
+  "b": "Tim Scott",
+  "events": [
+   "N010",
+   "N011"
+  ]
+ },
+ {
+  "a": "Shenzhen University",
+  "b": "Super Micro Computer",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Shenzhen University",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Shenzhen University",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Silver Lake",
+  "b": "TikTok USDS",
+  "events": [
+   "TT040"
+  ]
+ },
+ {
+  "a": "Singapore MHA/SPF",
+  "b": "Super Micro Computer",
+  "events": [
+   "E048"
+  ]
+ },
+ {
+  "a": "Squitieri & Fearon",
+  "b": "The Diulio Firm",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Squitieri & Fearon",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Stephen Neal",
+  "b": "Tim Teter",
+  "events": [
+   "TT003"
+  ]
+ },
+ {
+  "a": "Steven Chang",
+  "b": "Super Micro Computer",
+  "events": [
+   "E043",
+   "E116"
+  ]
+ },
+ {
+  "a": "Steven Chang",
+  "b": "Wally Liaw",
+  "events": [
+   "E043",
+   "E116",
+   "N016"
+  ]
+ },
+ {
+  "a": "Steven Chang",
+  "b": "Willy Sun",
+  "events": [
+   "E043",
+   "E116",
+   "N016"
+  ]
+ },
+ {
+  "a": "Super Micro Computer",
+  "b": "Taiwan Keelung prosecutors",
+  "events": [
+   "E149"
+  ]
+ },
+ {
+  "a": "Super Micro Computer",
+  "b": "University of Chinese Academy of Sciences",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Super Micro Computer",
+  "b": "Wally Liaw",
+  "events": [
+   "E022",
+   "E027",
+   "E038",
+   "E043",
+   "E116",
+   "E119",
+   "N014"
+  ]
+ },
+ {
+  "a": "Super Micro Computer",
+  "b": "Willy Sun",
+  "events": [
+   "E043",
+   "E059",
+   "E092",
+   "E116"
+  ]
+ },
+ {
+  "a": "Super Micro Computer",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Swiftdata",
+  "b": "Tan Yong Pong",
+  "events": [
+   "E011",
+   "P002",
+   "P003"
+  ]
+ },
+ {
+  "a": "The Diulio Firm",
+  "b": "Tim Teter",
+  "events": [
+   "L009"
+  ]
+ },
+ {
+  "a": "Thom Tillis",
+  "b": "Tim Scott",
+  "events": [
+   "N011"
+  ]
+ },
+ {
+  "a": "University of Chinese Academy of Sciences",
+  "b": "Wuhan University of Technology",
+  "events": [
+   "EU012"
+  ]
+ },
+ {
+  "a": "Wally Liaw",
+  "b": "Willy Sun",
+  "events": [
+   "E043",
+   "E116",
+   "N016",
+   "N017"
+  ]
+ }
+]

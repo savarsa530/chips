@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nvidia: The Network</title>
+<meta name="description" content="A source-graded evidence map of Nvidia's China and political entanglements: who dealt with whom, when, and how we know.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='8' cy='9' r='5' fill='%232f8f3a'/%3E%3Ccircle cx='24' cy='9' r='4' fill='%232c5aa0'/%3E%3Ccircle cx='16' cy='24' r='5' fill='%23c0392b'/%3E%3Cpath d='M8 9L24 9M8 9L16 24' stroke='%23333' stroke-width='2'/%3E%3Cpath d='M24 9L16 24' stroke='%23333' stroke-width='2' stroke-dasharray='3 2'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-head">
+  <div class="row">
+    <h1>Nvidia: The Network</h1>
+    <button class="theme-btn" id="theme-btn" type="button" aria-label="Switch colour theme">Theme</button>
+  </div>
+  <p>Who dealt with whom, when, and how we know. Every claim carries its evidence grade and source. <a href="#about">How to read this</a>.</p>
+</header>
+
+<nav class="tabs" aria-label="Views">
+  <a href="#start" data-view="start">Start</a>
+  <a href="#map" data-view="map">Map</a>
+  <a href="#timeline" data-view="timeline">Timeline</a>
+  <a href="#contradictions" data-view="contradictions">Contradictions</a>
+  <a href="#actors" data-view="actors">Actors</a>
+  <a href="#about" data-view="about">About &amp; rules</a>
+</nav>
+
+<details class="filters-wrap" id="filters-wrap" open><summary>Filters <span id="filter-summary" class="meta"></span></summary>
+<form class="filters" id="filters" aria-label="Filters" onsubmit="return false">
+  <fieldset id="grade-filter">
+    <legend>Show</legend>
+  </fieldset>
+  <label class="inline">Theme
+    <select id="theme-filter"><option value="">All themes</option></select>
+  </label>
+  <fieldset>
+    <legend>Dates</legend>
+    <label class="inline"><span class="sr-only">From</span><input type="month" id="date-from" aria-label="From month"></label>
+    <span aria-hidden="true">–</span>
+    <label class="inline"><span class="sr-only">To</span><input type="month" id="date-to" aria-label="To month"></label>
+  </fieldset>
+  <fieldset>
+    <legend>Map</legend>
+    <label class="inline"><input type="checkbox" id="show-leads"> Show leads that aren't proven</label>
+    <label class="inline"><input type="checkbox" id="show-co"> Also link people named in the same event</label>
+    <label class="inline"><input type="checkbox" id="show-iso"> Show everyone named in an event</label>
+  </fieldset>
+  <button type="button" class="link-btn" id="reset-filters">Reset</button>
+</form>
+</details>
+
+<main id="main">
+  <section class="view start-view" id="view-start" aria-label="Start here" hidden></section>
+
+  <section class="view" id="view-map" aria-label="Network map">
+    <div class="map-layout">
+      <div class="map-wrap">
+        <div class="story-bar" id="story-bar" hidden></div>
+        <div class="map-note" id="map-note"></div>
+        <svg id="graph" role="img" aria-label="Network map of actors and their sourced relationships. For a text version use the Actors tab."></svg>
+        <div class="map-tools">
+          <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+          <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+          <button type="button" id="zoom-fit" aria-label="Fit map to screen">⤢</button>
+        </div>
+        <details class="legend" id="legend">
+          <summary>Legend</summary>
+          <ul id="legend-list"></ul>
+        </details>
+      </div>
+      <div class="strip-wrap">
+        <h2 id="strip-title">Timeline of events (tap a dot)</h2>
+        <svg id="strip" role="img" aria-label="Events over time by evidence grade. The Timeline tab has the full list."></svg>
+      </div>
+      <aside id="panel" aria-live="polite" aria-label="Details"></aside>
+    </div>
+  </section>
+
+  <section class="view list-view" id="view-timeline" aria-labelledby="tl-h" hidden>
+    <h2 id="tl-h">Timeline</h2>
+    <p class="intro">Every event in the evidence base, oldest first, filtered by the controls above. Rows marked <span class="pill prop">proposed</span> come from research threads and have not been merged into the original dossier.</p>
+    <div class="toolbar">
+      <input type="search" id="tl-search" placeholder="Search titles, descriptions, sources" aria-label="Search events">
+      <label class="inline"><input type="checkbox" id="tl-superseded"> Show superseded rows</label>
+    </div>
+    <div id="tl-selection"></div>
+    <p class="count-line" id="tl-count"></p>
+    <div id="tl-list"></div>
+  </section>
+
+  <section class="view list-view" id="view-contradictions" aria-labelledby="cx-h" hidden>
+    <h2 id="cx-h">Contradictions</h2>
+    <p class="intro">Where sources disagree, both sides stay on the record, side by side. Nothing here has been quietly resolved; resolved items say who resolved them and how.</p>
+    <div class="toolbar">
+      <input type="search" id="cx-search" placeholder="Search contradictions" aria-label="Search contradictions">
+      <select id="cx-status" aria-label="Status"><option value="">All statuses</option><option value="open">Open</option><option value="resolved">Resolved</option><option value="corrected">Corrected</option><option value="internal error">Internal error</option></select>
+    </div>
+    <p class="count-line" id="cx-count"></p>
+    <div id="cx-list"></div>
+  </section>
+
+  <section class="view list-view" id="view-actors" aria-labelledby="ac-h" hidden>
+    <h2 id="ac-h">Actors</h2>
+    <p class="intro">A text version of the map. Choose an actor to see their sourced relationships and events.</p>
+    <div class="toolbar"><input type="search" id="ac-search" placeholder="Find an actor" aria-label="Find an actor"></div>
+    <div id="ac-list"></div>
+  </section>
+
+  <section class="view list-view" id="view-about" aria-labelledby="ab-h" hidden>
+    <div id="about-body" class="prose"></div>
+  </section>
+</main>
+
+<dialog id="dlg" aria-label="Event detail">
+  <div class="dlg-head"><button type="button" class="close" id="dlg-close">Close</button></div>
+  <div class="dlg-body" id="dlg-body"></div>
+</dialog>
+
+<footer class="site-foot" id="foot"></footer>
+
+<script src="vendor/d3.min.js"></script>
+<script src="data/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

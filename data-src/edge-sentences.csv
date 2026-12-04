@@ -1,0 +1,63 @@
+edge_id,sentence
+X001,Huang Le Ltd owned Megaspeed on paper
+X002,Alice Huang controls Huang Le Ltd
+X003,Huang Le Ltd sold Megaspeed to Swiftdata
+X004,Tan Yong Pong is Swiftdata's sole director and shareholder
+X005,Swiftdata owns Megaspeed
+X006,"Alice Huang kept control of Megaspeed after the sale, per Singapore's home affairs ministry"
+X007,Megaspeed is Speedmatrix's parent company
+X008,Speedmatrix pledged assets to Apex Enterprise Solutions
+X009,Speedmatrix rented data-center space from DayOne
+X010,Malaysia's trade ministry never cleared Megaspeed
+X011,Malaysia's trade ministry asked the US Commerce Dept. for a list of importers
+X012,Mark Kistenmacher sued Nvidia (shareholder class action)
+X013,"Flor Angela Vanegas sued Tim Teter on Nvidia's behalf (derivative suit)"
+X015,Donald Trump holds Nvidia shares
+X016,Donald Trump's accounts traded Nvidia shares
+X017,Donald Trump set the terms for Nvidia's chip exports to China
+X018,Donald Trump says he pressed Nvidia's board to reinstate its CEO
+X019,JD Vance is reported to have pressed Nvidia's board to reinstate its CEO
+X020,Nvidia gave $25M to the White House ballroom project (not to Trump personally)
+X021,Donald Trump gave Jensen Huang an honor
+X022,"""Company-1"" paid for chip orders that Supermicro placed"
+X023,Supermicro placed chip orders with Nvidia
+X024,Jay Clayton reportedly advised Nvidia's board to continue its investigation
+X025,"Jay Clayton's office (as Manhattan US Attorney) unsealed the indictment of Wally Liaw"
+X026,Megaspeed is reported to have shipped servers to Century Litong (disputed)
+X027,"Speedmatrix ran chips for Alibaba remotely, from data centers in Malaysia"
+X028,Megaspeed is reported to have bought chips from Inspur's US arm
+X029,Mark Kistenmacher sued Jensen Huang
+X030,David D. Lee sued Nvidia (shareholder class action)
+X031,David D. Lee sued Jensen Huang
+X032,"Steve Schnipper sued Jensen Huang on Nvidia's behalf (derivative suit)"
+X033,"Jessica Berliner sued Tim Teter on Nvidia's behalf (derivative suit)"
+X034,"Jessica Berliner sued Jensen Huang on Nvidia's behalf (derivative suit)"
+X035,Withida Bihan sued Alibaba (shareholder class action)
+X036,California's Attorney General subpoenaed Nvidia
+X037,Rosen Law Firm represents Mark Kistenmacher
+X038,Rosen Law Firm represents Withida Bihan
+X039,Tim Teter was a partner at Cooley
+X040,Cooley serves as Nvidia's outside general counsel
+X041,Shaanxi Bosuan sold Nvidia H200 chips to Northwestern Polytechnical University
+X044,A Leetop circuit board was found in a Russian V2U drone
+X045,Nvidia Jetson Orin chips were found in Russian weapons (Nvidia says it does not sell them in Russia)
+X046,Tim Teter is Nvidia's general counsel
+X047,Tim Teter sits on the Semiconductor Industry Association board
+X048,Tim Teter and Stephen Neal worked together on a defense at Cooley
+X049,Tim Teter was counsel for Apple on a friend-of-the-court brief
+X050,Tim Teter likely represented Qualcomm (inferred from WSJ wording)
+X051,Tim Teter called Jeffrey Kessler about Alice Huang's detention in Singapore
+X052,Tim Teter emailed the Commerce agents working the Megaspeed case
+X053,Tim Teter lobbied Commerce and other officials on chip-license terms
+X054,Tim Teter claimed he was at a meeting with Donald Trump (his own account; unconfirmed)
+X055-HouseForeignAffairs,Tim Teter testified behind closed doors to House Foreign Affairs
+X055-HouseChinaSelect,Tim Teter testified behind closed doors to the House China committee
+X056,Elizabeth Warren wrote to Tim Teter
+X057,Tim Teter is a trustee of his family trust
+X058,Tim Teter sold Nvidia shares under a pre-set trading plan
+X059,Tim Teter advised Jensen Huang not to hire Alice Huang
+X060,Chang Guang Satellite trained a targeting model on Nvidia A800 chips
+X061,Chang Guang Satellite is reported to have sold satellite control to Iran's Revolutionary Guards
+X014,Nvidia gave Supermicro a compliance assurance (withdrawn)
+X042,A Supermicro product turned up in Beihang University procurement records
+X043,A Supermicro product turned up in Harbin Institute of Technology procurement records

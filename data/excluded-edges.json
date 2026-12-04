@@ -1,0 +1,24 @@
+[
+ {
+  "id": "X014",
+  "source": "Nvidia",
+  "target": "Super Micro Computer",
+  "as_written": "",
+  "relation": "compliance assurance re",
+  "class": "regulatory",
+  "start": "2024-12-19",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "P005"
+  ],
+  "basis_text": [],
+  "status": "withdrawn",
+  "origin": "verification/proposed-edges.csv",
+  "note": "Links Lead 3 (server makers) to Lead 4 if amended complaint confirms | WITHDRAWN: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not.",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "Nvidia gave Supermicro a compliance assurance (withdrawn)",
+  "excluded_reason": "Withdrawn by the consolidated layer: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not."
+ }
+]

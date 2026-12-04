@@ -1,0 +1,990 @@
+[
+ {
+  "id": "CX-ORIG-01",
+  "topic": "Diversion admission",
+  "sides": [
+   "Meeks: Huang agreed some Nvidia chips were diverted [DOC, partisan]",
+   "AP: chips not necessarily Nvidia's [REP]; written Dec 3 \"did not believe\" re Megaspeed [DOC]",
+   "Oral Dec 3: computers with Nvidia chips smuggled [REP]; NEW: Huang to Crapo, the known case is a \"system maker\" (N009) [REP, auto-transcript]"
+  ],
+  "related": [
+   "E241",
+   "E256",
+   "E257",
+   "N009"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report + gap-closure"
+ },
+ {
+  "id": "CX-ORIG-02",
+  "topic": "Devices",
+  "sides": [
+   "Meeks: left devices unattended with Alice Huang [REP]",
+   "Huang Dec 3: denied unsupervised access [REP]"
+  ],
+  "related": [
+   "E245",
+   "E261"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-03",
+  "topic": "Compliance owner",
+  "sides": [
+   "Huang Dec 1: named Teter",
+   "Teter Dec 2: not in charge [REP]"
+  ],
+  "related": [
+   "E240",
+   "E248"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-04",
+  "topic": "Why Megaspeed went on the no-sell list",
+  "sides": [
+   "Huang: boxes could not be inspected [REP]",
+   "Huang, same hearing: still does not know full reason [REP]"
+  ],
+  "related": [
+   "E259"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-05",
+  "topic": "Red flags",
+  "sides": [
+   "Huang: none ever raised to him [REP]",
+   "Blacklisted Jun 2025; staff found uninspectable boxes [DOC/REP]"
+  ],
+  "related": [
+   "E259"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-06",
+  "topic": "Administration contact",
+  "sides": [
+   "Meeks: no one from administration contacted Huang [DOC]",
+   "Huang: Trump called twice, Vance once [REP]"
+  ],
+  "related": [
+   "E262"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-07",
+  "topic": "Revenue reporting change",
+  "sides": [
+   "Huang: shows where chips ship [REP]; NEW: Scott dates the change \"June of 2025\" (N010) [REP, auto-transcript]",
+   "10-Q: customer HQ basis, Oct 2025 (E073) [DOC]",
+   "Alsobrooks 22% Singapore vs 18% in filings"
+  ],
+  "related": [
+   "E073",
+   "E260",
+   "N010"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report + gap-closure"
+ },
+ {
+  "id": "CX-ORIG-08",
+  "topic": "Alice Huang status",
+  "sides": [
+   "TNW: agencies concluded she was a spy [REP]",
+   "CNN/ODNI, FBI, CIA: not proven [REP]"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-09",
+  "topic": "Megaspeed scale (different metrics; never sum)",
+  "sides": [
+   "NYT >$4B / >$4.8B; The Information $7.5B",
+   "Reuters $13.3B of contracts (E239)",
+   "NEW: WSJ ~$12B to companies in China, Mar 2024-Jun 2025 (N006)"
+  ],
+  "related": [
+   "E239",
+   "N006"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report + gap-closure"
+ },
+ {
+  "id": "CX-ORIG-10",
+  "topic": "H200 approvals",
+  "sides": [
+   "<200,000 (The Information, Jul)",
+   "879,868 approved (Mast); ~$10B licenses (Kessler)"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-11",
+  "topic": "xAI investment",
+  "sides": [
+   "$10B (CNBC)",
+   "Up to $2B via SPV (Bloomberg)"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-12",
+  "topic": "Supply commitments",
+  "sides": [
+   "$390B (CFO commentary)",
+   "$309B (Wccftech)"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-13",
+  "topic": "Backstop cut report date",
+  "sides": [
+   "Jul 14",
+   "Aug 14"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-14",
+  "topic": "B30A",
+  "sides": [
+   "Sale later blocked (aggregators)",
+   "No approval or launch confirmed"
+  ],
+  "related": [],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-15",
+  "topic": "Dec 1 interview length",
+  "sides": [
+   "11 hours",
+   "12 hours (AP)"
+  ],
+  "related": [
+   "E240"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report"
+ },
+ {
+  "id": "CX-ORIG-16",
+  "topic": "Lutnick testimony date",
+  "sides": [
+   "Agreed Dec 10 (E195)",
+   "Dec 17; \"within two weeks\", closed; \"no longer willing\"; WH denies blocking (E247/E253)",
+   "NEW: Tillis Dec 3 \"hearing on the 17th\"; Scott says Lutnick agreed to open session (N011) [REP, auto-transcript]"
+  ],
+  "related": [
+   "E195",
+   "E247",
+   "E253",
+   "N011"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "update report + gap-closure"
+ },
+ {
+  "id": "CX-ORIG-17",
+  "topic": "DNI identity",
+  "sides": [
+   "\"Jay Clayton\" (Public Citizen)",
+   "Report: likely a summary error"
+  ],
+  "related": [
+   "N018",
+   "N020",
+   "N022"
+  ],
+  "status": "RESOLVED: Clayton was confirmed DNI Jul 28-29 2026 (N018). The report's side B is withdrawn; the gap thread's own Dec 3 misreading was also retracted.",
+  "status_kind": "resolved",
+  "origin": "gap-closure corrects update report"
+ },
+ {
+  "id": "CX-NEW-01",
+  "topic": "E011 sale date",
+  "sides": [
+   "E011: Oct 2023",
+   "Nov 2023: Swiftdata did not exist until Oct 31 2023 (P002/P003)"
+  ],
+  "related": [
+   "E011",
+   "P002",
+   "P003"
+  ],
+  "status": "RESOLVED by correction (REP, registry date via aggregator). [INF] Oct may be Century Litong's partner date.",
+  "status_kind": "resolved",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-02",
+  "topic": "Liaw trial date",
+  "sides": [
+   "Nov 2 2026, set Apr 1 [DOC, Dkt. 20; later vacated]",
+   "March 2027 (Fortune, Nov 12)",
+   "May 2027 (original report)"
+  ],
+  "related": [
+   "E119",
+   "N016"
+  ],
+  "status": "open: not checked on the docket",
+  "status_kind": "open",
+  "origin": "gap-closure"
+ },
+ {
+  "id": "CX-NEW-03",
+  "topic": "Did Megaspeed-linked chips reach China?",
+  "sides": [
+   "WSJ/The Information: servers reached Century Litong (N006) [REP]",
+   "Reuters records: no hardware shown reaching China (E239) [REP]; Huang Dec 3: site visits found concerns not substantiated (N008) [REP]",
+   "Bloomberg: auditors found only a few thousand of ~136,000 imported GPUs [REP via Wikipedia]"
+  ],
+  "related": [
+   "N006",
+   "E239",
+   "N008"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "gap-closure"
+ },
+ {
+  "id": "CX-NEW-04",
+  "topic": "Dec 19 2024 class-period anchor",
+  "sides": [
+   "Hagens Berman blog / verification [INF]: plaintiffs moved onto the Supermicro/Dell server channel",
+   "Amended complaint ¶¶16-18 [DOC, read in full]: same quote, falsity theory is Alice Huang and Megaspeed; no Supermicro or Dell anywhere"
+  ],
+  "related": [
+   "P005",
+   "L001",
+   "L011"
+  ],
+  "status": "CORRECTED: the DOC reading stands; the verification inference is withdrawn. Not two equal versions. The underlying Reuters story (P005) is still about Supermicro/Dell.",
+  "status_kind": "corrected",
+  "origin": "litigation corrects verification"
+ },
+ {
+  "id": "CX-NEW-05",
+  "topic": "When Alice Huang left Megaspeed",
+  "sides": [
+   "On paper: resigned director by Nov 10 2023 [REP]",
+   "Megaspeed: left Aug 30 2025 [REP]",
+   "MHA: remained CEO/chair/key controller after the 2023 sale [REP]"
+  ],
+  "related": [
+   "P003"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-06",
+  "topic": "Did chips leave Malaysia?",
+  "sides": [
+   "Anwar Nov 13: no indication \"(so far)\" [REP]",
+   "US: boxed gear at Megaspeed Malaysia site (E021); Entity List \"significant risk\" (E230)",
+   "Johari Dec 1: Customs cannot trace re-exports (P015)"
+  ],
+  "related": [
+   "P010",
+   "E021",
+   "E230",
+   "P015"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-07",
+  "topic": "Will Malaysia investigate Speedmatrix?",
+  "sides": [
+   "Johari Nov 12: no plans; \"cannot see what law\" (P008)",
+   "MITI Nov 13: working with Customs, own checks (P009)"
+  ],
+  "related": [
+   "P008",
+   "P009"
+  ],
+  "status": "open (same minister/ministry, hours apart)",
+  "status_kind": "open",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-08",
+  "topic": "Malaysia clearance",
+  "sides": [
+   "Some reporting implied Malaysia cleared Megaspeed",
+   "MITI: \"never cleared\" (P009)"
+  ],
+  "related": [
+   "P009"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-09",
+  "topic": "Entity List \"PT Megaspeed International\"",
+  "sides": [
+   "\"PT\" is an Indonesian company form",
+   "Dossier and RecordOwl: seven entities in MY/SG/TH"
+  ],
+  "related": [
+   "E230"
+  ],
+  "status": "open: FR 2026-23999 text unread",
+  "status_kind": "open",
+  "origin": "verification"
+ },
+ {
+  "id": "CX-NEW-10",
+  "topic": "Kistenmacher case number",
+  "sides": [
+   "Doc. 1: 5:26-cv-13448 (San Jose) [DOC]",
+   "Doc. 7: 3:26-cv-13448-CRB [DOC]",
+   "Finscans/Frank Cruz: 13488 (transposition)"
+  ],
+  "related": [
+   "L005",
+   "L011"
+  ],
+  "status": "explained [INF]: reassigned to Breyer; order unseen",
+  "status_kind": "open",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-11",
+  "topic": "Huang's status in pleadings",
+  "sides": [
+   "Lee (signed Nov 10): current CEO",
+   "Amended Kistenmacher: resigned Nov 11; Schnipper: CEO \"up until Nov 12\""
+  ],
+  "related": [
+   "L008",
+   "E186",
+   "E187"
+  ],
+  "status": "explained: drafting dates differ",
+  "status_kind": "open",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-12",
+  "topic": "Cause of the Nov 12 drop",
+  "sides": [
+   "OCA: 8-K accepting resignation",
+   "Frank Cruz: Reuters on Singapore barring Alice Huang",
+   "Pleading ¶¶48-51 lists all three, unsplit"
+  ],
+  "related": [
+   "L010"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-13",
+  "topic": "Vanegas internal figures",
+  "sides": [
+   "Shoquist ¶33 table duplicates Kress; insiders \"$2B\" (¶11)",
+   "¶94: 309,840 sh / $56.2M; ~$1.74B from its own tables",
+   "Stevens $1.50B vs $1.39B: resolved (2026 rows only)"
+  ],
+  "related": [
+   "L009"
+  ],
+  "status": "internal errors in the complaint",
+  "status_kind": "internal error",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-14",
+  "topic": "Alibaba drop baseline",
+  "sides": [
+   "BFA: Nov 6 $109.45, ~6.2% to Nov 10",
+   "Complaint ¶28: Nov 9 -3.71%, Nov 10 -2.52% [DOC]",
+   "Bihan pleads a Nov 12 drop after its own Nov 11 class end"
+  ],
+  "related": [
+   "L014"
+  ],
+  "status": "different windows; complaint is DOC",
+  "status_kind": "open",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-15",
+  "topic": "Schnipper proxy year",
+  "sides": [
+   "¶¶75-82: 2026 proxy",
+   "¶106: \"2024 Proxy Statement\""
+  ],
+  "related": [
+   "L013"
+  ],
+  "status": "drafting error in the complaint",
+  "status_kind": "open",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-16",
+  "topic": "Trump end-2025 Nvidia holding (same unread 278e)",
+  "sides": [
+   "ABC: at least $12M (TR008; N021 folded in)",
+   "CBS: $13M-$58M; Public Citizen $12.5M-$58M (E094)",
+   "WaPo: up to $62M (E201)"
+  ],
+  "related": [
+   "TR008",
+   "N021",
+   "E094",
+   "E201"
+  ],
+  "status": "open: needs the 278e",
+  "status_kind": "open",
+  "origin": "trump + gap-closure"
+ },
+ {
+  "id": "CX-NEW-17",
+  "topic": "Promise of no punishment vs ongoing investigation",
+  "sides": [
+   "Trump to WSJ: assured board no punishment if Huang rehired (TR011)",
+   "Board Nov 23: investigation \"will proceed to conclusion\", will cooperate (E227) [DOC]",
+   "Blanche: Huang not a DOJ target (E223)"
+  ],
+  "related": [
+   "TR011",
+   "E227",
+   "E223"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "trump"
+ },
+ {
+  "id": "CX-NEW-18",
+  "topic": "Was Trump in the board meeting?",
+  "sides": [
+   "Trump: \"represented\", won't say if he dialed in",
+   "Cheung reportedly to Semafor: \"personally joined\""
+  ],
+  "related": [
+   "TR009"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "trump"
+ },
+ {
+  "id": "CX-NEW-19",
+  "topic": "September Nvidia buys",
+  "sides": [
+   "SCMP: up to $265K bought, up to $15K sold",
+   "Fortune/Yahoo: $152,004-$380,000 bought",
+   "Legible 278-T rows sum to far less"
+  ],
+  "related": [
+   "TR004",
+   "TR005"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "trump"
+ },
+ {
+  "id": "CX-NEW-20",
+  "topic": "Trade counts (scope difference, not a conflict)",
+  "sides": [
+   "CNBC: at least 103 trades, $27M-$97.5M gross since Jan 2025 (TR007)",
+   "ABC: more than three dozen, 2026 through Sept (N021)"
+  ],
+  "related": [
+   "TR007",
+   "N021"
+  ],
+  "status": "do not compare or add to holdings",
+  "status_kind": "open",
+  "origin": "trump + gap-closure"
+ },
+ {
+  "id": "CX-NEW-21",
+  "topic": "Clayton-to-board edge: draw or not?",
+  "sides": [
+   "clayton-record.md: dashed \"reported advice\" edge (Nov 24, advice to continue the investigation) [REP]",
+   "trump-findings.md: \"No Clayton/ODNI -> Nvidia board edge\""
+  ],
+  "related": [
+   "N018"
+  ],
+  "status": "reconciled in consolidation: different relations. Draw the dashed advice edge (X-row); do NOT draw ODNI as part of the \"senior levels\" reinstatement input.",
+  "status_kind": "open",
+  "origin": "gap-closure vs trump"
+ },
+ {
+  "id": "CX-NEW-22",
+  "topic": "Clayton and Apollo",
+  "sides": [
+   "the editor's notes: keeps Apollo stock with a recusal",
+   "OpenSecrets via her summary: stepped down from Apollo-tied roles"
+  ],
+  "related": [
+   "N020",
+   "N022"
+  ],
+  "status": "both can be true: keep \"role\" and \"stock\" separate",
+  "status_kind": "open",
+  "origin": "gap-closure"
+ },
+ {
+  "id": "CX-NEW-23",
+  "topic": "CA AG date",
+  "sides": [
+   "E270: Dec 3 (headline)",
+   "L015: subpoena served Nov 19 [DOC]"
+  ],
+  "related": [
+   "E270",
+   "L015"
+  ],
+  "status": "resolved: keep both rows (the editor, Dec 4). E270 = Dec 3 headline; L015 = Nov 19 service",
+  "status_kind": "resolved",
+  "origin": "litigation"
+ },
+ {
+  "id": "CX-NEW-24",
+  "topic": "Reinstatement date",
+  "sides": [
+   "Form 3 event date Nov 22 (N012) [DOC]",
+   "Release Nov 23 (E227) [DOC]"
+  ],
+  "related": [
+   "N012",
+   "E227"
+  ],
+  "status": "consistent: effective Nov 22, announced Nov 23",
+  "status_kind": "open",
+  "origin": "gap-closure"
+ },
+ {
+  "id": "CX-NEW-25",
+  "topic": "Trump Aug sale date",
+  "sides": [
+   "OCR: Aug 17 (same day as a $500K-$1M buy)",
+   "OCR alternative: Aug 21 (sector sell-off day)"
+  ],
+  "related": [
+   "TR002"
+  ],
+  "status": "open: check page image",
+  "status_kind": "open",
+  "origin": "trump"
+ },
+ {
+  "id": "CX-NEW-26",
+  "topic": "Why the 10-Q is late",
+  "sides": [
+   "Arcuri/UBS: tied to the board investigation and risk factors (N001)",
+   "Kress (weak paraphrase): SEC cooperation (N003)"
+  ],
+  "related": [
+   "N001",
+   "N003",
+   "N013"
+  ],
+  "status": "open: 10-Q due Dec 4",
+  "status_kind": "open",
+  "origin": "gap-closure"
+ },
+ {
+  "id": "CX-H-01",
+  "topic": "Basis of June 2025 Singapore reporting change",
+  "sides": [
+   "Huang to Scott: shows where chips were shipped [REP]",
+   "Alsobrooks: based on customer HQ location; calls testimony false; cites WSJ [DOC of her claim]"
+  ],
+  "related": [
+   "E260",
+   "N010",
+   "H013"
+  ],
+  "status": "open: check 10-Q/10-K wording",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-02",
+  "topic": "Megaspeed's relationship to Nvidia",
+  "sides": [
+   "Huang to Kim: 'a customer of a customer of ours' [REP]",
+   "Kim: cloud partner since Nov 2023 [REP]; Warren >$4.6B, Alsobrooks >$800M post-no-sell [DOC of their claims]",
+   "Huang to Gallego: met Alice Huang at dinner for 'new cloud customers' [REP]"
+  ],
+  "related": [
+   "H001",
+   "H002",
+   "H005",
+   "H013"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-03",
+  "topic": "When Huang knew about Megaspeed",
+  "sides": [
+   "Huang: probe 'sometime in 2024'; diversion 'around 2025' (guessing) [REP]",
+   "Rounds: Commerce records request May 2025, no-sell June 2025 [REP]",
+   "Huang to Cortez Masto: her sequence 'not correct' [REP]"
+  ],
+  "related": [
+   "E259",
+   "H003",
+   "H004",
+   "H008"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-04",
+  "topic": "Law-enforcement contact",
+  "sides": [
+   "Huang: no one questioned 'that I recall'; DOJ probes 'not privy' [REP]",
+   "E251: Nvidia subpoenaed as DOJ witness [REP]",
+   "Huang to Crapo: helped law enforcement reach an indictment [REP]"
+  ],
+  "related": [
+   "E251",
+   "N009",
+   "H006",
+   "H018"
+  ],
+  "status": "open; INF: a document subpoena is not questioning",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-05",
+  "topic": "Export-law compliance statement",
+  "sides": [
+   "Dec 1 House statement: complied with all export laws [DOC]",
+   "Dec 3 Senate statement omits it; 'add more content'; still denies violations [REP]"
+  ],
+  "related": [
+   "E246",
+   "H006"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-06",
+  "topic": "SEC investigation",
+  "sides": [
+   "Alsobrooks: Huang 'confirmed for the first time' SEC investigation [DOC of her claim]",
+   "CBS: Huang 'aware of SEC discussions', not details [REP]",
+   "N003 Kress: SEC cooperation [REP]"
+  ],
+  "related": [
+   "H013",
+   "N003"
+  ],
+  "status": "open: check video",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-07",
+  "topic": "Speaker attribution in Warner round",
+  "sides": [
+   "Singjupost and Warner release: Huang [REP/DOC]",
+   "Longscribe diarization: unnamed speakers [REP]"
+  ],
+  "related": [
+   "H006"
+  ],
+  "status": "low stakes",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-H-08",
+  "topic": "Board's role in resignation",
+  "sides": [
+   "Huang: board did not ask him to leave [REP]",
+   "Ricketts: board found 'lacking candor'; Warren/Warner: Trump intervened with board [DOC of their claims]"
+  ],
+  "related": [
+   "E264",
+   "H014"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "hearings"
+ },
+ {
+  "id": "CX-EU-01",
+  "topic": "Year of Teter's $14.3M pay",
+  "sides": [
+   "Bloomberg Law: 2025 (calendar/proxy year) [REP]",
+   "AI Weekly relaying WSJ: 'FY 2026' [REP]",
+   "Likely same figure, Nvidia FY2026 ends Jan 2026 (INF)"
+  ],
+  "related": [
+   "EU003",
+   "EU004"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "end-use"
+ },
+ {
+  "id": "CX-EU-02",
+  "topic": "Nvidia's position vs the teardowns",
+  "sides": [
+   "Nvidia: does not sell Jetson Orin in Russia; consumer products [REP]",
+   "Ukraine HUR: Jetson Orin in Shahed MS001, Molniya, V2U, S-71 [REP]",
+   "Both can be true: secondary market (Nvidia's own phrase). Not resolved"
+  ],
+  "related": [
+   "EU013",
+   "EU014",
+   "EU015",
+   "EU016",
+   "EU017"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "end-use"
+ },
+ {
+  "id": "CX-EU-03",
+  "topic": "Who did the Shahed MS001 teardown",
+  "sides": [
+   "Ukrainska Pravda/RBC: DIU/HUR [REP]",
+   "Kyiv Post: Ministry of Defense [REP]",
+   "DroneXL: GUR via War&Sanctions [REP]"
+  ],
+  "related": [
+   "EU013"
+  ],
+  "status": "open (minor)",
+  "status_kind": "open",
+  "origin": "end-use"
+ },
+ {
+  "id": "CX-EU-04",
+  "topic": "Date of the NWPU H200 story",
+  "sides": [
+   "Greek City Times dateline Oct 12 2026",
+   "Reuters published Nov 11 2026 and cites an Oct 21 record",
+   "GCT metadata modified Nov 12; Oct 12 date unreliable"
+  ],
+  "related": [
+   "EU011",
+   "EU012"
+  ],
+  "status": "resolved: use Nov 11",
+  "status_kind": "resolved",
+  "origin": "end-use"
+ },
+ {
+  "id": "CX-EU-05",
+  "topic": "Huang on Teter's role vs Teter on his own role",
+  "sides": [
+   "Huang Dec 3: 'Tim Teter is extraordinary'; learned of no-sell from 'Tim' [REP]",
+   "Teter Dec 2: did not own export compliance (E248) [REP]"
+  ],
+  "related": [
+   "H004",
+   "H007",
+   "E248",
+   "CX-ORIG-03"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "end-use (adds to CX-ORIG-03)"
+ },
+ {
+  "id": "CX-TT-01",
+  "topic": "Did Teter talk to the administration?",
+  "sides": [
+   "Huang Dec 3, asked if direct reports incl. Teter talk to the administration: 'I don't believe so... At least not to my knowledge' [REP]",
+   "WSJ: Teter oversees government affairs, his team secured BIS licenses [REP]; Semafor: Teter on a January call with >12 officials invoking Trump [REP]",
+   "Bloomberg/NYT: Teter called Kessler and emailed BIS agents, Aug 2025 [REP]"
+  ],
+  "related": [
+   "TT009",
+   "TT010",
+   "EU004",
+   "E054"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-02",
+  "topic": "What Teter's Aug 2025 contact was about",
+  "sides": [
+   "NYT: email to Megaspeed case agents saying Kessler gave permission to reach out [REP]",
+   "Bloomberg: phone call to Kessler asking if BIS was behind Singapore's detention of Alice Huang [REP]",
+   "Nvidia: Teter didn't know of Huang's affair when he made contact; Rizzo: company asks officials for 'guidance' [REP]"
+  ],
+  "related": [
+   "E054",
+   "TT009"
+  ],
+  "status": "open: may be two separate contacts",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-03",
+  "topic": "Who owned export compliance",
+  "sides": [
+   "Huang Dec 1: named Teter [REP]",
+   "Teter Dec 2: not in charge; pointed to a group [REP]",
+   "WSJ: Teter's team handled licensing, incl. a Megaspeed-affiliate application [REP]"
+  ],
+  "related": [
+   "E240",
+   "E248",
+   "TT011"
+  ],
+  "status": "open (see CX-ORIG-03)",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-04",
+  "topic": "Teter's pay by year",
+  "sides": [
+   "Bloomberg Law May 2024: 'more than $11 million' fiscal 2024; earlier $9.1M/$7.8M/$5.2M",
+   "Berliner ¶33: $11.1M for 2023, $19.2M for 2024, $14.3M for 2025 [DOC of pleading]",
+   "WSJ: $14.3M for fiscal 2026"
+  ],
+  "related": [
+   "EU003",
+   "EU004",
+   "L003"
+  ],
+  "status": "open: likely (see also CX-EU-01) fiscal-year labeling; check proxy",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-05",
+  "topic": "Was the lethal Zaporizhzhia drone's Jetson recovered?",
+  "sides": [
+   "Tom's Hardware: modules recovered from the attack [REP]",
+   "Meduza reading of NYT: Orin modules photographed in two other drones; lethal wreckage not shown [REP]"
+  ],
+  "related": [
+   "TT026"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-06",
+  "topic": "A800 export status when Chang Guang got them",
+  "sides": [
+   "StockAnalysis: US restricted A800 exports in 2023 [REP]",
+   "Israel Hayom: sellable under commercial license 2022-23 unless military end user [REP]",
+   "Nvidia: shipped in line with US rules; acquisition date unknown [REP]"
+  ],
+  "related": [
+   "TT023",
+   "TT030"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-07",
+  "topic": "Is any Nvidia product documented in Iranian-used weapons?",
+  "sides": [
+   "end-use do-not-draw: no Nvidia part documented in Iranian-made or Iranian-used weapons [as of its read]",
+   "CNBC/Tesari Dec 3: Chang Guang trained its targeting-capable model on 16 A800s; IRGC used a Chang Guang satellite against US bases [REP] (training compute, not a weapon part)",
+   "HUR: Jetson Orin in Shahed MS001, an Iranian design assembled in Russia (EU013) [REP]"
+  ],
+  "related": [
+   "TT021",
+   "TT023",
+   "TT024",
+   "EU013"
+  ],
+  "status": "open: both can stand; neither is an Nvidia sale to Iran",
+  "status_kind": "open",
+  "origin": "teter"
+ },
+ {
+  "id": "CX-TT-08",
+  "topic": "When Oracle cancelled the Tencent lease",
+  "sides": [
+   "FT Nov 4 2026 headline: cancelled 'under Trump pressure' (via FourWeekMBA) [REP]",
+   "TechPolicy.Press roundup: Nov 19, as a consequence of the remote-access rule (E217) [REP]"
+  ],
+  "related": [
+   "TT043",
+   "E217"
+  ],
+  "status": "open",
+  "status_kind": "open",
+  "origin": "teter"
+ }
+]

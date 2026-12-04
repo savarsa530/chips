@@ -1,0 +1,1787 @@
+[
+ {
+  "id": "1789 Capital",
+  "group": "market",
+  "kind": "company",
+  "label": "1789 Capital",
+  "note": "Trump Jr.'s firm. No document shows the President's money in it.",
+  "events": 1,
+  "not_drawn": [
+   7
+  ]
+ },
+ {
+  "id": "AMD",
+  "group": "market",
+  "kind": "company",
+  "label": "AMD",
+  "note": "",
+  "events": 6,
+  "not_drawn": []
+ },
+ {
+  "id": "Ajay Puri",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Ajay Puri",
+  "note": "Nvidia executive (named in Vanegas suit).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Akamai",
+  "group": "market",
+  "kind": "company",
+  "label": "Akamai",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Alibaba",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Alibaba",
+  "note": "",
+  "events": 14,
+  "not_drawn": [
+   21,
+   30,
+   32
+  ]
+ },
+ {
+  "id": "Alice Huang",
+  "group": "intermediaries",
+  "kind": "person",
+  "label": "Alice Huang",
+  "note": "",
+  "events": 32,
+  "not_drawn": []
+ },
+ {
+  "id": "Andy Kim",
+  "group": "washington",
+  "kind": "person",
+  "label": "Andy Kim",
+  "note": "US senator.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Angela Alsobrooks",
+  "group": "washington",
+  "kind": "person",
+  "label": "Angela Alsobrooks",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Anthropic",
+  "group": "market",
+  "kind": "company",
+  "label": "Anthropic",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Anwar Ibrahim",
+  "group": "foreign_gov",
+  "kind": "person",
+  "label": "Anwar Ibrahim",
+  "note": "Malaysia prime minister.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Aolani Cloud",
+  "group": "other",
+  "kind": "",
+  "label": "Aolani Cloud",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Apex Enterprise Solutions",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Apex Enterprise Solutions",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Apollo/BlackRock/Blackstone/Brookfield/Goldman/KKR",
+  "group": "market",
+  "kind": "investors",
+  "label": "Big investment firms (group)",
+  "note": "Listed together in the source row; not separate claims about each firm.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Apple",
+  "group": "market",
+  "kind": "company",
+  "label": "Apple",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Baidu",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Baidu",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Barron Trump",
+  "group": "washington",
+  "kind": "person",
+  "label": "Barron Trump",
+  "note": "Appears only in a debunked rumor (TR012). No edge.",
+  "events": 1,
+  "not_drawn": [
+   10
+  ]
+ },
+ {
+  "id": "Beihang University",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Beihang University",
+  "note": "",
+  "events": 2,
+  "not_drawn": [
+   20
+  ]
+ },
+ {
+  "id": "Brooke Seawell",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Brooke Seawell",
+  "note": "Nvidia director.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "ByteDance",
+  "group": "china_org",
+  "kind": "company",
+  "label": "ByteDance",
+  "note": "",
+  "events": 6,
+  "not_drawn": [
+   21,
+   31
+  ]
+ },
+ {
+  "id": "CAC",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's internet regulator (CAC)",
+  "note": "Cyberspace Administration of China.",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "CNBC",
+  "group": "market",
+  "kind": "media",
+  "label": "CNBC",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "California AG",
+  "group": "courts",
+  "kind": "agency",
+  "label": "California Attorney General",
+  "note": "California Attorney General (state).",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Cantor Fitzgerald",
+  "group": "market",
+  "kind": "company",
+  "label": "Cantor Fitzgerald",
+  "note": "",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Catherine Cortez Masto",
+  "group": "washington",
+  "kind": "person",
+  "label": "Catherine Cortez Masto",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Century Litong",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Century Litong",
+  "note": "Do not merge with Century Longteng or Shanghai Longteng; identity unconfirmed.",
+  "events": 2,
+  "not_drawn": [
+   15
+  ]
+ },
+ {
+  "id": "Century Longteng",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Century Longteng",
+  "note": "Do not merge with Century Litong or Shanghai Longteng; identity unconfirmed.",
+  "events": 3,
+  "not_drawn": [
+   15
+  ]
+ },
+ {
+  "id": "Chang Guang Satellite Technology",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Chang Guang Satellite",
+  "note": "",
+  "events": 6,
+  "not_drawn": [
+   28
+  ]
+ },
+ {
+  "id": "Charles Keating",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Charles Keating",
+  "note": "Former Cooley client (TT003).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Charles R. Breyer",
+  "group": "courts",
+  "kind": "person",
+  "label": "Charles R. Breyer",
+  "note": "US District Judge (N.D. Cal.).",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Charles Schwab",
+  "group": "market",
+  "kind": "company",
+  "label": "Charles Schwab",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Chris Van Hollen",
+  "group": "washington",
+  "kind": "person",
+  "label": "Chris Van Hollen",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Colette Kress",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Colette Kress",
+  "note": "Nvidia CFO.",
+  "events": 11,
+  "not_drawn": []
+ },
+ {
+  "id": "Columbia Center on Global Energy Policy",
+  "group": "other",
+  "kind": "",
+  "label": "Columbia Center on Global Energy Policy",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Commerce/BIS",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Commerce Dept. export office (BIS)",
+  "note": "",
+  "events": 49,
+  "not_drawn": []
+ },
+ {
+  "id": "Company-1",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "\"Company-1\" (unnamed in indictment)",
+  "note": "Indictment pseudonym. Forbidden edges: Company-1 -> Megaspeed, and no Company-1 -> Nvidia (the chain runs through Supermicro).",
+  "events": 2,
+  "not_drawn": [
+   0,
+   2
+  ]
+ },
+ {
+  "id": "Congressional Research Service",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Congressional Research Service",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Cooley LLP",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Cooley LLP",
+  "note": "Nvidia outside general counsel; Teter ex-partner (EU001-EU002).",
+  "events": 6,
+  "not_drawn": []
+ },
+ {
+  "id": "CoreWeave",
+  "group": "market",
+  "kind": "company",
+  "label": "CoreWeave",
+  "note": "",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "DOJ",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Justice Department",
+  "note": "",
+  "events": 22,
+  "not_drawn": []
+ },
+ {
+  "id": "Dave McCormick",
+  "group": "washington",
+  "kind": "person",
+  "label": "Dave McCormick",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "David D. Lee",
+  "group": "litigants",
+  "kind": "person",
+  "label": "David D. Lee",
+  "note": "Securities plaintiff.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "David Ellison",
+  "group": "other",
+  "kind": "",
+  "label": "David Ellison",
+  "note": "",
+  "events": 2,
+  "not_drawn": [
+   34
+  ]
+ },
+ {
+  "id": "DayOne",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "DayOne",
+  "note": "Data-center operator (Johor).",
+  "events": 2,
+  "not_drawn": [
+   17
+  ]
+ },
+ {
+  "id": "DeepSeek",
+  "group": "china_org",
+  "kind": "company",
+  "label": "DeepSeek",
+  "note": "Forbidden edge: DeepSeek -> Megaspeed. No source links them.",
+  "events": 3,
+  "not_drawn": [
+   1
+  ]
+ },
+ {
+  "id": "Dell",
+  "group": "server_makers",
+  "kind": "company",
+  "label": "Dell",
+  "note": "",
+  "events": 2,
+  "not_drawn": [
+   23
+  ]
+ },
+ {
+  "id": "Donald Trump",
+  "group": "washington",
+  "kind": "person",
+  "label": "Donald Trump",
+  "note": "",
+  "events": 58,
+  "not_drawn": [
+   7,
+   8,
+   9,
+   27
+  ]
+ },
+ {
+  "id": "Eddie Wu",
+  "group": "china_org",
+  "kind": "person",
+  "label": "Eddie Wu",
+  "note": "Alibaba CEO.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Egon Durban",
+  "group": "other",
+  "kind": "",
+  "label": "Egon Durban",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Elizabeth Warren",
+  "group": "washington",
+  "kind": "person",
+  "label": "Elizabeth Warren",
+  "note": "US senator.",
+  "events": 7,
+  "not_drawn": []
+ },
+ {
+  "id": "Federal Reserve",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Federal Reserve",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Flor Angela Vanegas",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Flor Angela Vanegas",
+  "note": "Derivative plaintiff.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Freedom 250",
+  "group": "other",
+  "kind": "",
+  "label": "Freedom 250",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Gigabyte",
+  "group": "server_makers",
+  "kind": "company",
+  "label": "Gigabyte",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   23
+  ]
+ },
+ {
+  "id": "Harbin Institute of Technology",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Harbin Institute of Technology",
+  "note": "",
+  "events": 3,
+  "not_drawn": [
+   20
+  ]
+ },
+ {
+  "id": "Harvey C. Jones",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Harvey C. Jones",
+  "note": "Nvidia director.",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Horne Teter Family Living Trust",
+  "group": "nvidia",
+  "kind": "trust",
+  "label": "Teter family trust",
+  "note": "Teter's family trust; source of his 2026 share sales.",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "House China Select",
+  "group": "washington",
+  "kind": "committee",
+  "label": "House select committee on China",
+  "note": "",
+  "events": 5,
+  "not_drawn": []
+ },
+ {
+  "id": "House Foreign Affairs",
+  "group": "washington",
+  "kind": "committee",
+  "label": "House Foreign Affairs",
+  "note": "",
+  "events": 11,
+  "not_drawn": []
+ },
+ {
+  "id": "House Intelligence",
+  "group": "washington",
+  "kind": "committee",
+  "label": "House Intelligence",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "House Ways and Means",
+  "group": "washington",
+  "kind": "committee",
+  "label": "House Ways and Means",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Houthis",
+  "group": "foreign_gov",
+  "kind": "armed group",
+  "label": "Houthis",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "Howard Lutnick",
+  "group": "washington",
+  "kind": "person",
+  "label": "Howard Lutnick",
+  "note": "Commerce Secretary.",
+  "events": 25,
+  "not_drawn": []
+ },
+ {
+  "id": "Huang Le Ltd",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Huang Le Ltd",
+  "note": "BVI company. Controller = Alice Huang is press-stated only.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "IREN",
+  "group": "market",
+  "kind": "company",
+  "label": "IREN",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "IRGC",
+  "group": "foreign_gov",
+  "kind": "military",
+  "label": "Iran's Revolutionary Guards (IRGC)",
+  "note": "",
+  "events": 2,
+  "not_drawn": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "Inspur",
+  "group": "server_makers",
+  "kind": "company",
+  "label": "Inspur",
+  "note": "Chinese server maker; only via pleadings quoting press (REP).",
+  "events": 1,
+  "not_drawn": [
+   23
+  ]
+ },
+ {
+  "id": "Intel",
+  "group": "market",
+  "kind": "company",
+  "label": "Intel",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Iran",
+  "group": "foreign_gov",
+  "kind": "state",
+  "label": "Iran",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   16,
+   17,
+   19
+  ]
+ },
+ {
+  "id": "JD Vance",
+  "group": "washington",
+  "kind": "person",
+  "label": "JD Vance",
+  "note": "",
+  "events": 5,
+  "not_drawn": []
+ },
+ {
+  "id": "Jack Reed",
+  "group": "washington",
+  "kind": "person",
+  "label": "Jack Reed",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Jay Clayton",
+  "group": "washington",
+  "kind": "person",
+  "label": "Jay Clayton",
+  "note": "One node, roles over time: Apollo chair, SDNY US Attorney, DNI, AI force head.",
+  "events": 4,
+  "not_drawn": [
+   6
+  ]
+ },
+ {
+  "id": "Jeffrey Kessler",
+  "group": "washington",
+  "kind": "person",
+  "label": "Jeffrey Kessler",
+  "note": "Commerce Under Secretary for Industry and Security (BIS).",
+  "events": 7,
+  "not_drawn": []
+ },
+ {
+  "id": "Jensen Huang",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Jensen Huang",
+  "note": "Nvidia CEO.",
+  "events": 95,
+  "not_drawn": []
+ },
+ {
+  "id": "Jessica Berliner",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Jessica Berliner",
+  "note": "Derivative plaintiff.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "John Kennedy",
+  "group": "washington",
+  "kind": "person",
+  "label": "John Kennedy",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "John Rizzo",
+  "group": "washington",
+  "kind": "person",
+  "label": "John Rizzo",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Kang Wei",
+  "group": "china_org",
+  "kind": "person",
+  "label": "Kang Wei",
+  "note": "Alice Huang's husband (per WSJ).",
+  "events": 3,
+  "not_drawn": [
+   5
+  ]
+ },
+ {
+  "id": "Katie Britt",
+  "group": "washington",
+  "kind": "person",
+  "label": "Katie Britt",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Kenneth Glueck",
+  "group": "other",
+  "kind": "",
+  "label": "Kenneth Glueck",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Kevin Cramer",
+  "group": "washington",
+  "kind": "person",
+  "label": "Kevin Cramer",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Kimberly Powell",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Kimberly Powell",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Larry Ellison",
+  "group": "other",
+  "kind": "",
+  "label": "Larry Ellison",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   33,
+   34
+  ]
+ },
+ {
+  "id": "Lawrence Wong",
+  "group": "foreign_gov",
+  "kind": "person",
+  "label": "Lawrence Wong",
+  "note": "Singapore prime minister.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Leetop",
+  "group": "server_makers",
+  "kind": "company",
+  "label": "Leetop",
+  "note": "Chinese carrier-board maker (V2U drone, EU017). Embedded Jetson channel only; never link to Megaspeed.",
+  "events": 1,
+  "not_drawn": [
+   23,
+   30
+  ]
+ },
+ {
+  "id": "Lifshitz Law",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Lifshitz Law",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Limelight Networks",
+  "group": "market",
+  "kind": "company",
+  "label": "Limelight Networks",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Lisa J. Cisneros",
+  "group": "courts",
+  "kind": "person",
+  "label": "Lisa J. Cisneros",
+  "note": "US Magistrate Judge (N.D. Cal.).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Lockheed Missiles and Space",
+  "group": "market",
+  "kind": "company",
+  "label": "Lockheed Missiles and Space",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Lotos",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Lotos",
+  "note": "Hong Kong consignor (TT029).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "MGX",
+  "group": "other",
+  "kind": "",
+  "label": "MGX",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "MOFCOM",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's commerce ministry",
+  "note": "PRC Ministry of Commerce.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "MSS",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's Ministry of State Security",
+  "note": "PRC Ministry of State Security.",
+  "events": 5,
+  "not_drawn": []
+ },
+ {
+  "id": "Malachor Electronics",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Malachor Electronics",
+  "note": "Hong Kong consignor (TT029).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Malaysia Digital Ministry",
+  "group": "foreign_gov",
+  "kind": "agency",
+  "label": "Malaysia's digital ministry",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Malaysia MITI",
+  "group": "foreign_gov",
+  "kind": "agency",
+  "label": "Malaysia's trade ministry (MITI)",
+  "note": "Malaysia Ministry of Investment, Trade and Industry.",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "Marco Rubio",
+  "group": "washington",
+  "kind": "person",
+  "label": "Marco Rubio",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Mark A. Stevens",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Mark A. Stevens",
+  "note": "Nvidia director (named in Vanegas suit).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Mark Kistenmacher",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Mark Kistenmacher",
+  "note": "Lead plaintiff in the securities class action.",
+  "events": 3,
+  "not_drawn": [
+   12
+  ]
+ },
+ {
+  "id": "Mark Warner",
+  "group": "washington",
+  "kind": "person",
+  "label": "Mark Warner",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Megaspeed International",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Megaspeed",
+  "note": "Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile.",
+  "events": 38,
+  "not_drawn": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   16,
+   17
+  ]
+ },
+ {
+  "id": "Michael Burry",
+  "group": "market",
+  "kind": "person",
+  "label": "Michael Burry",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Mike Crapo",
+  "group": "washington",
+  "kind": "person",
+  "label": "Mike Crapo",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Mike Rounds",
+  "group": "washington",
+  "kind": "person",
+  "label": "Mike Rounds",
+  "note": "US senator.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Monitoring Analytics",
+  "group": "other",
+  "kind": "",
+  "label": "Monitoring Analytics",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Moore Law",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Moore Law",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Northwestern Polytechnical University",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Northwestern Polytechnical Univ.",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Nscale",
+  "group": "market",
+  "kind": "company",
+  "label": "Nscale",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Nvidia",
+  "group": "nvidia",
+  "kind": "company",
+  "label": "Nvidia",
+  "note": "",
+  "events": 172,
+  "not_drawn": [
+   2,
+   9,
+   10,
+   13,
+   18,
+   19,
+   23,
+   28,
+   29
+  ]
+ },
+ {
+  "id": "Nvidia A800 (product)",
+  "group": "nvidia",
+  "kind": "product",
+  "label": "Nvidia A800 chip (product)",
+  "note": "A product, not the company. No source says Nvidia sold to Chang Guang directly.",
+  "events": 0,
+  "not_drawn": []
+ },
+ {
+  "id": "Nvidia Jetson Orin (product)",
+  "group": "nvidia",
+  "kind": "product",
+  "label": "Nvidia Jetson Orin chip (product)",
+  "note": "A product line, not the company. Drawn separately so a 'component found in weapons' edge never reads as a sale by Nvidia.",
+  "events": 0,
+  "not_drawn": [
+   30
+  ]
+ },
+ {
+  "id": "Nvidia board",
+  "group": "nvidia",
+  "kind": "body",
+  "label": "Nvidia board",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   6
+  ]
+ },
+ {
+  "id": "ODNI",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Director of National Intelligence's office (ODNI)",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   6
+  ]
+ },
+ {
+  "id": "OGE",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Office of Government Ethics",
+  "note": "Office of Government Ethics.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "OpenAI",
+  "group": "market",
+  "kind": "company",
+  "label": "OpenAI",
+  "note": "",
+  "events": 10,
+  "not_drawn": []
+ },
+ {
+  "id": "Oracle",
+  "group": "market",
+  "kind": "company",
+  "label": "Oracle",
+  "note": "",
+  "events": 5,
+  "not_drawn": [
+   31,
+   34,
+   35
+  ]
+ },
+ {
+  "id": "PJM Interconnection",
+  "group": "other",
+  "kind": "",
+  "label": "PJM Interconnection",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "PRC Customs",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's customs service",
+  "note": "",
+  "events": 4,
+  "not_drawn": []
+ },
+ {
+  "id": "PRC MFA",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's foreign ministry",
+  "note": "PRC Ministry of Foreign Affairs. The data also says PRC Foreign Ministry; shown as one node.",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Paramount Global",
+  "group": "other",
+  "kind": "",
+  "label": "Paramount Global",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "ParkerVision",
+  "group": "market",
+  "kind": "company",
+  "label": "ParkerVision",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Persis Drell",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Persis Drell",
+  "note": "Former director (to Jan 2026); Schnipper defendant.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Pete Ricketts",
+  "group": "washington",
+  "kind": "person",
+  "label": "Pete Ricketts",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Polymarket",
+  "group": "market",
+  "kind": "company",
+  "label": "Polymarket",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Pro-Trump political nonprofit (unnamed)",
+  "group": "other",
+  "kind": "",
+  "label": "Pro-Trump political nonprofit (unnamed)",
+  "note": "",
+  "events": 0,
+  "not_drawn": []
+ },
+ {
+  "id": "Public Citizen",
+  "group": "market",
+  "kind": "NGO",
+  "label": "Public Citizen",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Qualcomm",
+  "group": "market",
+  "kind": "company",
+  "label": "Qualcomm",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Raphael Warnock",
+  "group": "washington",
+  "kind": "person",
+  "label": "Raphael Warnock",
+  "note": "US senator.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Reich Radcliffe & Hoover",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Reich Radcliffe & Hoover",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Richard Seeborg",
+  "group": "courts",
+  "kind": "person",
+  "label": "Richard Seeborg",
+  "note": "US District Judge (N.D. Cal.).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Rosen Law Firm",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Rosen Law Firm",
+  "note": "Plaintiffs' counsel in both Kistenmacher and Bihan. Shared counsel is NOT evidence of Nvidia-Alibaba coordination.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Russia",
+  "group": "foreign_gov",
+  "kind": "state",
+  "label": "Russia",
+  "note": "",
+  "events": 3,
+  "not_drawn": [
+   16,
+   17
+  ]
+ },
+ {
+  "id": "Russia (armed forces)",
+  "group": "foreign_gov",
+  "kind": "military",
+  "label": "Russia's armed forces",
+  "note": "Jetson Orin found in weapons; no Nvidia sale edge.",
+  "events": 4,
+  "not_drawn": [
+   16,
+   17,
+   18
+  ]
+ },
+ {
+  "id": "SAMR",
+  "group": "beijing",
+  "kind": "agency",
+  "label": "China's market regulator (SAMR)",
+  "note": "PRC State Administration for Market Regulation.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "SB Energy / SoftBank",
+  "group": "market",
+  "kind": "company",
+  "label": "SB Energy / SoftBank",
+  "note": "",
+  "events": 5,
+  "not_drawn": []
+ },
+ {
+  "id": "SDNY",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Federal prosecutors in Manhattan (SDNY)",
+  "note": "US Attorney's Office for the Southern District of New York.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "SEC",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Securities and Exchange Commission (SEC)",
+  "note": "",
+  "events": 6,
+  "not_drawn": []
+ },
+ {
+  "id": "Scott Bessent",
+  "group": "washington",
+  "kind": "person",
+  "label": "Scott Bessent",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Semiconductor Industry Association",
+  "group": "market",
+  "kind": "trade group",
+  "label": "Semiconductor Industry Association",
+  "note": "",
+  "events": 0,
+  "not_drawn": []
+ },
+ {
+  "id": "Senate Banking",
+  "group": "washington",
+  "kind": "committee",
+  "label": "Senate Banking",
+  "note": "",
+  "events": 18,
+  "not_drawn": []
+ },
+ {
+  "id": "Senate Finance",
+  "group": "washington",
+  "kind": "committee",
+  "label": "Senate Finance",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Senate Intelligence",
+  "group": "washington",
+  "kind": "committee",
+  "label": "Senate Intelligence",
+  "note": "Senate Select Committee on Intelligence (SSCI).",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Shaanxi Bosuan Network Technology",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Shaanxi Bosuan (reseller)",
+  "note": "Chinese reseller of H200s to NWPU (EU011); upstream source unknown.",
+  "events": 1,
+  "not_drawn": [
+   23
+  ]
+ },
+ {
+  "id": "Shanghai Longteng",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Shanghai Longteng",
+  "note": "Do not merge with Century Longteng or Century Litong until confirmed.",
+  "events": 1,
+  "not_drawn": [
+   4,
+   15
+  ]
+ },
+ {
+  "id": "Shenzhen University",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Shenzhen University",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Silver Lake",
+  "group": "other",
+  "kind": "",
+  "label": "Silver Lake",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Singapore MHA/SPF",
+  "group": "foreign_gov",
+  "kind": "agency",
+  "label": "Singapore police & home affairs ministry",
+  "note": "Singapore Ministry of Home Affairs / Police Force.",
+  "events": 8,
+  "not_drawn": []
+ },
+ {
+  "id": "Skydance",
+  "group": "other",
+  "kind": "",
+  "label": "Skydance",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Speedmatrix",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Speedmatrix",
+  "note": "",
+  "events": 4,
+  "not_drawn": [
+   17
+  ]
+ },
+ {
+  "id": "Squitieri & Fearon",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "Squitieri & Fearon",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Stephen Neal",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Stephen Neal",
+  "note": "Nvidia lead independent director; earlier at Cooley with Teter. The data also spells him Stephen C. Neal; shown as one node.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Steve Schnipper",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Steve Schnipper",
+  "note": "Derivative plaintiff.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Steven Chang",
+  "group": "server_makers",
+  "kind": "person",
+  "label": "Steven Chang",
+  "note": "SDNY co-defendant in the Liaw case. NOT the Nvidia Taiwan manager surnamed Chang: two different men, never merged.",
+  "events": 3,
+  "not_drawn": [
+   14
+  ]
+ },
+ {
+  "id": "Steven Cheung",
+  "group": "washington",
+  "kind": "person",
+  "label": "Steven Cheung",
+  "note": "White House communications director.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Strider Technologies",
+  "group": "market",
+  "kind": "company",
+  "label": "Strider Technologies",
+  "note": "Research firm.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Super Micro Computer",
+  "group": "server_makers",
+  "kind": "company",
+  "label": "Supermicro",
+  "note": "",
+  "events": 18,
+  "not_drawn": [
+   13,
+   20,
+   23
+  ]
+ },
+ {
+  "id": "Supreme Court",
+  "group": "courts",
+  "kind": "court",
+  "label": "Supreme Court",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Swiftdata",
+  "group": "intermediaries",
+  "kind": "company",
+  "label": "Swiftdata",
+  "note": "",
+  "events": 3,
+  "not_drawn": [
+   17
+  ]
+ },
+ {
+  "id": "Taiwan Keelung prosecutors",
+  "group": "foreign_gov",
+  "kind": "agency",
+  "label": "Taiwan Keelung prosecutors",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Tan Yong Pong",
+  "group": "intermediaries",
+  "kind": "person",
+  "label": "Tan Yong Pong",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Tencent",
+  "group": "china_org",
+  "kind": "company",
+  "label": "Tencent",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Tesari",
+  "group": "market",
+  "kind": "company",
+  "label": "Tesari",
+  "note": "Research firm.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "The Diulio Firm",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "The Diulio Firm",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "The Liu Law Firm",
+  "group": "litigants",
+  "kind": "law firm",
+  "label": "The Liu Law Firm",
+  "note": "",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "Thom Tillis",
+  "group": "washington",
+  "kind": "person",
+  "label": "Thom Tillis",
+  "note": "US senator.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "TikTok USDS",
+  "group": "other",
+  "kind": "",
+  "label": "TikTok USDS",
+  "note": "",
+  "events": 2,
+  "not_drawn": [
+   33
+  ]
+ },
+ {
+  "id": "Tim Scott",
+  "group": "washington",
+  "kind": "person",
+  "label": "Tim Scott",
+  "note": "US senator; Senate Banking chair.",
+  "events": 3,
+  "not_drawn": []
+ },
+ {
+  "id": "Tim Teter",
+  "group": "nvidia",
+  "kind": "person",
+  "label": "Tim Teter",
+  "note": "Nvidia general counsel since Jan 2017.",
+  "events": 31,
+  "not_drawn": [
+   11,
+   21,
+   22,
+   24,
+   25,
+   26,
+   27,
+   30,
+   32
+  ]
+ },
+ {
+  "id": "Todd Blanche",
+  "group": "washington",
+  "kind": "person",
+  "label": "Todd Blanche",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Tsinghua University",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Tsinghua University",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "UBS",
+  "group": "market",
+  "kind": "company",
+  "label": "UBS",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US Air Force",
+  "group": "washington",
+  "kind": "agency",
+  "label": "US Air Force",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US Energy Information Administration",
+  "group": "other",
+  "kind": "",
+  "label": "US Energy Information Administration",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US State Department",
+  "group": "washington",
+  "kind": "agency",
+  "label": "US State Department",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "US Treasury/OFAC",
+  "group": "washington",
+  "kind": "agency",
+  "label": "Treasury sanctions office (OFAC)",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Ukraine",
+  "group": "foreign_gov",
+  "kind": "state",
+  "label": "Ukraine",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Ukraine GUR",
+  "group": "foreign_gov",
+  "kind": "agency",
+  "label": "Ukraine's military intelligence (GUR)",
+  "note": "Ukraine military intelligence.",
+  "events": 2,
+  "not_drawn": []
+ },
+ {
+  "id": "University of Chinese Academy of Sciences",
+  "group": "china_org",
+  "kind": "university",
+  "label": "University of Chinese Academy of Sciences",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "University of Electronic Science and Technology of China",
+  "group": "china_org",
+  "kind": "university",
+  "label": "University of Electronic Science and Technology of China",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Wally Liaw",
+  "group": "server_makers",
+  "kind": "person",
+  "label": "Wally Liaw",
+  "note": "Supermicro co-founder; SDNY defendant.",
+  "events": 9,
+  "not_drawn": []
+ },
+ {
+  "id": "Willy Sun",
+  "group": "server_makers",
+  "kind": "person",
+  "label": "Willy Sun",
+  "note": "SDNY co-defendant in the Liaw case.",
+  "events": 7,
+  "not_drawn": []
+ },
+ {
+  "id": "Withida Bihan",
+  "group": "litigants",
+  "kind": "person",
+  "label": "Withida Bihan",
+  "note": "Securities plaintiff against Alibaba.",
+  "events": 1,
+  "not_drawn": [
+   12
+  ]
+ },
+ {
+  "id": "Wuhan University of Technology",
+  "group": "china_org",
+  "kind": "university",
+  "label": "Wuhan University of Technology",
+  "note": "",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
+  "id": "Zhejiang Lab",
+  "group": "china_org",
+  "kind": "lab",
+  "label": "Zhejiang Lab",
+  "note": "",
+  "events": 1,
+  "not_drawn": [
+   3
+  ]
+ },
+ {
+  "id": "xAI/SpaceX",
+  "group": "market",
+  "kind": "company",
+  "label": "xAI/SpaceX",
+  "note": "",
+  "events": 3,
+  "not_drawn": []
+ }
+]

@@ -1,0 +1,173 @@
+actor,group,kind,note
+Nvidia,nvidia,company,
+Nvidia board,nvidia,body,
+Jensen Huang,nvidia,person,Nvidia CEO.
+Colette Kress,nvidia,person,Nvidia CFO.
+Tim Teter,nvidia,person,Nvidia general counsel since Jan 2017.
+Kimberly Powell,nvidia,person,
+Harvey C. Jones,nvidia,person,Nvidia director.
+Brooke Seawell,nvidia,person,Nvidia director.
+Stephen Neal,nvidia,person,Nvidia lead independent director; earlier at Cooley with Teter. The data also spells him Stephen C. Neal; shown as one node.
+Mark A. Stevens,nvidia,person,Nvidia director (named in Vanegas suit).
+Persis Drell,nvidia,person,Former director (to Jan 2026); Schnipper defendant.
+John O. Dabiri,nvidia,person,Nvidia director.
+Suzanne Nora Johnson,nvidia,person,Nvidia director.
+Ajay Puri,nvidia,person,Nvidia executive (named in Vanegas suit).
+Horne Teter Family Living Trust,nvidia,trust,Teter's family trust; source of his 2026 share sales.
+Nvidia Jetson Orin (product),nvidia,product,"A product line, not the company. Drawn separately so a 'component found in weapons' edge never reads as a sale by Nvidia."
+Nvidia A800 (product),nvidia,product,"A product, not the company. No source says Nvidia sold to Chang Guang directly."
+Donald Trump,washington,person,
+JD Vance,washington,person,
+Howard Lutnick,washington,person,Commerce Secretary.
+Jeffrey Kessler,washington,person,Commerce Under Secretary for Industry and Security (BIS).
+Jay Clayton,washington,person,"One node, roles over time: Apollo chair, SDNY US Attorney, DNI, AI force head."
+Marco Rubio,washington,person,
+Scott Bessent,washington,person,
+Todd Blanche,washington,person,
+Steven Cheung,washington,person,White House communications director.
+John Rizzo,washington,person,
+Barron Trump,washington,person,Appears only in a debunked rumor (TR012). No edge.
+Commerce/BIS,washington,agency,
+DOJ,washington,agency,
+SEC,washington,agency,
+SDNY,washington,agency,US Attorney's Office for the Southern District of New York.
+ODNI,washington,agency,
+OGE,washington,agency,Office of Government Ethics.
+US Treasury/OFAC,washington,agency,
+US State Department,washington,agency,
+US Air Force,washington,agency,
+Federal Reserve,washington,agency,
+Congressional Research Service,washington,agency,
+Senate Banking,washington,committee,
+Senate Finance,washington,committee,
+Senate Intelligence,washington,committee,Senate Select Committee on Intelligence (SSCI).
+House Foreign Affairs,washington,committee,
+House China Select,washington,committee,
+House Intelligence,washington,committee,
+House Ways and Means,washington,committee,
+Elizabeth Warren,washington,person,US senator.
+Andy Kim,washington,person,US senator.
+Angela Alsobrooks,washington,person,US senator.
+Catherine Cortez Masto,washington,person,US senator.
+Chris Van Hollen,washington,person,US senator.
+Dave McCormick,washington,person,US senator.
+Jack Reed,washington,person,US senator.
+John Kennedy,washington,person,US senator.
+Katie Britt,washington,person,US senator.
+Kevin Cramer,washington,person,US senator.
+Mark Warner,washington,person,US senator.
+Mike Crapo,washington,person,US senator.
+Mike Rounds,washington,person,US senator.
+Pete Ricketts,washington,person,US senator.
+Raphael Warnock,washington,person,US senator.
+Thom Tillis,washington,person,US senator.
+Tim Scott,washington,person,US senator; Senate Banking chair.
+Supreme Court,courts,court,
+Charles R. Breyer,courts,person,US District Judge (N.D. Cal.).
+Richard Seeborg,courts,person,US District Judge (N.D. Cal.).
+Lisa J. Cisneros,courts,person,US Magistrate Judge (N.D. Cal.).
+California AG,courts,agency,California Attorney General (state).
+CAC,beijing,agency,Cyberspace Administration of China.
+MOFCOM,beijing,agency,PRC Ministry of Commerce.
+MSS,beijing,agency,PRC Ministry of State Security.
+SAMR,beijing,agency,PRC State Administration for Market Regulation.
+PRC Customs,beijing,agency,
+PRC MFA,beijing,agency,PRC Ministry of Foreign Affairs. The data also says PRC Foreign Ministry; shown as one node.
+Alibaba,china_org,company,
+Eddie Wu,china_org,person,Alibaba CEO.
+Baidu,china_org,company,
+ByteDance,china_org,company,
+Tencent,china_org,company,
+DeepSeek,china_org,company,Forbidden edge: DeepSeek -> Megaspeed. No source links them.
+Century Longteng,china_org,company,"Do not merge with Century Litong or Shanghai Longteng; identity unconfirmed."
+Century Litong,china_org,company,"Do not merge with Century Longteng or Shanghai Longteng; identity unconfirmed."
+Shanghai Longteng,china_org,company,Do not merge with Century Longteng or Century Litong until confirmed.
+Kang Wei,china_org,person,Alice Huang's husband (per WSJ).
+Shaanxi Bosuan Network Technology,china_org,company,Chinese reseller of H200s to NWPU (EU011); upstream source unknown.
+Chang Guang Satellite Technology,china_org,company,
+Zhejiang Lab,china_org,lab,
+Beihang University,china_org,university,
+Harbin Institute of Technology,china_org,university,
+Northwestern Polytechnical University,china_org,university,
+Tsinghua University,china_org,university,
+Shenzhen University,china_org,university,
+University of Chinese Academy of Sciences,china_org,university,
+University of Electronic Science and Technology of China,china_org,university,
+Wuhan University of Technology,china_org,university,
+Megaspeed International,intermediaries,company,"Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile."
+Speedmatrix,intermediaries,company,
+Swiftdata,intermediaries,company,
+Huang Le Ltd,intermediaries,company,BVI company. Controller = Alice Huang is press-stated only.
+Alice Huang,intermediaries,person,
+Tan Yong Pong,intermediaries,person,
+Apex Enterprise Solutions,intermediaries,company,
+DayOne,intermediaries,company,Data-center operator (Johor).
+Company-1,intermediaries,company,"Indictment pseudonym. Forbidden edges: Company-1 -> Megaspeed, and no Company-1 -> Nvidia (the chain runs through Supermicro)."
+Malachor Electronics,intermediaries,company,Hong Kong consignor (TT029).
+Lotos,intermediaries,company,Hong Kong consignor (TT029).
+Singapore MHA/SPF,foreign_gov,agency,Singapore Ministry of Home Affairs / Police Force.
+Lawrence Wong,foreign_gov,person,Singapore prime minister.
+Malaysia MITI,foreign_gov,agency,"Malaysia Ministry of Investment, Trade and Industry."
+Malaysia Digital Ministry,foreign_gov,agency,
+Anwar Ibrahim,foreign_gov,person,Malaysia prime minister.
+Taiwan Keelung prosecutors,foreign_gov,agency,
+Russia,foreign_gov,state,
+Russia (armed forces),foreign_gov,military,Jetson Orin found in weapons; no Nvidia sale edge.
+Iran,foreign_gov,state,
+IRGC,foreign_gov,military,
+Houthis,foreign_gov,armed group,
+Ukraine,foreign_gov,state,
+Ukraine GUR,foreign_gov,agency,Ukraine military intelligence.
+Super Micro Computer,server_makers,company,
+Dell,server_makers,company,
+Gigabyte,server_makers,company,
+Inspur,server_makers,company,Chinese server maker; only via pleadings quoting press (REP).
+Leetop,server_makers,company,"Chinese carrier-board maker (V2U drone, EU017). Embedded Jetson channel only; never link to Megaspeed."
+Wally Liaw,server_makers,person,Supermicro co-founder; SDNY defendant.
+Steven Chang,server_makers,person,"SDNY co-defendant in the Liaw case. NOT the Nvidia Taiwan manager surnamed Chang: two different men, never merged."
+Willy Sun,server_makers,person,SDNY co-defendant in the Liaw case.
+Mark Kistenmacher,litigants,person,Lead plaintiff in the securities class action.
+Flor Angela Vanegas,litigants,person,Derivative plaintiff.
+David D. Lee,litigants,person,Securities plaintiff.
+Steve Schnipper,litigants,person,Derivative plaintiff.
+Jessica Berliner,litigants,person,Derivative plaintiff.
+Withida Bihan,litigants,person,Securities plaintiff against Alibaba.
+Rosen Law Firm,litigants,law firm,"Plaintiffs' counsel in both Kistenmacher and Bihan. Shared counsel is NOT evidence of Nvidia-Alibaba coordination."
+Lifshitz Law,litigants,law firm,
+Moore Law,litigants,law firm,
+Reich Radcliffe & Hoover,litigants,law firm,
+Squitieri & Fearon,litigants,law firm,
+The Diulio Firm,litigants,law firm,
+The Liu Law Firm,litigants,law firm,
+Wachtell Lipton,litigants,law firm,Board investigation counsel.
+Joon H. Kim,litigants,person,Board investigation counsel.
+Cooley LLP,litigants,law firm,Nvidia outside general counsel; Teter ex-partner (EU001-EU002).
+Charles Keating,litigants,person,Former Cooley client (TT003).
+OpenAI,market,company,
+xAI/SpaceX,market,company,
+Anthropic,market,company,
+CoreWeave,market,company,
+Oracle,market,company,
+Nscale,market,company,
+IREN,market,company,
+SB Energy / SoftBank,market,company,
+AMD,market,company,
+Intel,market,company,
+Apple,market,company,
+Qualcomm,market,company,
+ParkerVision,market,company,
+Akamai,market,company,
+Limelight Networks,market,company,
+Lockheed Missiles and Space,market,company,
+Semiconductor Industry Association,market,trade group,
+Apollo/BlackRock/Blackstone/Brookfield/Goldman/KKR,market,investors,Listed together in the source row; not separate claims about each firm.
+Cantor Fitzgerald,market,company,
+Charles Schwab,market,company,
+UBS,market,company,
+1789 Capital,market,company,Trump Jr.'s firm. No document shows the President's money in it.
+Michael Burry,market,person,
+Polymarket,market,company,
+CNBC,market,media,
+Public Citizen,market,NGO,
+Strider Technologies,market,company,Research firm.
+Tesari,market,company,Research firm.
