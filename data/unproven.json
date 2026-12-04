@@ -1,0 +1,92 @@
+[
+ {
+  "id": "X042",
+  "source": "Super Micro Computer",
+  "target": "Beihang University",
+  "as_written": "",
+  "relation": "product found in procurement",
+  "class": "product_presence",
+  "start": "2026-03-16",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "EU009"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "end-use/proposed-edges.csv",
+  "note": "NOT a sale edge: sourcing unknown",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "A Supermicro product turned up in Beihang University procurement records",
+  "missing": "Supermicro products turned up in these universities' procurement records. Reuters could not say how they got there, and Supermicro is not shown to have sold to them.",
+  "unproven": true
+ },
+ {
+  "id": "X043",
+  "source": "Super Micro Computer",
+  "target": "Harbin Institute of Technology",
+  "as_written": "",
+  "relation": "product found in procurement",
+  "class": "product_presence",
+  "start": "2025-07-01",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "EU010"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "end-use/proposed-edges.csv",
+  "note": "NOT a sale edge: sourcing unknown",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "A Supermicro product turned up in Harbin Institute of Technology procurement records",
+  "missing": "Supermicro products turned up in these universities' procurement records. Reuters could not say how they got there, and Supermicro is not shown to have sold to them.",
+  "unproven": true
+ },
+ {
+  "id": "U003",
+  "source": "Alibaba",
+  "target": "Zhejiang Lab",
+  "sentence": "Chips Alibaba ran through Malaysia may have reached Zhejiang Lab",
+  "missing": "The NYT says it is unclear whether any chips passed from Alibaba to Zhejiang Lab.",
+  "relation": "unproven lead",
+  "class": "lead",
+  "start": "",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "N007"
+  ],
+  "basis_text": [],
+  "status": "unproven",
+  "origin": "site/data-src/unproven-links.csv",
+  "note": "",
+  "as_written": "",
+  "contested": false,
+  "unproven": true
+ },
+ {
+  "id": "U004",
+  "source": "Nvidia",
+  "target": "Megaspeed International",
+  "sentence": "Nvidia applied for a US export license for a Megaspeed-affiliated company (WSJ)",
+  "missing": "Which affiliate, and what became of the application. WSJ says Teter's team handled licensing, but no document puts Teter himself on it.",
+  "relation": "unproven lead",
+  "class": "lead",
+  "start": "",
+  "end": "",
+  "grade": "REP",
+  "basis_ids": [
+   "TT011"
+  ],
+  "basis_text": [],
+  "status": "unproven",
+  "origin": "site/data-src/unproven-links.csv",
+  "note": "",
+  "as_written": "",
+  "contested": false,
+  "unproven": true
+ }
+]

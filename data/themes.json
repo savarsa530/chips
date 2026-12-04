@@ -1,0 +1,77 @@
+[
+ {
+  "id": "export_control_rules",
+  "name": "Export control rules",
+  "definition": "US rules, licenses and thresholds governing advanced-chip exports (BIS rules, Diffusion, Affiliates, remote-access, Entity List)."
+ },
+ {
+  "id": "diversion_smuggling",
+  "name": "Diversion and smuggling",
+  "definition": "Movement of controlled Nvidia chips or servers to China via intermediaries, false documents or remote access."
+ },
+ {
+  "id": "enforcement_prosecution",
+  "name": "Enforcement and prosecution",
+  "definition": "Agency investigations, holds, subpoenas, indictments and foreign prosecutions."
+ },
+ {
+  "id": "revenue_for_license",
+  "name": "Revenue for license",
+  "definition": "The 15% H20 and 25% H200 arrangements tying export permission to payments to the US."
+ },
+ {
+  "id": "PRC_retaliation",
+  "name": "PRC retaliation",
+  "definition": "Chinese regulatory or customs actions against Nvidia or its chips (CAC, SAMR, customs, MFA)."
+ },
+ {
+  "id": "regulatory_capture_conflicts",
+  "name": "Regulatory capture and conflicts",
+  "definition": "Money and personal ties between Nvidia and officials: Trump holdings, Lutnick/Cantor, ballroom gift, intervention in probes."
+ },
+ {
+  "id": "lobbying_access",
+  "name": "Lobbying and access",
+  "definition": "Nvidia/Huang lobbying spend, meetings, dinners, honors and PAC activity."
+ },
+ {
+  "id": "personal_conduct_intelligence",
+  "name": "Personal conduct and intelligence",
+  "definition": "Huang's relationship with Alice Huang and related counterintelligence claims."
+ },
+ {
+  "id": "corporate_governance",
+  "name": "Corporate governance",
+  "definition": "Board actions, resignation/reinstatement, compliance structure, insider holdings, internal disputes."
+ },
+ {
+  "id": "circular_financing",
+  "name": "Circular financing",
+  "definition": "Nvidia investing in, guaranteeing or buying capacity from its own customers."
+ },
+ {
+  "id": "disclosure_accounting",
+  "name": "Disclosure and accounting",
+  "definition": "Filings, segment and geographic reporting changes, charges and the SEC probe."
+ },
+ {
+  "id": "congressional_oversight",
+  "name": "Congressional oversight",
+  "definition": "Hearings, interviews, letters and data releases by Congress."
+ },
+ {
+  "id": "market_reaction",
+  "name": "Market reaction",
+  "definition": "Share-price and market-value moves tied to the events."
+ },
+ {
+  "id": "legality_constitutional",
+  "name": "Legality and constitutionality",
+  "definition": "Export Clause, ECRA fee bar, Section 232 and litigation questions."
+ },
+ {
+  "id": "legislation",
+  "name": "Legislation",
+  "definition": "Bills to make controls statutory (Chip Security, GAIN AI, AI OVERWATCH, MEGA Act) and NDAA vehicles."
+ }
+]

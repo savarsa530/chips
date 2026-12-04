@@ -1,0 +1,32 @@
+source,target,class,plain
+Company-1,Megaspeed International,ruled_out,The report forbids this link. No source connects them.
+DeepSeek,Megaspeed International,ruled_out,The report forbids this link. No source connects them.
+Company-1,Nvidia,ruled_out,"The indictment shows Supermicro, not Company-1, placed the orders with Nvidia."
+Megaspeed International,Zhejiang Lab,lead,"The NYT says it is unclear whether chips passed from Alibaba to Zhejiang Lab. If anything, the open question runs from Alibaba, not Megaspeed."
+Megaspeed International,Shanghai Longteng,lead,"A Chinese central-bank collateral filing involves Shanghai Longteng, but it does not name Megaspeed as the supplier."
+Megaspeed International,PLA / Kang Wei data centers,lead,"Only anonymous suspicion that Megaspeed supplied PLA- or Kang Wei-linked data centers. No delivery has been reported."
+Jay Clayton / ODNI,"Nvidia board (pressed to reinstate / ""senior levels"" input)",ruled_out,"Searched and nothing found. A separate, reported link (Clayton advising the board to continue its investigation) is drawn."
+Donald Trump,1789 Capital / Reflection AI,ruled_out,1789 Capital is Donald Trump Jr.'s firm. No document shows the President's money in it.
+Donald Trump,Nvidia trades (directed),ruled_out,No document shows Trump directing his trades. Any claim about intent would be speculation.
+Nvidia,Donald Trump (personal recipient of ballroom donation),ruled_out,"The $25M went to a White House project, not to Trump personally."
+Barron Trump,Nvidia,ruled_out,A rumor about options trading was debunked.
+Tim Teter (stock sales),Teter Aug 2025 BIS email,ruled_out,No pleading ties his share sales to his contact with Commerce.
+Kistenmacher case,Bihan case (coordination),ruled_out,"The two suits share a law firm, nothing more. Shared counsel is not evidence of coordination."
+Nvidia,Super Micro Computer (Dec 19 2024 compliance assurance),ruled_out,"Withdrawn. The amended complaint ties the Dec 19, 2024 date to Alice Huang, not to Supermicro or Dell."
+Steven Chang (SDNY),Nvidia Taiwan manager surnamed Chang,ruled_out,"Two different men with the same surname. Never merged."
+Century Longteng,Shanghai Longteng / Century Litong (same entity),lead,Whether these three names are one company is unconfirmed. They stay as three separate actors.
+Megaspeed International,Russian or Iranian weapons,ruled_out,No source links the data-center chip channel to any drone or missile.
+Malaysia / Singapore data centers,Russian or Iranian weapons,ruled_out,No source links the data-center chip channel to any drone or missile.
+Nvidia,Russia (armed forces),ruled_out,Nvidia says it does not sell Jetson chips in Russia. Only 'a Jetson chip was found in a weapon' is drawn.
+Nvidia,Iran,lead,"No Nvidia part has been documented in an Iranian weapon in the sources read so far. Newer reporting complicates this (see contradiction CX-TT-07)."
+Super Micro Computer,Beihang University / HIT,lead,"Supermicro products turned up in these universities' procurement records. Reuters could not say how they got there, and Supermicro is not shown to have sold to them."
+Tim Teter,Alibaba / ByteDance (draft BIS rules),lead,"Raised only as a question by Sen. Andy Kim at the Dec 3 hearing. No evidence was presented."
+Tim Teter,Cooley board/C-suite names,ruled_out,The names are behind a paywall. Who else at Nvidia came from Cooley is not inferred.
+Shaanxi Bosuan Network Technology,Nvidia / any server maker,lead,Reuters could not determine where Bosuan got its H200 chips.
+Tim Teter (Nov 19 2026 sale),Nov 20 2026 14% stock drop,ruled_out,"The sale was under a plan adopted in May. No reported cause links it to the drop."
+"Tim Teter (10b5-1 plan adoption, May 22 2026)",Beijing trip / Alice Huang job request,lead,"The timing is close, but that is all. No source connects them."
+Tim Teter (personally),Megaspeed-affiliated license application (Apr 2026),lead,"WSJ says Teter's team handled licensing, including an application from a Megaspeed affiliate. No document puts Teter himself on it."
+Tim Teter,Donald Trump (meeting as fact),lead,"Only Teter's own claim, relayed by anonymous sources. The claim is drawn as a claim, not as a confirmed meeting."
+Nvidia,Chang Guang Satellite Technology (sale),lead,Who supplied Chang Guang's 16 A800 chips is unknown.
+Nvidia,Port Shuaiba (Kuwait) drone,lead,A Substack author raised it but says he can't prove the link. No other source.
+Jetson modules in weapons,Tim Teter / Megaspeed / Alibaba,ruled_out,The embedded-chip channel and the data-center channel are not linked by any source.

@@ -1,0 +1,1060 @@
+{
+ "warnings": [
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Aolani Cloud",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Columbia Center on Global Energy Policy",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': David Ellison",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Egon Durban",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Freedom 250",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Kenneth Glueck",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Larry Ellison",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': MGX",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Monitoring Analytics",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': PJM Interconnection",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Paramount Global",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Pro-Trump political nonprofit (unnamed)",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Silver Lake",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': Skydance",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': TikTok USDS",
+  "actor not in data-src/actor-groups.csv, grouped as 'other': US Energy Information Administration",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Oracle -> ByteDance (compute or chips)",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Oracle–Tencent lease -> Megaspeed / Alibaba / Tim Teter",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Larry Ellison -> TikTok USDS / Nvidia chip deals",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Oracle / Larry Ellison / David Ellison -> White House ballroom",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Oracle / Ellisons -> Trump inaugural fund / MAGA Inc.",
+  "do-not-draw row not classified in data-src/dnd-classes.csv, treated as ruled out: Ellison money -> Oracle's TikTok stake or Tencent lease outcome",
+  "no plain sentence for edge X062 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X063 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X064 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X065 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X066 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X067 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X068 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X069 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X070 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X071 in data-src/edge-sentences.csv",
+  "no plain sentence for edge X072 in data-src/edge-sentences.csv"
+ ],
+ "excluded_edges": [
+  {
+   "id": "X014",
+   "source": "Nvidia",
+   "target": "Super Micro Computer",
+   "relation": "compliance assurance re",
+   "why": "Withdrawn by the consolidated layer: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not."
+  }
+ ],
+ "do_not_draw_resolution": [
+  {
+   "i": 0,
+   "source": "Company-1",
+   "target": "Megaspeed International",
+   "why": "FORBIDDEN by the report",
+   "origin": "project rule",
+   "level": "pair-level",
+   "source_nodes": [
+    "Company-1"
+   ],
+   "target_nodes": [
+    "Megaspeed International"
+   ],
+   "class": "ruled_out",
+   "plain": "The report forbids this link. No source connects them."
+  },
+  {
+   "i": 1,
+   "source": "DeepSeek",
+   "target": "Megaspeed International",
+   "why": "FORBIDDEN by the report; no source links them (gap #12, gap #4)",
+   "origin": "project rule",
+   "level": "pair-level",
+   "source_nodes": [
+    "DeepSeek"
+   ],
+   "target_nodes": [
+    "Megaspeed International"
+   ],
+   "class": "ruled_out",
+   "plain": "The report forbids this link. No source connects them."
+  },
+  {
+   "i": 2,
+   "source": "Company-1",
+   "target": "Nvidia",
+   "why": "Indictment shows Supermicro placed the orders with Nvidia (N014)",
+   "origin": "gap-closure",
+   "level": "pair-level",
+   "source_nodes": [
+    "Company-1"
+   ],
+   "target_nodes": [
+    "Nvidia"
+   ],
+   "class": "ruled_out",
+   "plain": "The indictment shows Supermicro, not Company-1, placed the orders with Nvidia."
+  },
+  {
+   "i": 3,
+   "source": "Megaspeed International",
+   "target": "Zhejiang Lab",
+   "why": "NYT says unclear whether chips passed from Alibaba to Zhejiang Lab; if drawn, dashed \"unknown\" from Alibaba only",
+   "origin": "gap-closure",
+   "level": "pair-level",
+   "source_nodes": [
+    "Megaspeed International"
+   ],
+   "target_nodes": [
+    "Zhejiang Lab"
+   ],
+   "class": "lead",
+   "plain": "The NYT says it is unclear whether chips passed from Alibaba to Zhejiang Lab. If anything, the open question runs from Alibaba, not Megaspeed."
+  },
+  {
+   "i": 4,
+   "source": "Megaspeed International",
+   "target": "Shanghai Longteng",
+   "why": "PBOC filing does not name Megaspeed as supplier (N005)",
+   "origin": "gap-closure",
+   "level": "pair-level",
+   "source_nodes": [
+    "Megaspeed International"
+   ],
+   "target_nodes": [
+    "Shanghai Longteng"
+   ],
+   "class": "lead",
+   "plain": "A Chinese central-bank collateral filing involves Shanghai Longteng, but it does not name Megaspeed as the supplier."
+  },
+  {
+   "i": 5,
+   "source": "Megaspeed International",
+   "target": "PLA / Kang Wei data centers",
+   "why": "Only anonymous suspicion; no delivery claim found",
+   "origin": "gap-closure",
+   "level": "relation-level",
+   "source_nodes": [
+    "Megaspeed International"
+   ],
+   "target_nodes": [
+    "Kang Wei"
+   ],
+   "class": "lead",
+   "plain": "Only anonymous suspicion that Megaspeed supplied PLA- or Kang Wei-linked data centers. No delivery has been reported."
+  },
+  {
+   "i": 6,
+   "source": "Jay Clayton / ODNI",
+   "target": "Nvidia board (pressed to reinstate / \"senior levels\" input)",
+   "why": "Nothing found. (Separate dashed advice-to-continue edge X-row is a different relation.)",
+   "origin": "trump",
+   "level": "relation-level",
+   "source_nodes": [
+    "Jay Clayton",
+    "ODNI"
+   ],
+   "target_nodes": [
+    "Nvidia board"
+   ],
+   "class": "ruled_out",
+   "plain": "Searched and nothing found. A separate, reported link (Clayton advising the board to continue its investigation) is drawn."
+  },
+  {
+   "i": 7,
+   "source": "Donald Trump",
+   "target": "1789 Capital / Reflection AI",
+   "why": "Trump Jr.'s firm; no document shows the President's money",
+   "origin": "trump",
+   "level": "relation-level",
+   "source_nodes": [
+    "Donald Trump"
+   ],
+   "target_nodes": [
+    "1789 Capital"
+   ],
+   "class": "ruled_out",
+   "plain": "1789 Capital is Donald Trump Jr.'s firm. No document shows the President's money in it."
+  },
+  {
+   "i": 8,
+   "source": "Donald Trump",
+   "target": "Nvidia trades (directed)",
+   "why": "No document shows Trump directing trades; any claim of intent is SPEC",
+   "origin": "trump",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Donald Trump"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "No document shows Trump directing his trades. Any claim about intent would be speculation."
+  },
+  {
+   "i": 9,
+   "source": "Nvidia",
+   "target": "Donald Trump (personal recipient of ballroom donation)",
+   "why": "Recipient is a White House project, not Trump personally",
+   "origin": "trump",
+   "level": "relation-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Donald Trump"
+   ],
+   "class": "ruled_out",
+   "plain": "The $25M went to a White House project, not to Trump personally."
+  },
+  {
+   "i": 10,
+   "source": "Barron Trump",
+   "target": "Nvidia",
+   "why": "Options rumor debunked (TR012)",
+   "origin": "trump",
+   "level": "pair-level",
+   "source_nodes": [
+    "Barron Trump"
+   ],
+   "target_nodes": [
+    "Nvidia"
+   ],
+   "class": "ruled_out",
+   "plain": "A rumor about options trading was debunked."
+  },
+  {
+   "i": 11,
+   "source": "Tim Teter (stock sales)",
+   "target": "Teter Aug 2025 BIS email",
+   "why": "No pleading ties the sales to anything (L009)",
+   "origin": "litigation",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "No pleading ties his share sales to his contact with Commerce."
+  },
+  {
+   "i": 12,
+   "source": "Kistenmacher case",
+   "target": "Bihan case (coordination)",
+   "why": "Shared Rosen counsel only",
+   "origin": "litigation",
+   "level": "relation-level",
+   "source_nodes": [
+    "Mark Kistenmacher"
+   ],
+   "target_nodes": [
+    "Withida Bihan"
+   ],
+   "class": "ruled_out",
+   "plain": "The two suits share a law firm, nothing more. Shared counsel is not evidence of coordination."
+  },
+  {
+   "i": 13,
+   "source": "Nvidia",
+   "target": "Super Micro Computer (Dec 19 2024 compliance assurance)",
+   "why": "Withdrawn: amended complaint ties Dec 19 to Alice Huang, not Supermicro/Dell",
+   "origin": "litigation corrects verification",
+   "level": "relation-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Super Micro Computer"
+   ],
+   "class": "ruled_out",
+   "plain": "Withdrawn. The amended complaint ties the Dec 19, 2024 date to Alice Huang, not to Supermicro or Dell."
+  },
+  {
+   "i": 14,
+   "source": "Steven Chang (SDNY)",
+   "target": "Nvidia Taiwan manager surnamed Chang",
+   "why": "Two different men; never merge",
+   "origin": "project rule",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Steven Chang"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "Two different men with the same surname. Never merged."
+  },
+  {
+   "i": 15,
+   "source": "Century Longteng",
+   "target": "Shanghai Longteng / Century Litong (same entity)",
+   "why": "Identity unconfirmed; keep three nodes",
+   "origin": "gap-closure",
+   "level": "relation-level",
+   "source_nodes": [
+    "Century Longteng"
+   ],
+   "target_nodes": [
+    "Shanghai Longteng",
+    "Century Litong"
+   ],
+   "class": "lead",
+   "plain": "Whether these three names are one company is unconfirmed. They stay as three separate actors."
+  },
+  {
+   "i": 16,
+   "source": "Megaspeed International",
+   "target": "Russian or Iranian weapons",
+   "why": "No source links the data-center GPU channel to any drone or missile",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Megaspeed International"
+   ],
+   "target_nodes": [
+    "Russia (armed forces)",
+    "Russia",
+    "Iran",
+    "IRGC",
+    "Houthis"
+   ],
+   "class": "ruled_out",
+   "plain": "No source links the data-center chip channel to any drone or missile."
+  },
+  {
+   "i": 17,
+   "source": "Malaysia / Singapore data centers",
+   "target": "Russian or Iranian weapons",
+   "why": "Same: no source",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Megaspeed International",
+    "Speedmatrix",
+    "Swiftdata",
+    "DayOne"
+   ],
+   "target_nodes": [
+    "Russia (armed forces)",
+    "Russia",
+    "Iran",
+    "IRGC",
+    "Houthis"
+   ],
+   "class": "ruled_out",
+   "plain": "No source links the data-center chip channel to any drone or missile."
+  },
+  {
+   "i": 18,
+   "source": "Nvidia",
+   "target": "Russia (armed forces)",
+   "why": "No sale edge: Nvidia says it does not sell Jetson Orin in Russia; only a 'component found in' edge (EUX07)",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Russia (armed forces)"
+   ],
+   "class": "ruled_out",
+   "plain": "Nvidia says it does not sell Jetson chips in Russia. Only 'a Jetson chip was found in a weapon' is drawn."
+  },
+  {
+   "i": 19,
+   "source": "Nvidia",
+   "target": "Iran",
+   "why": "No Nvidia part documented in Iranian-made or Iranian-used weapons in any source read",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Iran"
+   ],
+   "class": "lead",
+   "plain": "No Nvidia part has been documented in an Iranian weapon in the sources read so far. Newer reporting complicates this (see contradiction CX-TT-07)."
+  },
+  {
+   "i": 20,
+   "source": "Super Micro Computer",
+   "target": "Beihang University / HIT",
+   "why": "Product found in procurement; Reuters says sourcing unknown and Supermicro not shown to have sold",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Super Micro Computer"
+   ],
+   "target_nodes": [
+    "Beihang University",
+    "Harbin Institute of Technology"
+   ],
+   "class": "lead",
+   "plain": "Supermicro products turned up in these universities' procurement records. Reuters could not say how they got there, and Supermicro is not shown to have sold to them."
+  },
+  {
+   "i": 21,
+   "source": "Tim Teter",
+   "target": "Alibaba / ByteDance (draft BIS rules)",
+   "why": "Sen. Kim's question only (H007); no evidence presented",
+   "origin": "end-use",
+   "level": "relation-level",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [
+    "Alibaba",
+    "ByteDance"
+   ],
+   "class": "lead",
+   "plain": "Raised only as a question by Sen. Andy Kim at the Dec 3 hearing. No evidence was presented."
+  },
+  {
+   "i": 22,
+   "source": "Tim Teter",
+   "target": "Cooley board/C-suite names",
+   "why": "Bloomberg names are paywalled; don't infer which Nvidia people are ex-Cooley beyond Teter",
+   "origin": "end-use",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "The names are behind a paywall. Who else at Nvidia came from Cooley is not inferred."
+  },
+  {
+   "i": 23,
+   "source": "Shaanxi Bosuan Network Technology",
+   "target": "Nvidia / any server maker",
+   "why": "Reuters could not determine where Bosuan got the H200s",
+   "origin": "end-use",
+   "level": "pair-level",
+   "source_nodes": [
+    "Shaanxi Bosuan Network Technology"
+   ],
+   "target_nodes": [
+    "Nvidia",
+    "Dell",
+    "Gigabyte",
+    "Inspur",
+    "Leetop",
+    "Super Micro Computer"
+   ],
+   "class": "lead",
+   "plain": "Reuters could not determine where Bosuan got its H200 chips."
+  },
+  {
+   "i": 24,
+   "source": "Tim Teter (Nov 19 2026 sale)",
+   "target": "Nov 20 2026 14% stock drop",
+   "why": "Sale was under a plan adopted May 22; no cause for the drop reported",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "The sale was under a plan adopted in May. No reported cause links it to the drop."
+  },
+  {
+   "i": 25,
+   "source": "Tim Teter (10b5-1 plan adoption, May 22 2026)",
+   "target": "Beijing trip / Alice Huang job request",
+   "why": "Timing only; SPEC in profile, no source",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [],
+   "class": "lead",
+   "plain": "The timing is close, but that is all. No source connects them."
+  },
+  {
+   "i": 26,
+   "source": "Tim Teter (personally)",
+   "target": "Megaspeed-affiliated license application (Apr 2026)",
+   "why": "WSJ says 'his team' handled licenses; no document puts Teter on that application",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [],
+   "class": "lead",
+   "plain": "WSJ says Teter's team handled licensing, including an application from a Megaspeed affiliate. No document puts Teter himself on it."
+  },
+  {
+   "i": 27,
+   "source": "Tim Teter",
+   "target": "Donald Trump (meeting as fact)",
+   "why": "Only Teter's own claim, relayed by anonymous Semafor sources",
+   "origin": "teter",
+   "level": "relation-level",
+   "source_nodes": [
+    "Tim Teter"
+   ],
+   "target_nodes": [
+    "Donald Trump"
+   ],
+   "class": "lead",
+   "plain": "Only Teter's own claim, relayed by anonymous sources. The claim is drawn as a claim, not as a confirmed meeting."
+  },
+  {
+   "i": 28,
+   "source": "Nvidia",
+   "target": "Chang Guang Satellite Technology (sale)",
+   "why": "Who supplied the 16 A800s, and when, is unknown",
+   "origin": "teter",
+   "level": "relation-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Chang Guang Satellite Technology"
+   ],
+   "class": "lead",
+   "plain": "Who supplied Chang Guang's 16 A800 chips is unknown."
+  },
+  {
+   "i": 29,
+   "source": "Nvidia",
+   "target": "Port Shuaiba (Kuwait) drone",
+   "why": "Substack author says he can't prove the link; no other source",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [],
+   "class": "lead",
+   "plain": "A Substack author raised it but says he can't prove the link. No other source."
+  },
+  {
+   "i": 30,
+   "source": "Jetson modules in weapons",
+   "target": "Tim Teter / Megaspeed / Alibaba",
+   "why": "No source links the two channels",
+   "origin": "teter",
+   "level": "relation-level",
+   "source_nodes": [
+    "Nvidia Jetson Orin (product)",
+    "Leetop"
+   ],
+   "target_nodes": [
+    "Tim Teter",
+    "Alibaba"
+   ],
+   "class": "ruled_out",
+   "plain": "The embedded-chip channel and the data-center channel are not linked by any source."
+  },
+  {
+   "i": 31,
+   "source": "Oracle",
+   "target": "ByteDance (compute or chips)",
+   "why": "Only a shared data-center landlord (DayOne); no source says Oracle serves ByteDance",
+   "origin": "teter",
+   "level": "relation-level",
+   "source_nodes": [
+    "Oracle"
+   ],
+   "target_nodes": [
+    "ByteDance"
+   ],
+   "class": "ruled_out",
+   "plain": "Only a shared data-center landlord (DayOne); no source says Oracle serves ByteDance"
+  },
+  {
+   "i": 32,
+   "source": "Oracle–Tencent lease",
+   "target": "Megaspeed / Alibaba / Tim Teter",
+   "why": "No source links them",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [],
+   "target_nodes": [
+    "Alibaba",
+    "Tim Teter"
+   ],
+   "class": "ruled_out",
+   "plain": "No source links them"
+  },
+  {
+   "i": 33,
+   "source": "Larry Ellison",
+   "target": "TikTok USDS / Nvidia chip deals",
+   "why": "Not named in any source read on these deals",
+   "origin": "teter",
+   "level": "relation-level",
+   "source_nodes": [
+    "Larry Ellison"
+   ],
+   "target_nodes": [
+    "TikTok USDS"
+   ],
+   "class": "ruled_out",
+   "plain": "Not named in any source read on these deals"
+  },
+  {
+   "i": 34,
+   "source": "Oracle / Larry Ellison / David Ellison",
+   "target": "White House ballroom",
+   "why": "Not on the 37-name list or the identified top-ten 990 donors; two top-ten gifts ($25M, $12.5M) still unidentified, so not a full negative",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Oracle",
+    "Larry Ellison",
+    "David Ellison"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "Not on the 37-name list or the identified top-ten 990 donors; two top-ten gifts ($25M, $12.5M) still unidentified, so not a full negative"
+  },
+  {
+   "i": 35,
+   "source": "Oracle / Ellisons",
+   "target": "Trump inaugural fund / MAGA Inc.",
+   "why": "Not in the Brennan or NBC lists read; FEC inaugural and PAC filings not read directly",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [
+    "Oracle"
+   ],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "Not in the Brennan or NBC lists read; FEC inaugural and PAC filings not read directly"
+  },
+  {
+   "i": 36,
+   "source": "Ellison money",
+   "target": "Oracle's TikTok stake or Tencent lease outcome",
+   "why": "Timing and reporting only; no source shows a quid pro quo",
+   "origin": "teter",
+   "level": "note only (no node on one side)",
+   "source_nodes": [],
+   "target_nodes": [],
+   "class": "ruled_out",
+   "plain": "Timing and reporting only; no source shows a quid pro quo"
+  }
+ ],
+ "aliases_used": {
+  "PRC Foreign Ministry -> PRC MFA": 1,
+  "Stephen C. Neal -> Stephen Neal": 1,
+  "Nvidia (Jetson Orin) -> Nvidia Jetson Orin (product)": 2,
+  "Commerce/BIS (Megaspeed case agents) -> Commerce/BIS": 2,
+  "Commerce/BIS and interagency officials -> Commerce/BIS": 2
+ },
+ "amounts": [
+  {
+   "id": "E005",
+   "usd_billions": 6.3,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E009",
+   "usd_billions": 5.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E014",
+   "usd_billions": 5.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E016",
+   "usd_billions": 0.00051,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E020",
+   "usd_billions": 8.142,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E023",
+   "usd_billions": 0.479,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E025",
+   "usd_billions": 0.00064,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E036",
+   "usd_billions": 0.8,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E039",
+   "usd_billions": 9.659,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E043",
+   "usd_billions": 0.51,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E045",
+   "usd_billions": 4.5,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E049",
+   "usd_billions": 1.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E050",
+   "usd_billions": 3.985,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E056",
+   "usd_billions": 0.028,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E062",
+   "usd_billions": 5.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E063",
+   "usd_billions": 100.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E068",
+   "usd_billions": 0.025,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E069",
+   "usd_billions": 6.3,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E075",
+   "usd_billions": 10.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E082",
+   "usd_billions": 0.00389,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E089",
+   "usd_billions": 0.16,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E095",
+   "usd_billions": 0.56,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E096",
+   "usd_billions": 1.05,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E097",
+   "usd_billions": 0.00497,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E106",
+   "usd_billions": 35.1,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E107",
+   "usd_billions": 2.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E112",
+   "usd_billions": 0.06,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E114",
+   "usd_billions": 30.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E116",
+   "usd_billions": 2.5,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E119",
+   "usd_billions": 2.5,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E125",
+   "usd_billions": 122.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E126",
+   "usd_billions": 4.55,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E134",
+   "usd_billions": 0.000443,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E135",
+   "usd_billions": 30.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E136",
+   "usd_billions": 21.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E138",
+   "usd_billions": 500.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E139",
+   "usd_billions": 10.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E140",
+   "usd_billions": 99.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E141",
+   "usd_billions": 250.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E145",
+   "usd_billions": 120.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E146",
+   "usd_billions": 105.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E147",
+   "usd_billions": 1.5,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E150",
+   "usd_billions": 0.4,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E151",
+   "usd_billions": 63.1,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E154",
+   "usd_billions": 150.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E159",
+   "usd_billions": 0.3,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E160",
+   "usd_billions": 0.229,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E162",
+   "usd_billions": 12.9,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E166",
+   "usd_billions": 118.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E167",
+   "usd_billions": 109.7,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E168",
+   "usd_billions": 390.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E169",
+   "usd_billions": 28.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E178",
+   "usd_billions": 11.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E199",
+   "usd_billions": 9.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E204",
+   "usd_billions": 2.4,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E212",
+   "usd_billions": 4.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E217",
+   "usd_billions": 7.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E220",
+   "usd_billions": 3.6,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E226",
+   "usd_billions": 4.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E229",
+   "usd_billions": 952.0,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E237",
+   "usd_billions": 0.974,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E239",
+   "usd_billions": 13.3,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "E244",
+   "usd_billions": 0.025,
+   "kind": "not stated in source row"
+  },
+  {
+   "id": "TT004",
+   "usd_billions": 0.173,
+   "kind": "jury verdict overturned (Qualcomm/ParkerVision); unrelated to Nvidia; never sum"
+  },
+  {
+   "id": "TT029",
+   "usd_billions": 0.0176,
+   "kind": "customs shipment value, single secondary source; never sum"
+  },
+  {
+   "id": "N015",
+   "usd_billions": 0.0997,
+   "kind": "revenue (one quarter, Supermicro from Company-1); do not sum with other kinds"
+  },
+  {
+   "id": "TT050",
+   "usd_billions": 0.045,
+   "kind": "political donation to undisclosed nonprofit (anonymous-source); never sum"
+  },
+  {
+   "id": "TT051",
+   "usd_billions": 0.016,
+   "kind": "lawsuit settlement paid to Trump/library; never sum"
+  },
+  {
+   "id": "TT041",
+   "usd_billions": 10.0,
+   "kind": "payment to US government (TikTok JV); never sum"
+  },
+  {
+   "id": "TT042",
+   "usd_billions": 2.5,
+   "kind": "deployment cost estimate (ByteDance/Aolani); never sum"
+  },
+  {
+   "id": "E116",
+   "usd_billions": 2.5,
+   "kind": "as in original row (kind not stated there)"
+  },
+  {
+   "id": "E119",
+   "usd_billions": 2.5,
+   "kind": "as in original row (kind not stated there)"
+  },
+  {
+   "id": "TT014",
+   "usd_billions": 0.0065365,
+   "kind": "insider sale gross proceeds (Form 144); never sum with other kinds"
+  },
+  {
+   "id": "TT015",
+   "usd_billions": 0.0067865,
+   "kind": "insider sale gross proceeds (Form 144); never sum with other kinds"
+  },
+  {
+   "id": "TT043",
+   "usd_billions": 7.0,
+   "kind": "five-year lease value estimate (Oracle-Tencent); never sum"
+  },
+  {
+   "id": "TT016",
+   "usd_billions": 0.0045428,
+   "kind": "Form 144 aggregate market value of shares to be sold; never sum"
+  },
+  {
+   "id": "H012",
+   "usd_billions": 0.025,
+   "kind": "donation (ballroom), as stated by Huang; do not sum with other kinds"
+  }
+ ],
+ "shared_event_pairs_blocked": {
+  "Century Litong + Century Longteng": 1,
+  "Nvidia + Super Micro Computer": 4,
+  "Donald Trump + Nvidia": 26,
+  "Donald Trump + Tim Teter": 2,
+  "Nvidia + Russia (armed forces)": 4,
+  "Harbin Institute of Technology + Super Micro Computer": 1,
+  "Chang Guang Satellite Technology + Nvidia": 2,
+  "ByteDance + Oracle": 2,
+  "Beihang University + Super Micro Computer": 2,
+  "Alibaba + Tim Teter": 2,
+  "Megaspeed International + Zhejiang Lab": 1,
+  "ByteDance + Tim Teter": 1
+ },
+ "counts": {
+  "events_total": 419,
+  "events_dossier": 270,
+  "events_proposed": 149,
+  "proposed_upgrades_attached_to_dossier_rows": 6,
+  "nodes": 184,
+  "edges_drawable": 70,
+  "edges_excluded": 1,
+  "unproven_leads": 4,
+  "shared_event_pairs": 464,
+  "contradictions": 64,
+  "do_not_draw_rows": 37
+ }
+}
