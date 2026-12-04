@@ -1,69 +1,494 @@
 {
-  "_note": "Hand-kept text for the Start page. Source of truth for wording is the 'Front door draft' doc; copy Stephanie's edits here, then run build/export_data.py. Every step names its grade and event ids; nodes/edges/cx say what to light up.",
-  "headline": "Nvidia makes the chips that power AI. It is now at the center of questions about national security, presidential money, and who gets to bend the rules.",
-  "intro": "This site puts the records in one place: court filings, government documents, company reports, and news reporting. Each item says how solid it is. Where accounts disagree, both sides are shown. Nothing here tells you what to conclude.",
-  "stakes_title": "Why it reaches you",
-  "stakes": [
-    {"text": "About 58% of US households own stock, mostly through retirement accounts and funds.", "grade": "REP", "events": ["S002"]},
-    {"text": "Nvidia is about 7% of the S&P 500, so an S&P 500 index fund holds it at roughly that share.", "grade": "REP", "events": ["S003"]},
-    {"text": "Nvidia shares fell more than 25% in November, hitting retirement accounts that hold index funds.", "grade": "REP", "events": ["S004", "E196"]},
-    {"text": "The US says it restricts these chips because China uses them for advanced weapons and to surveil its citizens.", "grade": "DOC", "events": ["S001"]}
-  ],
-  "questions": [
+ "_note": "Hand-kept text for the Start page. Source of truth for wording is the 'Front door draft' doc; copy Stephanie's edits here, then run build/export_data.py. Every step names its grade and event ids; nodes/edges/cx say what to light up.",
+ "headline": "Chips are in your car, your kid's game console, your power bill and the drones in today's wars. One company makes the most powerful kind, and it now sits at the center of fights over China, the President's money, and who gets to bend the rules.",
+ "intro": "This site puts the records in one place: court filings, government documents, company reports and news reporting. Each item says how solid it is. Where accounts disagree, both sides are shown. You decide what it means.",
+ "stakes_title": "How it reaches you",
+ "stakes": [
+  {
+   "title": "Your retirement",
+   "text": "If you have a 401(k) or an index fund, you likely own Nvidia. It is about 7 cents of every dollar in an S&P 500 fund. In November its stock fell more than 25%.",
+   "grade": "REP",
+   "events": [
+    "S002",
+    "S003",
+    "S004"
+   ],
+   "question": "president"
+  },
+  {
+   "title": "Your power bill",
+   "text": "AI runs in huge buildings full of these chips, called data centers, and they use a lot of electricity. In the power grid serving 13 states plus Washington DC, the grid's own watchdog said data centers caused 63% of one year's rise in what utilities pay to lock in enough power. DC customers of Pepco saw bills go up about $21 a month from June 2025.",
+   "grade": "REP",
+   "events": [
+    "S006",
+    "S005"
+   ],
+   "note": "Other side: a Columbia University review says power prices are rising for several reasons at once, not data centers alone.",
+   "note_events": [
+    "S007"
+   ],
+   "scope": "AI in general, not a claim about Nvidia's conduct."
+  },
+  {
+   "title": "The war in Ukraine",
+   "text": "Ukraine's intelligence service has found small Nvidia computer boards inside Russian attack drones and a cruise missile. One drone strike killed three people at a gas station. Nvidia says it doesn't sell those boards in Russia and that they are easy to buy secondhand.",
+   "grade": "REP",
+   "events": [
+    "EU013",
+    "EU014",
+    "EU015",
+    "EU016"
+   ],
+   "note": "Not the same story: these are hobby boards that sell for about $250 to $500, not the AI chips in the China case, and no source links the two."
+  },
+  {
+   "title": "Fair rules",
+   "text": "The President owns Nvidia stock. He also decided Nvidia could sell chips to China if the government got a cut of the money. The White House says outside managers run his accounts.",
+   "grade": "DOC",
+   "events": [
+    "TR002",
+    "E052",
+    "E088"
+   ],
+   "note": "A test that works for either party: would this bother you if the other side's president did it?",
+   "question": "president"
+  },
+  {
+   "title": "Why the US restricts these chips",
+   "text": "In the government's words, China uses them for \"advanced military systems including weapons of mass destruction\" and to \"monitor, track, and surveil\" its citizens. That's the stated reason, not a finding.",
+   "grade": "DOC",
+   "events": [
+    "S001"
+   ],
+   "question": "chips"
+  }
+ ],
+ "questions": [
+  {
+   "id": "chips",
+   "title": "Chips the US restricted ended up working for Chinese companies. How?",
+   "steps": [
     {
-      "id": "chips",
-      "title": "Chips the US restricted ended up working for Chinese companies. How?",
-      "steps": [
-        {"text": "Prosecutors charged Supermicro's co-founder, Wally Liaw, over about $2.5B of servers sent to a Southeast Asian pass-through.", "grade": "DOC", "events": ["E116", "E043"], "nodes": ["Wally Liaw", "SDNY", "Super Micro Computer"], "edges": ["X025"]},
-        {"text": "The indictment says an unnamed \"Company-1\" paid tens of millions so Supermicro could order Nvidia chips \"for subsequent diversion to China.\"", "grade": "DOC", "events": ["N014"], "nodes": ["Company-1", "Super Micro Computer", "Nvidia"], "edges": ["X022", "X023"]},
-        {"text": "Separately, a Singapore company, Megaspeed, signed about $13.3B of Nvidia-hardware contracts. Reuters found no proof the hardware reached China.", "grade": "REP", "events": ["E239"], "nodes": ["Megaspeed International", "Alice Huang", "Swiftdata", "Huang Le Ltd"], "edges": ["X006", "X005", "X001"]},
-        {"text": "Its affiliate ran Nvidia chips for Alibaba from Malaysia, by remote access.", "grade": "REP", "events": ["N007"], "nodes": ["Speedmatrix", "Alibaba", "Megaspeed International"], "edges": ["X027", "X007"]},
-        {"text": "Where accounts disagree: whether Huang admitted Nvidia chips were diverted, and how big Megaspeed was.", "grade": "", "events": [], "nodes": ["Jensen Huang", "Megaspeed International"], "edges": [], "cx": ["CX-ORIG-01", "CX-ORIG-09"]}
-      ],
-      "unknown": "Who at Nvidia handled Supermicro's orders."
+     "text": "Prosecutors charged Supermicro's co-founder, Wally Liaw, over about $2.5B of servers sent to a Southeast Asian pass-through.",
+     "grade": "DOC",
+     "events": [
+      "E116",
+      "E043"
+     ],
+     "nodes": [
+      "Wally Liaw",
+      "SDNY",
+      "Super Micro Computer"
+     ],
+     "edges": [
+      "X025"
+     ]
     },
     {
-      "id": "president",
-      "title": "The President owns Nvidia stock and set the terms for its sales to China. Does that matter?",
-      "steps": [
-        {"text": "Trump's disclosures show Nvidia trades, including a purchase of $250,001 to $500,000 on Aug 3, 2026.", "grade": "DOC", "events": ["TR002", "TR004"], "nodes": ["Donald Trump", "Nvidia"], "edges": ["X015", "X016"]},
-        {"text": "CNBC counts at least 103 Nvidia trades since January 2025.", "grade": "REP", "events": ["TR007"], "nodes": ["Donald Trump", "Nvidia"], "edges": ["X016"]},
-        {"text": "He let Nvidia sell H20 chips to China for 15% of the revenue, and H200 chips for 25%.", "grade": "REP", "events": ["E052", "E088"], "nodes": ["Donald Trump", "Nvidia", "Commerce/BIS"], "edges": ["X017"]},
-        {"text": "Nvidia's annual report says the 15% deal produced about $60M, and no regulation was ever published.", "grade": "DOC", "events": ["E112"], "nodes": ["Nvidia"], "edges": []},
-        {"text": "Where accounts disagree: how much Nvidia stock he holds. Estimates range from $12M to $62M.", "grade": "", "events": ["TR008"], "nodes": ["Donald Trump"], "edges": [], "cx": ["CX-NEW-16", "CX-NEW-20"]}
-      ],
-      "unknown": "Not shown: that Trump directed any trade. The White House says outside managers run the accounts."
+     "text": "The indictment says an unnamed \"Company-1\" paid tens of millions so Supermicro could order Nvidia chips \"for subsequent diversion to China.\"",
+     "grade": "DOC",
+     "events": [
+      "N014"
+     ],
+     "nodes": [
+      "Company-1",
+      "Super Micro Computer",
+      "Nvidia"
+     ],
+     "edges": [
+      "X022",
+      "X023"
+     ]
     },
     {
-      "id": "board",
-      "title": "Nvidia's board removed its CEO, then the White House stepped in. What happened?",
-      "steps": [
-        {"text": "The board accepted Jensen Huang's resignation over a code-of-conduct violation.", "grade": "DOC", "events": ["E186"], "nodes": ["Nvidia board", "Jensen Huang"], "edges": []},
-        {"text": "Trump said publicly he would \"love to see Jensen be given a second chance,\" and later, \"I spoke to them... And I convinced them.\"", "grade": "REP", "events": ["E219", "TR009"], "nodes": ["Donald Trump", "JD Vance", "Nvidia board"], "edges": ["X018", "X019"]},
-        {"text": "The board reinstated Huang, citing input from \"senior levels\" of the US government.", "grade": "DOC", "events": ["E227"], "nodes": ["Nvidia board", "Jensen Huang", "Jay Clayton"], "edges": ["X024"]},
-        {"text": "Where accounts disagree: whether anyone from the administration contacted Huang, and a promise of no punishment versus an ongoing investigation.", "grade": "", "events": [], "nodes": ["Donald Trump", "Jensen Huang", "Nvidia board"], "edges": [], "cx": ["CX-ORIG-06", "CX-NEW-17"]}
-      ],
-      "unknown": "Who gave the \"senior levels\" input."
+     "text": "Separately, a Singapore company, Megaspeed, signed about $13.3B of Nvidia-hardware contracts. Reuters found no proof the hardware reached China.",
+     "grade": "REP",
+     "events": [
+      "E239"
+     ],
+     "nodes": [
+      "Megaspeed International",
+      "Alice Huang",
+      "Swiftdata",
+      "Huang Le Ltd"
+     ],
+     "edges": [
+      "X006",
+      "X005",
+      "X001"
+     ]
     },
     {
-      "id": "lawyer",
-      "title": "Nvidia's top lawyer was in the middle of this. What did he do?",
-      "steps": [
-        {"text": "Tim Teter, Nvidia's general counsel, emailed the Commerce agents investigating Megaspeed, saying a senior official had let him reach out. The agents declined, and the probe moved to the Justice Department.", "grade": "REP", "events": ["E054"], "nodes": ["Tim Teter", "Commerce/BIS", "Jeffrey Kessler"], "edges": ["X052", "X051"]},
-        {"text": "On a January call with more than a dozen officials, he is reported to have said, \"I was with the president when he and Jensen discussed this.\"", "grade": "REP", "events": ["TT010"], "nodes": ["Tim Teter", "Donald Trump", "Commerce/BIS"], "edges": ["X053", "X054"]},
-        {"text": "Where accounts disagree: Huang told the Senate he didn't believe his direct reports talk to the administration. Huang named Teter as the compliance owner; Teter said he wasn't.", "grade": "", "events": [], "nodes": ["Tim Teter", "Jensen Huang"], "edges": ["X059"], "cx": ["CX-TT-01", "CX-ORIG-03"]}
-      ],
-      "unknown": "Not shown: any link between Teter's share sales and these events."
+     "text": "Its affiliate ran Nvidia chips for Alibaba from Malaysia, by remote access.",
+     "grade": "REP",
+     "events": [
+      "N007"
+     ],
+     "nodes": [
+      "Speedmatrix",
+      "Alibaba",
+      "Megaspeed International"
+     ],
+     "edges": [
+      "X027",
+      "X007"
+     ]
     },
     {
-      "id": "lawsuits",
-      "title": "Shareholders and California say they were misled. About what?",
-      "steps": [
-        {"text": "A shareholder class action says investors were misled, starting from a Dec 19, 2024 company statement.", "grade": "DOC", "events": ["L011", "L005"], "nodes": ["Mark Kistenmacher", "Nvidia", "Jensen Huang", "Rosen Law Firm"], "edges": ["X012", "X029", "X037"]},
-        {"text": "California's Attorney General subpoenaed Nvidia, asking whether chips or confidential information went to China and whether investors were misled.", "grade": "DOC", "events": ["L015"], "nodes": ["California AG", "Nvidia"], "edges": ["X036"]},
-        {"text": "Where accounts disagree: what that Dec 19, 2024 statement concerned. It was corrected from Supermicro to Alice Huang.", "grade": "", "events": [], "nodes": ["Alice Huang", "Nvidia"], "edges": [], "cx": ["CX-NEW-04"]}
-      ],
-      "unknown": "How the cases will end. The first deadlines are in January."
+     "text": "Where accounts disagree: whether Huang admitted Nvidia chips were diverted, and how big Megaspeed was.",
+     "grade": "",
+     "events": [],
+     "nodes": [
+      "Jensen Huang",
+      "Megaspeed International"
+     ],
+     "edges": [],
+     "cx": [
+      "CX-ORIG-01",
+      "CX-ORIG-09"
+     ]
     }
-  ]
+   ],
+   "unknown": "Who at Nvidia handled Supermicro's orders."
+  },
+  {
+   "id": "president",
+   "title": "The President owns Nvidia stock and set the terms for its sales to China. Does that matter?",
+   "steps": [
+    {
+     "text": "Trump's disclosures show Nvidia trades, including a purchase of $250,001 to $500,000 on Aug 3, 2026.",
+     "grade": "DOC",
+     "events": [
+      "TR002",
+      "TR004"
+     ],
+     "nodes": [
+      "Donald Trump",
+      "Nvidia"
+     ],
+     "edges": [
+      "X015",
+      "X016"
+     ]
+    },
+    {
+     "text": "CNBC counts at least 103 Nvidia trades since January 2025.",
+     "grade": "REP",
+     "events": [
+      "TR007"
+     ],
+     "nodes": [
+      "Donald Trump",
+      "Nvidia"
+     ],
+     "edges": [
+      "X016"
+     ]
+    },
+    {
+     "text": "He let Nvidia sell H20 chips to China for 15% of the revenue, and H200 chips for 25%.",
+     "grade": "REP",
+     "events": [
+      "E052",
+      "E088"
+     ],
+     "nodes": [
+      "Donald Trump",
+      "Nvidia",
+      "Commerce/BIS"
+     ],
+     "edges": [
+      "X017"
+     ]
+    },
+    {
+     "text": "Nvidia's annual report says the 15% deal produced about $60M, and no regulation was ever published.",
+     "grade": "DOC",
+     "events": [
+      "E112"
+     ],
+     "nodes": [
+      "Nvidia"
+     ],
+     "edges": []
+    },
+    {
+     "text": "Where accounts disagree: how much Nvidia stock he holds. Estimates range from $12M to $62M.",
+     "grade": "",
+     "events": [
+      "TR008"
+     ],
+     "nodes": [
+      "Donald Trump"
+     ],
+     "edges": [],
+     "cx": [
+      "CX-NEW-16",
+      "CX-NEW-20"
+     ]
+    }
+   ],
+   "unknown": "Not shown: that Trump directed any trade. The White House says outside managers run the accounts."
+  },
+  {
+   "id": "board",
+   "title": "Nvidia's board removed its CEO, then the White House stepped in. What happened?",
+   "steps": [
+    {
+     "text": "The board accepted Jensen Huang's resignation over a code-of-conduct violation.",
+     "grade": "DOC",
+     "events": [
+      "E186"
+     ],
+     "nodes": [
+      "Nvidia board",
+      "Jensen Huang"
+     ],
+     "edges": []
+    },
+    {
+     "text": "Trump said publicly he would \"love to see Jensen be given a second chance,\" and later, \"I spoke to them... And I convinced them.\"",
+     "grade": "REP",
+     "events": [
+      "E219",
+      "TR009"
+     ],
+     "nodes": [
+      "Donald Trump",
+      "JD Vance",
+      "Nvidia board"
+     ],
+     "edges": [
+      "X018",
+      "X019"
+     ]
+    },
+    {
+     "text": "The board reinstated Huang, citing input from \"senior levels\" of the US government.",
+     "grade": "DOC",
+     "events": [
+      "E227"
+     ],
+     "nodes": [
+      "Nvidia board",
+      "Jensen Huang",
+      "Jay Clayton"
+     ],
+     "edges": [
+      "X024"
+     ]
+    },
+    {
+     "text": "Where accounts disagree: whether anyone from the administration contacted Huang, and a promise of no punishment versus an ongoing investigation.",
+     "grade": "",
+     "events": [],
+     "nodes": [
+      "Donald Trump",
+      "Jensen Huang",
+      "Nvidia board"
+     ],
+     "edges": [],
+     "cx": [
+      "CX-ORIG-06",
+      "CX-NEW-17"
+     ]
+    }
+   ],
+   "unknown": "Who gave the \"senior levels\" input."
+  },
+  {
+   "id": "lawyer",
+   "title": "Nvidia's top lawyer was in the middle of this. What did he do?",
+   "steps": [
+    {
+     "text": "Tim Teter, Nvidia's general counsel, emailed the Commerce agents investigating Megaspeed, saying a senior official had let him reach out. The agents declined, and the probe moved to the Justice Department.",
+     "grade": "REP",
+     "events": [
+      "E054"
+     ],
+     "nodes": [
+      "Tim Teter",
+      "Commerce/BIS",
+      "Jeffrey Kessler"
+     ],
+     "edges": [
+      "X052",
+      "X051"
+     ]
+    },
+    {
+     "text": "On a January call with more than a dozen officials, he is reported to have said, \"I was with the president when he and Jensen discussed this.\"",
+     "grade": "REP",
+     "events": [
+      "TT010"
+     ],
+     "nodes": [
+      "Tim Teter",
+      "Donald Trump",
+      "Commerce/BIS"
+     ],
+     "edges": [
+      "X053",
+      "X054"
+     ]
+    },
+    {
+     "text": "Where accounts disagree: Huang told the Senate he didn't believe his direct reports talk to the administration. Huang named Teter as the compliance owner; Teter said he wasn't.",
+     "grade": "",
+     "events": [],
+     "nodes": [
+      "Tim Teter",
+      "Jensen Huang"
+     ],
+     "edges": [
+      "X059"
+     ],
+     "cx": [
+      "CX-TT-01",
+      "CX-ORIG-03"
+     ]
+    }
+   ],
+   "unknown": "Not shown: any link between Teter's share sales and these events."
+  },
+  {
+   "id": "lawsuits",
+   "title": "Shareholders and California say they were misled. About what?",
+   "steps": [
+    {
+     "text": "A shareholder class action says investors were misled, starting from a Dec 19, 2024 company statement.",
+     "grade": "DOC",
+     "events": [
+      "L011",
+      "L005"
+     ],
+     "nodes": [
+      "Mark Kistenmacher",
+      "Nvidia",
+      "Jensen Huang",
+      "Rosen Law Firm"
+     ],
+     "edges": [
+      "X012",
+      "X029",
+      "X037"
+     ]
+    },
+    {
+     "text": "California's Attorney General subpoenaed Nvidia, asking whether chips or confidential information went to China and whether investors were misled.",
+     "grade": "DOC",
+     "events": [
+      "L015"
+     ],
+     "nodes": [
+      "California AG",
+      "Nvidia"
+     ],
+     "edges": [
+      "X036"
+     ]
+    },
+    {
+     "text": "Where accounts disagree: what that Dec 19, 2024 statement concerned. It was corrected from Supermicro to Alice Huang.",
+     "grade": "",
+     "events": [],
+     "nodes": [
+      "Alice Huang",
+      "Nvidia"
+     ],
+     "edges": [],
+     "cx": [
+      "CX-NEW-04"
+     ]
+    }
+   ],
+   "unknown": "How the cases will end. The first deadlines are in January."
+  }
+ ],
+ "chips": {
+  "title": "What's a chip, and why it's everywhere",
+  "lede": "A chip is the brain inside anything electronic: a thin slice of silicon that does the thinking. Most chips are cheap and ordinary. A few are extremely powerful, and those are the ones that run AI.",
+  "groups": [
+   {
+    "scope": "general",
+    "label": "Chips in general (not Nvidia)",
+    "items": [
+     {
+      "text": "A regular gas car has more than 1,000 chips in it. Most are older, cheaper kinds.",
+      "grade": "DOC",
+      "events": [
+       "HK007"
+      ]
+     },
+     {
+      "text": "When chips ran short in 2021, carmakers couldn't finish cars, and used-car prices rose nearly 40% that year.",
+      "grade": "REP",
+      "events": [
+       "HK006"
+      ]
+     },
+     {
+      "text": "Ukraine's intelligence service says nearly 60% of the parts it has found in Russian and Iranian-designed weapons come from companies headquartered in the US. That means US companies, not necessarily US factories.",
+      "grade": "REP",
+      "contested": true,
+      "events": [
+       "HK012",
+       "HK011"
+      ]
+     },
+     {
+      "text": "Chinese chips and parts have been found in Iranian drones, according to a commission that reports to Congress.",
+      "grade": "DOC",
+      "events": [
+       "HK015"
+      ]
+     }
+    ]
+   },
+   {
+    "scope": "nvidia",
+    "label": "The most powerful kind: Nvidia",
+    "intro": "One American company, Nvidia, makes most of the chips that run AI. You may already own some.",
+    "items": [
+     {
+      "text": "The Nintendo Switch 2 runs on a custom Nvidia chip.",
+      "grade": "DOC",
+      "events": [
+       "HK001"
+      ]
+     },
+     {
+      "text": "About 9 in 10 graphics cards sold for desktop computers are Nvidia's.",
+      "grade": "REP",
+      "contested": true,
+      "events": [
+       "HK003"
+      ]
+     },
+     {
+      "text": "Nvidia car computers are in some Volvo, Polestar and Xiaomi models, and BYD uses them for driver assistance.",
+      "grade": "REP",
+      "events": [
+       "HK002"
+      ]
+     },
+     {
+      "text": "The US Energy Department is building its largest AI supercomputer with Nvidia and Oracle.",
+      "grade": "DOC",
+      "events": [
+       "HK005"
+      ]
+     },
+     {
+      "text": "The first Nvidia AI-chip wafer made on US soil came off the line in Arizona in October 2025. Final assembly still happens in Taiwan.",
+      "grade": "REP",
+      "events": [
+       "HK008"
+      ]
+     }
+    ]
+   }
+  ],
+  "bridge": "Chips touch all of this. The rest of this site is about one company at the center of the most powerful kind, and the rules around it."
+ }
 }
