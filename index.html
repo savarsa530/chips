@@ -34,7 +34,7 @@
   <a href="#map" data-view="map">Map</a>
   <a href="#timeline" data-view="timeline">Timeline</a>
   <a href="#contradictions" data-view="contradictions">Contradictions</a>
-  <a href="#actors" data-view="actors">Actors</a>
+  <a href="#actors" data-view="actors">Who's who</a>
   <a href="#about" data-view="about">About &amp; rules</a>
 </nav>
 
@@ -101,22 +101,33 @@
     <div id="tl-list"></div>
   </section>
 
-  <section class="view list-view" id="view-contradictions" aria-labelledby="cx-h" hidden>
-    <h2 id="cx-h">Contradictions</h2>
-    <p class="intro">Where sources disagree, both sides stay on the record, side by side. Nothing here has been quietly resolved; resolved items say who resolved them and how.</p>
-    <div class="toolbar">
-      <input type="search" id="cx-search" placeholder="Search contradictions" aria-label="Search contradictions">
-      <select id="cx-status" aria-label="Status"><option value="">All statuses</option><option value="open">Open</option><option value="resolved">Resolved</option><option value="corrected">Corrected</option><option value="internal error">Internal error</option></select>
+  <section class="view list-view wide" id="view-contradictions" aria-labelledby="cx-h" hidden>
+    <div class="cx-hero">
+      <div class="sec-head">
+        <p class="eyebrow">Contradictions</p>
+        <h2 id="cx-h">Where the accounts don't match</h2>
+        <p class="sec-lede">When executives, officials and news outlets tell different stories, every version stays on the record, side by side. <strong class="mark">Nothing gets quietly settled.</strong> When something is settled, it says who settled it and how.</p>
+      </div>
+      <div id="cx-tally"></div>
     </div>
+    <form class="toolbar cx-tools" onsubmit="return false">
+      <label class="field">Search <input type="search" id="cx-search" placeholder="A name, a company, a word"></label>
+      <label class="field">About <select id="cx-actor"><option value="">Anyone</option></select></label>
+      <label class="field">Status <select id="cx-status"><option value="">Any</option><option value="open">Open</option><option value="resolved">Resolved</option><option value="corrected">Corrected</option><option value="internal error">Error in a source</option></select></label>
+    </form>
     <p class="count-line" id="cx-count"></p>
     <div id="cx-list"></div>
   </section>
 
-  <section class="view list-view" id="view-actors" aria-labelledby="ac-h" hidden>
-    <h2 id="ac-h">Actors</h2>
-    <p class="intro">A text version of the map. Choose an actor to see their sourced relationships and events.</p>
-    <div class="toolbar"><input type="search" id="ac-search" placeholder="Find an actor" aria-label="Find an actor"></div>
-    <div id="ac-list"></div>
+  <section class="view list-view wide" id="view-actors" aria-labelledby="ac-h" hidden>
+    <div id="ac-top"></div>
+    <section class="ac-dir" aria-labelledby="ac-dir-h">
+      <h3 id="ac-dir-h">Everyone, by side</h3>
+      <p class="meta">The full list: the text version of the map. Choose a name to open their profile above.</p>
+      <div class="toolbar"><label class="field">Find a name <input type="search" id="ac-search" placeholder="Try “Kessler” or “Alibaba”"></label></div>
+      <p class="count-line" id="ac-filter-note"></p>
+      <div id="ac-list"></div>
+    </section>
   </section>
 
   <section class="view list-view" id="view-about" aria-labelledby="ab-h" hidden>
@@ -133,6 +144,7 @@
 
 <script src="vendor/d3.min.js"></script>
 <script src="data/data.js"></script>
+<script src="assets/photos.js"></script>
 <script src="assets/app.js"></script>
 </body>
 </html>
