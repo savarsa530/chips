@@ -56,6 +56,7 @@
     if (s) return `from ${f(s)}`;
     return `until ${f(e)}`;
   }
+  const fmtStart = (x) => (!x ? "undated" : x.length === 4 ? x : fmtDate(x, x.length === 7 ? "month" : "day"));
   function fmtMoney(bn) {
     if (bn >= 1) return `$${(+bn.toFixed(3)).toLocaleString()}B`;
     const m = bn * 1000;
@@ -94,6 +95,58 @@
   }
   const badge = (g) => `<span class="badge ${g}" title="${esc(GRADE_TEXT[g] || "")}">${GRADE_NAME[g] || g}</span>`;
   const safeUrl = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
+  const escRe = (s) => String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+
+  // ------------------------------------------------------------ source chips (Public Record design system)
+  // The icon says what kind of record it is; the grade badge says how solid it is.
+  const SRC_ICON = {
+    filing: '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/>',
+    news: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10"/><path d="M7 12h4v4H7z"/><path d="M14 12h3"/><path d="M14 16h3"/>',
+    statement: '<path d="M20 11.5a7.5 7.5 0 0 1-11 6.6L4 19.5l1.4-4.6A7.5 7.5 0 1 1 20 11.5z"/>',
+    data: '<path d="M4 20h16"/><path d="M8 16v-5"/><path d="M12 16V6"/><path d="M16 16v-8"/>',
+  };
+  const SRC_LABEL = { filing: "Filing", news: "News report", statement: "Statement", data: "Data" };
+  const FILING_TYPES = new Set(["disclosure/filing", "legal_action", "prosecution", "rule/regulation", "congressional_oversight"]);
+  function srcKind(ev) {
+    if (!ev) return "";
+    if (ev.type === "testimony/hearing") return "statement";
+    if (ev.type === "reporting/revelation") return "news";
+    if (ev.type === "market_move") return "data";
+    if (FILING_TYPES.has(ev.type)) return "filing";
+    return ev.grade === "DOC" ? "filing" : ev.grade === "REP" ? "news" : "";
+  }
+  const srcSvg = (k) => `<svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${SRC_ICON[k]}</svg>`;
+  // one record: a chip that opens it; ids not in the data render as plain text
+  function srcChip(id, more, cls) {
+    const ev = eventsById.get(id);
+    if (!ev) return `<span class="src-chip none">${esc(id)}</span>`;
+    const k = srcKind(ev);
+    const what = k ? SRC_LABEL[k] : "Record";
+    return `<button type="button" class="src-chip${cls ? " " + cls : ""}" data-open-event="${esc(id)}" title="${esc(what)} · ${esc(fmtDate(ev.date, ev.precision))}">${k ? srcSvg(k) : ""}<span class="sr-only">${esc(what)}, record </span>${esc(id)}${more ? `<span class="more">+${more}</span>` : ""}</button>`;
+  }
+  const srcChips = (list, cls) => (list || []).map((id) => srcChip(id, 0, cls)).join("");
+  // several records behind one claim: the first, then "+n"
+  const srcFirst = (list) => (list && list.length ? srcChip(list[0], list.length - 1) : "");
+
+  // ------------------------------------------------------------ photos (assets/photos.js, hand-kept)
+  function photoFig(key) {
+    const p = (window.NV_PHOTOS || {})[key];
+    if (!p) return "";
+    const credit = p.credit.map((c) => (c.href && safeUrl(c.href) ? `<a href="${esc(c.href)}" rel="noopener noreferrer" target="_blank">${esc(c.text)}</a>` : esc(c.text))).join("");
+    return `<figure class="photo"><img src="${esc(p.src)}" srcset="${esc(p.srcSmall)} 800w, ${esc(p.src)} 1600w" sizes="(max-width: 700px) 100vw, 360px" width="${p.width}" height="${p.height}" loading="lazy" decoding="async" alt="${esc(p.alt)}">
+      <figcaption><span class="photo-what">${esc(p.caption)}</span><span class="credit">${credit}</span></figcaption></figure>`;
+  }
+
+  // ------------------------------------------------------------ monograms: people are circles, everything else squares
+  function initials(n) {
+    const lab = n.label || n.id;
+    const ab = lab.match(/\(([A-Z]{2,4})\)/); if (ab) return ab[1];
+    const words = lab.replace(/["“”().]/g, "").split(/[\s/-]+/).filter((w) => w && !/^(of|the|and|for|&)$/i.test(w));
+    if (n.kind === "person") return (words[0][0] + (words.length > 1 ? words[words.length - 1][0] : "")).toUpperCase();
+    if (words.length === 1) return words[0].slice(0, 3).toUpperCase();
+    return words.slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+  }
+  const mono = (n, size) => `<span class="mono ${n.kind === "person" ? "person" : "org"}${size ? " " + size : ""}" style="--side:var(--g-${esc(n.group)})" aria-hidden="true">${esc(initials(n))}</span>`;
 
   // ------------------------------------------------------------ state
   const [minDate, maxDate] = D.date_range;
@@ -104,6 +157,7 @@
     sel: null, // {type:'node'|'edge'|'co', id}
     view: "start",
     story: null, // {q: index into D.front.questions, i: step index}
+    acProfile: null, acGroup: "", acOpen: new Set(), cxActor: undefined,
   };
 
   function monthOf(d) { return d ? d.slice(0, 7) : ""; }
@@ -421,7 +475,8 @@
     const st = { needs_verification: "needs verification", scheduled: "scheduled (future date)", debunk_log: "debunked rumor, logged so it isn't re-imported", point_in_time: "true as of a point in time", superseded: "superseded" }[ev.status];
     if (st) status.push(`<span class="pill warn">${esc(st)}</span>`);
     if (ev.proposed_upgrade) status.push(`<span class="pill prop">newer source: ${esc(GRADE_NAME[ev.proposed_upgrade.grade])}</span>`);
-    const head = `<div class="row">${badge(ev.grade)}<span>${esc(fmtDate(ev.date, ev.precision))}</span><span>· ${esc(ev.id)}</span>${status.join("")}</div>`;
+    const kind = srcKind(ev);
+    const head = `<div class="row">${badge(ev.grade)}<span>${esc(fmtDate(ev.date, ev.precision))}</span><span class="src-tag">${kind ? srcSvg(kind) + `<span class="sr-only">${SRC_LABEL[kind]},</span>` : "· "}${esc(ev.id)}</span>${status.join("")}</div>`;
     if (compact) {
       return `<div class="card compact"><button type="button" class="open" data-open-event="${esc(ev.id)}">${head}<h4>${esc(ev.title)}</h4></button></div>`;
     }
@@ -459,7 +514,7 @@
   function relItem(e, hiddenByFilter) {
     return `<li class="rel"><button type="button" class="rel-main" data-edge="${esc(e.id)}">
       <div class="row" style="display:flex;gap:6px;flex-wrap:wrap;align-items:center">${badge(e.grade)}${e.contested ? '<span class="pill warn">contested</span>' : ""}${hiddenByFilter ? '<span class="pill">hidden by filters</span>' : ""}<span class="meta">${esc(fmtEdgeDate(e.start, e.end))}</span></div>
-      ${edgeLine(e)}</button></li>`;
+      ${edgeLine(e)}</button>${e.basis_ids.length ? `<div class="rel-src">${srcFirst(e.basis_ids)}</div>` : ""}</li>`;
   }
 
   function renderPanel() {
@@ -602,6 +657,15 @@
       if (dlg.open) dlg.close();
       return;
     }
+    const ac = e.target.closest("[data-ac-profile],[data-ac-group],[data-ac-open],[data-cx-actor]");
+    if (ac) {
+      e.preventDefault();
+      if (ac.dataset.acProfile) { state.acProfile = ac.dataset.acProfile; renderActors(); const pr = $("#ac-profile"); if (pr) { pr.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" }); pr.focus({ preventScroll: true }); } }
+      else if (ac.dataset.acGroup) { state.acGroup = state.acGroup === ac.dataset.acGroup ? "" : ac.dataset.acGroup; renderActors(); }
+      else if (ac.dataset.acOpen) { state.acOpen.add(ac.dataset.acOpen); renderActors(); }
+      else if (ac.dataset.cxActor) { state.cxActor = ac.dataset.cxActor; go("contradictions"); const id = ac.dataset.cxId; if (id) { const el = document.getElementById("cx-" + id); if (el) el.scrollIntoView({ block: "start" }); } }
+      return;
+    }
     const t = e.target.closest("[data-node],[data-edge],[data-open-event],[data-tl-node],[data-clear-sel]");
     if (!t) return;
     if (t.dataset.openEvent) { e.preventDefault(); openEvent(t.dataset.openEvent); return; }
@@ -631,55 +695,167 @@
     $("#tl-list").innerHTML = html || '<p class="meta">No events match.</p>';
   }
 
-  const SIDE_L = ["Side A", "Side B", "Side C"];
+  // ------------------------------------------------------------ contradictions
+  // Which disputes name an actor. Patterns: id, display label, an abbreviation in the label
+  // ("(BIS)"), and for people the bare surname, but only for the person the records name most
+  // among those who share it (bare "Huang" is Jensen Huang, bare "Trump" is Donald Trump).
+  // Other actors' longer names that contain a pattern are blanked first ("Alice Huang",
+  // "Donald Trump Jr.", "Huang Le Ltd") so they don't count.
+  const surnameOwner = new Map();
+  D.nodes.filter((n) => n.kind === "person").slice().sort((a, b) => b.events - a.events).forEach((n) => { const s = n.id.split(" ").pop(); if (!surnameOwner.has(s)) surnameOwner.set(s, n.id); });
+  function namePats(n) {
+    const p = new Set([n.id]);
+    if (n.label) p.add(n.label);
+    const ab = (n.label || "").match(/\(([A-Z][A-Za-z]{1,6})\)/); if (ab) p.add(ab[1]);
+    n.id.split("/").forEach((part) => { if (/^[A-Z]{2,6}$/.test(part)) p.add(part); });
+    if (n.kind === "person" && surnameOwner.get(n.id.split(" ").pop()) === n.id) p.add(n.id.split(" ").pop());
+    return [...p].filter((x) => x.length >= 3);
+  }
+  const cxCache = new Map();
+  function cxFor(n) {
+    if (cxCache.has(n.id)) return cxCache.get(n.id);
+    const pats = namePats(n);
+    const others = new Set();
+    D.nodes.forEach((o) => { if (o.id === n.id) return; [o.id, o.label].forEach((nm) => { if (nm && !pats.includes(nm) && pats.some((x) => new RegExp("\\b" + escRe(x) + "\\b").test(nm))) others.add(nm); }); });
+    if (n.kind === "person") others.add(n.id.split(" ").pop() + " Jr");
+    const strip = others.size ? new RegExp([...others].sort((a, b) => b.length - a.length).map(escRe).join("|"), "g") : null;
+    const res = pats.map((x) => new RegExp("\\b" + escRe(x) + "\\b"));
+    const out = D.contradictions.filter((c) => { let t = c.topic + " " + c.sides.join(" ") + " " + c.status; if (strip) t = t.replace(strip, " "); return res.some((re) => re.test(t)); });
+    cxCache.set(n.id, out);
+    return out;
+  }
+  // the actor a side's speaker names, only when that is unambiguous
+  function speakerNode(speaker) {
+    if (!speaker) return null;
+    const hits = D.nodes.filter((n) => namePats(n).some((x) => new RegExp("^" + escRe(x) + "\\b").test(speaker)));
+    return hits.length === 1 ? hits[0] : null;
+  }
+  // Split one side ("Huang Dec 3: denied unsupervised access [REP]") into speaker, claim, grades and records.
+  const ID_RE = /^[A-Z]{1,3}\d{2,4}$/;
+  function parseSide(s) {
+    const grades = [];
+    let t = s.replace(/\[(DOC|REP|INF|SPEC)([^\]]*)\]/g, (m, g, rest) => { grades.push({ g, note: rest.replace(/^[,;\s]+/, "").trim() }); return " "; });
+    const recs = [];
+    t = t.replace(/\(((?:[A-Z]{1,3}\d{2,4})(?:\s*[\/,;]\s*[A-Z]{1,3}\d{2,4})*)\)/g, (m, list) => { list.split(/\s*[\/,;]\s*/).forEach((id) => recs.push(id)); return " "; });
+    let speaker = "", claim = t;
+    const m = t.match(/^\s*([^:;"“\[]{2,60}?):\s+([\s\S]+)$/);
+    if (m) { speaker = m[1].trim(); claim = m[2]; }
+    if (ID_RE.test(speaker)) { recs.unshift(speaker); speaker = ""; }
+    claim = claim.replace(/\s+([,.;:])/g, "$1").replace(/\s{2,}/g, " ").replace(/[;,]\s*$/, "").trim();
+    return { speaker, claim, grades, recs: [...new Set(recs)] };
+  }
+  const STATUS_LABEL = { open: "Open", resolved: "Resolved", corrected: "Corrected", "internal error": "Error in a source" };
+  const statusMark = (k) => `<span class="status ${esc(k.replace(/\s+/g, "-"))}">${esc(STATUS_LABEL[k] || k)}</span>`;
+  function voice(side) {
+    const v = parseSide(side);
+    const n = speakerNode(v.speaker);
+    const g = v.grades.map((x) => badge(x.g) + (x.note ? `<span class="meta">${esc(x.note)}</span>` : "")).join("");
+    return `<div class="voice"${n ? ` style="--side:var(--g-${esc(n.group)})"` : ""}>
+      ${v.speaker ? `<div class="voice-who">${n ? mono(n, "sm") : ""}<span>${esc(v.speaker)}</span></div>` : ""}
+      <p class="voice-says">${glossify(esc(v.claim))}</p>
+      ${g || v.recs.length ? `<div class="meta-row">${g}${srcChips(v.recs)}</div>` : ""}</div>`;
+  }
   function cxCard(c, compact) {
-    return `<article class="card cx-card" id="cx-${esc(c.id)}">
-      <div class="row"><span class="pill ${c.status_kind === "open" ? "warn" : ""}">${esc(c.status_kind)}</span><span>${esc(c.id)}</span></div>
+    const note = c.status_kind === "open" ? c.status.replace(/^open\s*[:;(]?\s*/i, "").replace(/\)$/, "") : c.status;
+    const sideIds = new Set(c.sides.flatMap((s) => parseSide(s).recs));
+    const rest = c.related.filter((id) => !sideIds.has(id));
+    return `<article class="cx" id="cx-${esc(c.id)}">
+      <div class="cx-head">${statusMark(c.status_kind)}<span class="meta">${c.sides.length} accounts · ${esc(c.id)}</span></div>
       <h3>${esc(c.topic)}</h3>
-      <div class="sides">${c.sides.map((s, i) => `<div class="side"><span class="lab">${SIDE_L[i]}</span>${glossify(tagify(s))}</div>`).join("")}</div>
-      ${c.status_kind !== "open" || c.status.length > 6 ? `<p class="meta"><strong>Status:</strong> ${tagify(c.status)}</p>` : ""}
-      ${c.related.length ? `<div class="chips">Events: ${c.related.map((id) => eventsById.has(id) ? `<button type="button" class="chip" data-open-event="${esc(id)}">${esc(id)}</button>` : `<span class="chip theme">${esc(id)}</span>`).join("")}</div>` : ""}
+      <div class="voices">${c.sides.map(voice).join("")}</div>
+      ${note ? `<p class="cx-note"><strong>${c.status_kind === "open" ? "Where it stands" : "How it was settled"}:</strong> ${tagify(note)}</p>` : ""}
+      ${rest.length ? `<div class="meta-row cx-recs"><span class="meta">Also see</span>${srcChips(rest)}</div>` : ""}
       ${compact ? "" : `<p class="meta">From: ${esc(c.origin)}</p>`}</article>`;
   }
-  // contradictions that name this actor (full name; surname for people when unambiguous)
-  const personSurnames = new Map();
-  D.nodes.filter((n) => n.kind === "person").forEach((n) => { const s = n.id.split(" ").pop(); personSurnames.set(s, (personSurnames.get(s) || 0) + 1); });
-  function cxFor(n) {
-    const pats = [n.id];
-    if (n.label && n.label !== n.id) pats.push(n.label);
-    if (n.kind === "person") {
-      const sur = n.id.split(" ").pop();
-      if (personSurnames.get(sur) === 1) pats.push(sur);
-    }
-    const res = pats.map((p) => new RegExp("\\b" + p.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b"));
-    return D.contradictions.filter((c) => {
-      let txt = c.topic + " " + c.sides.join(" ") + " " + c.status;
-      if (n.id === "Jensen Huang") return /\bJensen\b/.test(txt) || /\bHuang\b/.test(txt.replace(/Alice Huang|Huang Le/g, ""));
-      return res.some((re) => re.test(txt));
-    });
-  }
+  // people and organizations who appear in at least two disputes, for the "About" filter
+  const cxActors = () => D.nodes.map((n) => [n, cxFor(n).length]).filter(([, k]) => k >= 2).sort((a, b) => b[1] - a[1]);
   function renderContradictions() {
     const q = $("#cx-search").value.trim().toLowerCase();
     const st = $("#cx-status").value;
+    const who = $("#cx-actor");
+    if (who && who.options.length <= 1) who.insertAdjacentHTML("beforeend", cxActors().map(([n, k]) => `<option value="${esc(n.id)}">${esc(n.label)} (${k})</option>`).join(""));
+    if (who && state.cxActor !== undefined && who.value !== state.cxActor) who.value = state.cxActor || "";
+    const actor = who && who.value ? nodesById.get(who.value) : null;
+    const counts = {};
+    D.contradictions.forEach((c) => (counts[c.status_kind] = (counts[c.status_kind] || 0) + 1));
+    const order = ["open", "resolved", "corrected", "internal error"];
+    $("#cx-tally").innerHTML = `<div class="tally" role="img" aria-label="${D.contradictions.length} disputes: ${order.filter((k) => counts[k]).map((k) => `${counts[k]} ${STATUS_LABEL[k].toLowerCase()}`).join(", ")}.">${order.map((k) => `<span class="unit ${k.replace(/\s+/g, "-")}"></span>`.repeat(counts[k] || 0)).join("")}</div>
+      <p class="tally-key">${order.filter((k) => counts[k]).map((k) => `<span><span class="unit ${k.replace(/\s+/g, "-")}" aria-hidden="true"></span><strong>${counts[k]}</strong> ${esc(STATUS_LABEL[k].toLowerCase())}</span>`).join("")}</p>`;
     let list = D.contradictions;
     if (st) list = list.filter((c) => c.status_kind === st);
+    if (actor) { const mine = new Set(cxFor(actor).map((c) => c.id)); list = list.filter((c) => mine.has(c.id)); }
     if (q) list = list.filter((c) => (c.topic + " " + c.sides.join(" ") + " " + c.id).toLowerCase().includes(q));
-    $("#cx-count").textContent = `${list.length} of ${D.contradictions.length} contradictions`;
-    $("#cx-list").innerHTML = list.map((c) => cxCard(c, false)).join("");
-    return;
-    $("#cx-list").innerHTML = list.map((c) => `<article class="card cx-card" id="cx-${esc(c.id)}">
-      <div class="row"><span class="pill ${c.status_kind === "open" ? "warn" : ""}">${esc(c.status_kind)}</span><span>${esc(c.id)}</span></div>
-      <h3>${esc(c.topic)}</h3>
-      <div class="sides">${c.sides.map((s, i) => `<div class="side"><span class="lab">${L[i]}</span>${glossify(tagify(s))}</div>`).join("")}</div>
-      ${c.status_kind !== "open" || c.status.length > 6 ? `<p class="meta"><strong>Status:</strong> ${tagify(c.status)}</p>` : ""}
-      ${c.related.length ? `<div class="chips">Events: ${c.related.map((id) => eventsById.has(id) ? `<button type="button" class="chip" data-open-event="${esc(id)}">${esc(id)}</button>` : `<span class="chip theme">${esc(id)}</span>`).join("")}</div>` : ""}
-      <p class="meta">From: ${esc(c.origin)}</p></article>`).join("");
+    $("#cx-count").textContent = `${list.length} of ${D.contradictions.length} disputes${actor ? ` about ${actor.label}` : ""}`;
+    $("#cx-list").innerHTML = list.map((c) => cxCard(c, false)).join("") || '<p class="meta">No disputes match.</p>';
   }
 
+  // ------------------------------------------------------------ who's who
+  const SUBJECT = "Nvidia"; // the company the site is about; left out of "who comes up most"
+  const relCount = new Map();
+  edges.forEach((e) => { relCount.set(e.source, (relCount.get(e.source) || 0) + 1); relCount.set(e.target, (relCount.get(e.target) || 0) + 1); });
+  const TIE_GROUPS = [
+    ["With government", ["government_contact", "political", "regulatory", "government"]],
+    ["Lawsuits and legal", ["legal", "litigation_counterparty"]],
+    ["Work and career", ["employment", "career", "professional"]],
+    ["Money and ownership", ["financial", "ownership"]],
+    ["Business and products", ["commercial", "supply", "supply_chain", "product_presence", "diversion", "weapons_end_use"]],
+  ];
+  const INTERNAL_NOTE = /forbidden|edge|node|drawn|spell|data|row\b|merge/i;
+  function roleLine(n) {
+    const first = (n.note || "").split(/(?<=\.)\s/)[0].replace(/\.$/, "");
+    if (first && !INTERNAL_NOTE.test(first) && first.length <= 90) return first;
+    return groupName[n.group] || "";
+  }
+  const tieLine = (e) => `<span class="tie-line ${e.contested ? "CON" : esc(e.grade)}" aria-hidden="true"></span>`;
+  const tieGradeText = (e) => (e.contested ? "Contested" : GRADE_NAME[e.grade] || e.grade);
+  function bestTie(n) {
+    const rank = { DOC: 0, REP: 1, INF: 2, SPEC: 3 };
+    return edges.filter((e) => e.source === n.id || e.target === n.id).sort((a, b) => (rank[a.grade] - rank[b.grade]) || String(b.start).localeCompare(String(a.start)))[0];
+  }
+  function actorCard(n) {
+    const t = bestTie(n);
+    return `<li class="ac-card" style="--side:var(--g-${esc(n.group)})">
+      <div class="ac-who">${mono(n)}<div><h4>${esc(n.label)}</h4><p class="meta">${esc(roleLine(n))}</p></div></div>
+      ${t ? `<p class="ac-line">${t.sentence ? esc(t.sentence) : edgeLine(t)}</p><div class="meta-row">${badge(t.grade)}${srcFirst(t.basis_ids)}</div>` : `<p class="ac-line">Named in ${n.events} records, but no source yet ties ${n.kind === "person" ? "them" : "it"} directly to another name here.</p>`}
+      <dl class="ac-counts"><div><dt>Records</dt><dd>${n.events}</dd></div><div><dt>Sourced ties</dt><dd>${relCount.get(n.id) || 0}</dd></div><div><dt>Disputed accounts</dt><dd>${cxFor(n).length}</dd></div></dl>
+      <button type="button" class="link-btn" data-ac-profile="${esc(n.id)}">See ${n.kind === "person" ? "their" : "its"} ties and disputes</button></li>`;
+  }
+  function profile(n) {
+    const mine = edges.filter((e) => e.source === n.id || e.target === n.id);
+    const used = new Set();
+    const groups = TIE_GROUPS.map(([title, classes]) => { const l = mine.filter((e) => classes.includes(e.class)); l.forEach((e) => used.add(e.id)); return [title, l]; });
+    const other = mine.filter((e) => !used.has(e.id)); if (other.length) groups.push(["Other ties", other]);
+    const byDate = (a, b) => String(a.start || "9").localeCompare(String(b.start || "9"));
+    const cx = cxFor(n);
+    const evs = nodeEvents(n.id);
+    const dated = mine.filter((e) => e.start);
+    return `<div class="ac-prof-head">${mono(n, "lg")}<div><p class="eyebrow">Profile · ${esc(groupName[n.group])}</p><h3>${esc(n.label)}</h3>${n.note && !INTERNAL_NOTE.test(n.note) ? `<p class="sec-lede">${esc(n.note)}</p>` : ""}
+        <div class="btn-row"><button type="button" class="btn" data-node="${esc(n.id)}">Show on the map</button><a class="btn" href="#timeline" data-tl-node="${esc(n.id)}">${evs.length} records on the timeline</a></div></div></div>
+      <div class="tie-key"><strong>How to read a tie</strong>${["DOC", "REP", "INF", "CON"].map((g) => `<span><span class="tie-line ${g}" aria-hidden="true"></span>${g === "CON" ? "Contested" : GRADE_NAME[g]}</span>`).join("")}<span>${srcSvg("filing")} filing ${srcSvg("news")} news report ${srcSvg("statement")} statement</span></div>
+      ${mine.length ? `<p class="meta">${mine.length} sourced tie${mine.length === 1 ? "" : "s"}${dated.length ? `, dated ${esc(fmtStart(dated.map((e) => e.start).sort()[0]))} to ${esc(fmtStart(dated.map((e) => e.start).sort().pop()))}` : ""}.</p>
+      <div class="tie-groups">${groups.filter(([, l]) => l.length).map(([title, l]) => `<section class="tie-group"><h4>${esc(title)} <span class="meta">${l.length}</span></h4><ul>${l.slice().sort(byDate).map((e) => `<li class="tie">${tieLine(e)}<button type="button" class="tie-text" data-edge="${esc(e.id)}"><span class="sr-only">${esc(tieGradeText(e))}: </span>${esc(e.sentence || `${lab(e.source)} ${e.relation} ${lab(e.target)}`)}</button>${srcFirst(e.basis_ids)}<span class="tie-when">${esc(e.end && e.end !== e.start ? fmtEdgeDate(e.start, e.end) : fmtStart(e.start))}</span></li>`).join("")}</ul></section>`).join("")}</div>`
+        : `<p class="callout soft">Named in ${n.events} records, but no source yet ties ${n.kind === "person" ? "them" : "it"} directly to another name here.</p>`}
+      ${cx.length ? `<h4 class="ac-sub">Where accounts of ${esc(n.label)} don't match <span class="meta">${cx.length}</span></h4>
+        <ul class="cx-rows">${cx.slice(0, 5).map((c) => `<li>${statusMark(c.status_kind)}<a href="#contradictions" data-cx-actor="${esc(n.id)}" data-cx-id="${esc(c.id)}">${esc(c.topic)}</a><span class="meta">${c.sides.length} accounts</span></li>`).join("")}</ul>
+        ${cx.length > 5 ? `<a href="#contradictions" class="link-btn" data-cx-actor="${esc(n.id)}">All ${cx.length} disputes about ${esc(n.label)}</a>` : ""}` : ""}`;
+  }
   function renderActors() {
     const q = $("#ac-search").value.trim().toLowerCase();
-    const relCount = new Map();
-    edges.forEach((e) => { relCount.set(e.source, (relCount.get(e.source) || 0) + 1); relCount.set(e.target, (relCount.get(e.target) || 0) + 1); });
+    const groups = D.groups.map((g) => [g, D.nodes.filter((n) => n.group === g.id)]).filter(([, l]) => l.length).sort((a, b) => b[1].length - a[1].length);
+    const total = D.nodes.length;
+    const top = D.nodes.filter((n) => n.id !== SUBJECT).slice().sort((a, b) => b.events - a.events).slice(0, 7);
+    if (!state.acProfile || !nodesById.has(state.acProfile)) {
+      state.acProfile = D.nodes.filter((n) => n.kind === "person").slice().sort((a, b) => (relCount.get(b.id) || 0) - (relCount.get(a.id) || 0))[0].id;
+    }
+    $("#ac-top").innerHTML = `<div class="ac-hero"><div class="sec-head"><p class="eyebrow">Who's who</p>
+        <h2 id="ac-h">${total} names appear in these records. Start with the ${top.length} who come up most.</h2>
+        <p class="sec-lede">People here are tied to each other only by a court filing, a government record or news reporting, and every tie says which. No one is linked just for showing up in the same story.</p></div>${photoFig("actors")}</div>
+      <section class="ac-sides" aria-labelledby="ac-sides-h"><div class="ac-sides-head"><h3 id="ac-sides-h">Which side of the story they're on</h3><p class="meta">All ${total}, one block per name. Choose a side to list only them below.</p></div>
+        <div class="sides-bar" role="group" aria-label="Filter the list by side">${groups.map(([g, l]) => `<button type="button" data-ac-group="${esc(g.id)}" aria-pressed="${state.acGroup === g.id}" aria-label="${esc(g.name)}: ${l.length}" style="flex:${l.length} 1 0;background:var(--g-${esc(g.id)})"></button>`).join("")}</div>
+        <ul class="sides-key">${groups.map(([g, l]) => `<li><button type="button" data-ac-group="${esc(g.id)}" aria-pressed="${state.acGroup === g.id}"><span class="dot" style="background:var(--g-${esc(g.id)})"></span>${esc(g.name)}<strong>${l.length}</strong></button></li>`).join("")}</ul></section>
+      <section class="ac-seven" aria-labelledby="ac-seven-h"><h3 id="ac-seven-h">The ${top.length} who come up most</h3><p class="meta">Ranked by how many records name them, ${esc(SUBJECT)} itself aside. A circle is a person; a square is an organization.</p>
+        <ol class="ac-cards">${top.map(actorCard).join("")}</ol></section>
+      <section class="ac-profile" id="ac-profile" aria-live="polite" tabindex="-1">${profile(nodesById.get(state.acProfile))}</section>`;
     const fam = (D.family || []).filter((f) => !q || Object.values(f).join(" ").toLowerCase().includes(q));
     const rank = (v) => /^yes/i.test(v) ? 0 : /indirect|competitor/i.test(v) ? 1 : 2;
     const grades = (g) => (g || "").split("/").map((x) => x.trim()).filter((x) => GRADE_NAME[x]).map(badge).join(" ");
@@ -694,12 +870,21 @@
         ${f.federal_action_reported ? `<dt>Federal action reported</dt><dd>${esc(f.federal_action_reported)}</dd>` : ""}
         ${f.notes ? `<dt>Notes</dt><dd>${tagify(f.notes)}</dd>` : ""}</dl>
         <div class="src">${grades(f.confidence)} ${esc(f.source)}${safeUrl(f.source_url) ? ` · <a href="${esc(f.source_url)}" rel="noopener noreferrer" target="_blank">link</a>` : ""}</div></div>`).join("")}</div></details>` : "";
-    $("#ac-list").innerHTML = famHtml + D.groups.map((g) => {
-      const ns = D.nodes.filter((n) => n.group === g.id && (!q || (n.id + " " + n.label).toLowerCase().includes(q))).sort((a, b) => b.events - a.events || a.id.localeCompare(b.id));
+    const maxEv = Math.max(...D.nodes.filter((n) => n.id !== SUBJECT).map((n) => n.events), 1);
+    const LIMIT = 6;
+    const list = groups.filter(([g]) => !state.acGroup || g.id === state.acGroup).map(([g, l]) => {
+      const ns = l.filter((n) => !q || (n.id + " " + n.label + " " + (n.note || "")).toLowerCase().includes(q)).sort((a, b) => b.events - a.events || a.label.localeCompare(b.label));
       if (!ns.length) return "";
-      return `<section class="actor-group"><h3><span class="dot" style="background:var(--g-${g.id})"></span>${esc(g.name)} <span class="meta">(${ns.length})</span></h3>
-        <div class="actor-grid">${ns.map((n) => `<button type="button" class="actor-btn" data-node="${esc(n.id)}">${esc(n.label)}<small>${n.events} event${n.events === 1 ? "" : "s"} · ${relCount.get(n.id) || 0} drawn relationship${(relCount.get(n.id) || 0) === 1 ? "" : "s"}</small></button>`).join("")}</div></section>`;
+      const open = q || state.acGroup === g.id || state.acOpen.has(g.id);
+      const shown = open ? ns : ns.slice(0, LIMIT);
+      return `<section class="actor-group"><h4><span class="dot" style="background:var(--g-${esc(g.id)})"></span>${esc(g.name)} <span class="meta">${ns.length}</span></h4>
+        <div class="table-scroll"><table class="data ac-table"><thead><tr><th scope="col">Name</th><th scope="col">Who they are</th><th scope="col">Records</th><th scope="col" class="num">Ties</th><th scope="col" class="num">Disputed</th></tr></thead><tbody>
+        ${shown.map((n) => { const k = cxFor(n).length; return `<tr><th scope="row"><button type="button" class="link-btn" data-ac-profile="${esc(n.id)}">${esc(n.label)}</button></th><td>${esc(roleLine(n))}</td><td><span class="ev-bar"><span style="width:${Math.max(4, Math.round((Math.min(n.events, maxEv) / maxEv) * 120))}px;background:var(--g-${esc(g.id)})" aria-hidden="true"></span>${n.events}</span></td><td class="num">${relCount.get(n.id) || 0}</td><td class="num">${k || "—"}</td></tr>`; }).join("")}
+        </tbody></table></div>
+        ${ns.length > shown.length ? `<button type="button" class="link-btn" data-ac-open="${esc(g.id)}">Show all ${ns.length}</button>` : ""}</section>`;
     }).join("");
+    $("#ac-filter-note").innerHTML = state.acGroup ? `Showing ${esc(groupName[state.acGroup])} only. <button type="button" class="link-btn" data-ac-group="${esc(state.acGroup)}">Show every side</button>` : "";
+    $("#ac-list").innerHTML = famHtml + (list || '<p class="meta">No names match.</p>');
   }
 
   function renderAbout() {
@@ -775,14 +960,14 @@
   function renderStart() {
     const F = D.front;
     if (!F) { $("#view-start").innerHTML = ""; return; }
-    const ids = (list, cls) => (list || []).map((id) => `<button type="button" class="code${cls ? " " + cls : ""}" data-open-event="${esc(id)}" aria-label="Open record ${esc(id)}">${esc(id)}</button>`).join("");
+    const ids = (list, cls) => srcChips(list, cls);
     const meta = (grade, contested, evs, cls) => `<div class="meta-row">${grade ? badge(grade) : ""}${contested ? '<span class="badge CONTESTED">Contested</span>' : ""}${ids(evs, cls)}</div>`;
     const qIndex = (id) => F.questions.findIndex((q) => q.id === id);
     const arrow = '<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>';
     const down = '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12l7 7 7-7"/></svg>';
     const C = F.chips;
     const chips = C ? `<section id="s-chips" class="band" aria-labelledby="chips-h"><div class="wrap">
-      <div class="sec-head"><h2 id="chips-h">${esc(C.title)}</h2><p class="sec-lede">${esc(C.lede)}</p></div>
+      <div class="sec-split"><div class="sec-head"><h2 id="chips-h">${esc(C.title)}</h2><p class="sec-lede">${esc(C.lede)}</p></div>${photoFig("chips")}</div>
       <div class="chip-panels">${C.groups.map((g) => { const dark = g.scope === "nvidia"; return `<div class="chip-panel ${dark ? "dark" : "general"}">
         <div class="panel-head"><span class="tag ${dark ? "tag-nvidia" : "tag-general"}">${dark ? "Nvidia" : "Not Nvidia"}</span><h3>${esc(dark ? "The most powerful kind" : "Chips in general")}</h3>${g.intro ? `<p>${esc(g.intro)}</p>` : ""}</div>
         <ul>${g.items.map((it) => `<li><p>${esc(it.text)}</p>${meta(it.grade, it.contested, it.events, dark ? "on-dark" : "")}</li>`).join("")}</ul></div>`; }).join("")}</div>
@@ -790,7 +975,7 @@
     </div></section>` : "";
     const callout = (c) => c ? `<div class="s-callout ${esc(c.kind)}"><p class="s-callout-label">${esc(c.label)}</p><p class="s-callout-text">${esc(c.text)}${c.events && c.events.length ? " " + ids(c.events, c.kind === "separate" ? "on-dark" : "") : ""}</p></div>` : "";
     const stakes = `<section id="s-stakes" class="band panel-bg" aria-labelledby="stakes-h"><div class="wrap">
-      <h2 id="stakes-h">${esc(F.stakes_title || "How it reaches you")}</h2>
+      <div class="sec-split"><div class="sec-head"><h2 id="stakes-h">${esc(F.stakes_title || "How it reaches you")}</h2>${(window.NV_PHOTOS || {}).stakes ? `<p class="sec-lede">${esc(window.NV_PHOTOS.stakes.lede)}</p>` : ""}</div>${photoFig("stakes")}</div>
       <div class="stake-grid">${F.stakes.map((s) => { const qi = s.question ? qIndex(s.question) : -1; return `<article class="stake${s.wide ? " wide" : ""}">
         <h3>${esc(s.title)}</h3>
         <p class="stake-lead">${esc(s.lead || s.text || "")}</p>
@@ -893,6 +1078,7 @@
   $("#tl-search").addEventListener("input", () => renderTimeline());
   $("#cx-search").addEventListener("input", () => renderContradictions());
   $("#cx-status").addEventListener("change", () => renderContradictions());
+  $("#cx-actor").addEventListener("change", (e) => { state.cxActor = e.target.value; renderContradictions(); });
   $("#ac-search").addEventListener("input", () => renderActors());
   let rt; window.addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(() => { if (state.view === "map") drawStrip(); }, 150); });
 
