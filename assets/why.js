@@ -6,18 +6,18 @@
    - Say who reported it when it isn't a document ("the NYT reports", "a senator says").
    - No adding up dollar figures. No word that implies wrongdoing a source doesn't state.
    - Keys are actor ids as they appear in data/nodes.json. A name with no entry falls back to its strongest sourced tie.
-   STATUS: first drafts by Sage, Dec 4 2026. Steph to rewrite before publishing. */
+   STATUS: Jensen Huang and Commerce/BIS rewritten by Steph, Dec 4 2026; the rest are Sage's drafts, approved by Steph. */
 window.NV_WHY = {
   "Jensen Huang": {
-    text: "Runs Nvidia. On Dec 3 he answered senators' questions about Nvidia chips reaching China, a $25 million gift to the White House ballroom, and his relationship with Alice Huang.",
-    sources: ["E257", "H012", "H011"],
+    text: "CEO of Nvidia. Resigned. Reinstated 11 days later. Your 401(k) rode along. On Dec 3, under oath: chips in China. $25 million for a White House ballroom. Alice Huang.",
+    sources: ["E187", "E227", "S004", "E256", "H012", "H011"],
   },
   "Donald Trump": {
     text: "Approved Nvidia's chip sales to China with a cut going to the US government. The NYT reports his accounts bought Nvidia stock at least 80 times since January 2025.",
     sources: ["E088", "TR020"],
   },
   "Commerce/BIS": {
-    text: "The Commerce Dept. office that decides which chips can be sold abroad. It blacklisted Megaspeed in November 2026; a senator says it had already approved $4 billion of Megaspeed's purchases.",
+    text: "BIS, the Bureau of Industry and Security, is the Commerce Dept. office that decides which chips are eligible for export. In November '26 it blacklisted Megaspeed from receiving chips, but a senator says it had already approved $4 billion worth of Nvidia chip sales to Megaspeed.",
     sources: ["E230", "E226"],
   },
   "Megaspeed International": {
