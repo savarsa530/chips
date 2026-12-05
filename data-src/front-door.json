@@ -450,7 +450,7 @@
      {
       "text": "Ukraine's intelligence service says nearly 60% of the parts it has found in Russian and Iranian-designed weapons come from companies headquartered in the US. That means US companies, not necessarily US factories.",
       "grade": "REP",
-      "contested": true,
+      "caveat": "\"Headquartered in the US\" isn't the same as \"made in the US,\" and the article describes the count two different ways.",
       "events": [
        "HK012",
        "HK011"
@@ -478,9 +478,9 @@
       ]
      },
      {
-      "text": "About 9 in 10 graphics cards sold for desktop computers are Nvidia's.",
+      "text": "About 9 in 10 graphics cards shipped for desktop computers are Nvidia's.",
       "grade": "REP",
-      "contested": true,
+      "caveat": "This counts cards shipped, not money spent. One headline said 94%; the reports say about 90%.",
       "events": [
        "HK003"
       ]

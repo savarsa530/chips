@@ -15,10 +15,11 @@
   "basis_text": [],
   "status": "withdrawn",
   "origin": "verification/proposed-edges.csv",
-  "note": "Links Lead 3 (server makers) to Lead 4 if amended complaint confirms | WITHDRAWN: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not.",
+  "note": "Withdrawn: the lawsuit, read in full, doesn't mention Supermicro or Dell.",
+  "research_note": "Links Lead 3 (server makers) to Lead 4 if amended complaint confirms | WITHDRAWN: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia gave Supermicro a compliance assurance (withdrawn)",
-  "excluded_reason": "Withdrawn by the consolidated layer: its condition failed. The amended Kistenmacher complaint (L001/L011, DOC, read in full) does not mention Supermicro or Dell; the Dec 19 2024 anchor is tied to Alice Huang. P005 stays as an event; this edge does not."
+  "excluded_reason": "Withdrawn: Withdrawn: the lawsuit, read in full, doesn't mention Supermicro or Dell."
  }
 ]

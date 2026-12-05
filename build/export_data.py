@@ -79,6 +79,52 @@ display = {r["id"]: r["label"] for r in read_opt("display-names.csv")}
 sentences = {r["edge_id"]: r["sentence"] for r in read_opt("edge-sentences.csv")}
 glossary = [{"term": r["term"], "meaning": r["meaning"]} for r in read_opt("glossary.csv")]
 
+# Public wording (hand-kept). The public page shows these; the original research
+# wording stays in each record's "research" field, which the page never displays.
+public_ev = {r["id"]: r for r in read_opt("public-events.csv")}
+public_cx = {r["cx_id"]: r for r in read_opt("public-contradictions.csv")}
+public_edge_note = {r["edge_id"]: r["note"] for r in read_opt("public-edge-notes.csv")}
+public_family = {r["entity"]: r for r in read_opt("public-family.csv")}
+
+# Source lines: research shorthand turned into plain words. Applied only when a
+# record has no hand-written public source.
+_SRC_RULES = [
+    (re.compile(r"\s*\(original report gap #\d+\)"), ""),
+    (re.compile(r"\s*[;,]?\s*\((?:via )?original report\)"), ""),
+    (re.compile(r"\s*;\s*original report\b"), ""),
+    (re.compile(r"^\s*Reporting summarized in original report\s*$"), "News reports (outlet not recorded in our research file)"),
+    (re.compile(r"^\s*Reporting\s*$"), "News reports (outlet not recorded in our research file)"),
+    (re.compile(r"^\s*Reporting\s*;\s*"), "News reports; "),
+    (re.compile(r"\s*\[(?:DOC|REP|INF|SPEC)[^\]]*\]"), ""),
+    (re.compile(r"\bLongscribe\s+(\d+:\d\d)(?:-\d+:\d\d)?"), r"machine transcript of the hearing video (Longscribe), at \1"),
+    (re.compile(r"\bCBS\s+(\d{1,2}:\d\d)(?:-\d{1,2}:\d\d)?\s*([ap])m\b"), r"CBS live blog (\1 \2.m.)"),
+    (re.compile(r"\bTechPolicy\.Press auto-generated transcript\b"), "TechPolicy.Press automatic transcript"),
+    (re.compile(r"¶¶\s*"), "paragraphs "), (re.compile(r"¶\s*"), "paragraph "),
+    (re.compile(r"\(Doc\. (\d+)\)"), r"(court document \1)"),
+    (re.compile(r"\bWSJ\b"), "The Wall Street Journal"), (re.compile(r"\bNYT\b"), "The New York Times"),
+    (re.compile(r"\bFT\b"), "Financial Times"), (re.compile(r"\bWaPo\b"), "The Washington Post"),
+    (re.compile(r"\bSCMP\b"), "South China Morning Post"), (re.compile(r"\bOCA\b"), "OpenClassActions"),
+    (re.compile(r"\bFR (\d{4}-\d+)"), r"Federal Register \1"),
+]
+
+
+_OUTLETS = [(re.compile(r"\bWSJ\b"), "The Wall Street Journal"), (re.compile(r"\bNYT\b"), "The New York Times"),
+            (re.compile(r"\bWaPo\b"), "The Washington Post"), (re.compile(r"\bSCMP\b"), "South China Morning Post")]
+
+
+def plain_outlets(s):
+    """Spell out newspaper abbreviations in text that has no hand-written public version."""
+    for rx, rep in _OUTLETS:
+        s = rx.sub(rep, s or "")
+    return re.sub(r"\b([Tt]he) The (Wall|New|Washington)", r"\1 \2", s)
+
+
+def plain_source(s):
+    s = s or ""
+    for rx, rep in _SRC_RULES:
+        s = rx.sub(rep, s)
+    return re.sub(r"\s{2,}", " ", s).strip(" ;,")
+
 
 def canon(name):
     name = name.strip()
@@ -91,6 +137,10 @@ def canon(name):
 # ---------------------------------------------------------------- themes
 themes = [{"id": r["theme_id"], "name": r["theme_name"], "definition": r["definition"]}
           for r in read_csv(os.path.join(ROOT, "Nvidia scandals themes.csv"))]
+# themes used by newer rows but not in the uploaded themes file get plain names from data-src
+_tids = {t["id"] for t in themes}
+themes += [{"id": r["theme_id"], "name": r["theme_name"], "definition": r["definition"]}
+           for r in read_opt("theme-names.csv") if r["theme_id"] not in _tids]
 
 # ---------------------------------------------------------------- events
 def norm_grade(g):
@@ -100,7 +150,7 @@ def norm_grade(g):
     return g
 
 
-def make_event(r, origin):
+def make_event(r, origin, key=None):
     amt = None
     raw_amt = (r.get("amount_usd_billions") or "").strip()
     if raw_amt:
@@ -108,25 +158,35 @@ def make_event(r, origin):
         amt = {"usd_billions": float(raw_amt), "kind": kind or None}
         report["amounts"].append({"id": r["id"], "usd_billions": float(raw_amt),
                                   "kind": kind or "not stated in source row"})
+    pub = public_ev.get(key or r["id"], {})
+    if amt is not None and pub.get("amount_kind"):
+        amt["research_kind"] = amt["kind"]
+        amt["kind"] = pub["amount_kind"]
+    raw_contested = (r.get("contested", "").strip().upper() == "Y")
+    label = (pub.get("label") or "").strip()
+    if raw_contested and not label:
+        warn(f"event {r['id']} is marked contested but has no label in data-src/public-events.csv")
+        label = "contested"
     return {
         "id": r["id"], "date": r["date"], "precision": r.get("date_precision", ""),
         "thread": r.get("thread", ""), "type": r.get("event_type", ""),
-        "title": r["title"], "desc": r["description"],
+        "title": pub.get("title") or plain_outlets(r["title"]), "desc": pub.get("text") or plain_outlets(r["description"]),
+        "label": label, "label_text": pub.get("label_text", ""), "label_cx": pub.get("cx", ""),
+        "research": {"title": r["title"], "desc": r["description"], "source": r.get("source", ""),
+                     "contested": raw_contested, "source_thread": r.get("source_thread", ""),
+                     "proposal_type": r.get("proposal_type", ""), "flag": r.get("consolidation_flag", ""),
+                     "note": r.get("thread_note", ""), "from": origin},
         "actors": [canon(a) for a in split_list(r["actors"])],
         "actors_as_written": split_list(r["actors"]),
         "themes": split_list(r["themes"]), "amount": amt,
         "grade": norm_grade(r["confidence"]),
-        "contested": (r.get("contested", "").strip().upper() == "Y"),
-        "source": r.get("source", ""), "url": r.get("source_url", ""),
+        "contested": label == "contested", "caveat": label == "caveat",
+        "source": pub.get("source") or plain_source(r.get("source", "")), "url": r.get("source_url", ""),
         "origin": origin,
-        "source_thread": r.get("source_thread", ""),
-        "proposal_type": r.get("proposal_type", ""),
         "modifies": r.get("modifies_id", ""),
         "related": split_list(r.get("related_ids", "")),
         "status": r.get("status", "") or ("dossier" if origin == "dossier" else "active"),
         "superseded_by": r.get("superseded_by", ""),
-        "flag": r.get("consolidation_flag", ""),
-        "note": r.get("thread_note", ""),
     }
 
 
@@ -136,13 +196,14 @@ for r in read_csv(os.path.join(ROOT, "Nvidia scandals events.csv")):
 
 upgrades = {}  # proposals that reuse an existing E id
 for r in read_csv(os.path.join(CONS, "proposed-events-combined.csv")):
+    if r["id"] in events and events[r["id"]]["origin"] == "dossier":
+        # a newer source for a row in the original file; its public wording is keyed "<id>~upgrade"
+        upgrades[r["id"]] = make_event(r, "proposed", key=r["id"] + "~upgrade")
+        continue
     ev = make_event(r, "proposed")
-    if ev["id"] in events and events[ev["id"]]["origin"] == "dossier":
-        upgrades[ev["id"]] = ev
-    else:
-        if ev["id"] in events:
-            warn(f"duplicate proposed id {ev['id']}")
-        events[ev["id"]] = ev
+    if ev["id"] in events:
+        warn(f"duplicate proposed id {ev['id']}")
+    events[ev["id"]] = ev
 
 # extra thread folders not yet in the consolidated layer (read-only)
 for extra in ():  # every thread folder now flows through consolidated/
@@ -163,6 +224,10 @@ for ev in list(events.values()):
     m = ev.get("modifies")
     if m and m in events and m != ev["id"]:
         events[m].setdefault("modified_by", []).append(ev["id"])
+
+_tids = {t["id"] for t in themes}
+for _t in sorted({t for ev in events.values() for t in ev["themes"]} - _tids):
+    warn(f"theme {_t} has no name in data-src/theme-names.csv")
 
 # ---------------------------------------------------------------- nodes
 event_count = Counter()
@@ -189,7 +254,8 @@ for n in sorted(all_names):
     note = meta.get("note") or new_actor_notes.get(n, "")
     nodes[n] = {"id": n, "group": meta["group"], "kind": meta.get("kind", ""),
                 "label": display.get(n, n),
-                "note": note, "events": event_count.get(n, 0), "not_drawn": []}
+                "note": meta.get("public_note") or note, "research_note": note,
+                "events": event_count.get(n, 0), "not_drawn": []}
 
 # Two-Changs check: only one person named Chang is a node, and it is the SDNY co-defendant.
 changs = [n for n in nodes if re.search(r"\bChang\b", n) and nodes[n]["kind"] == "person"]
@@ -295,8 +361,9 @@ for e in edges_raw:
                 "relation": e["relation"].replace("_", " "), "class": e["edge_class"],
                 "start": e["start"], "end": e["end"], "grade": norm_grade(e["confidence"]),
                 "basis_ids": [b for b in basis if id_re.match(b) and b in events],
-                "basis_text": [b for b in basis if not (id_re.match(b) and b in events)],
-                "status": e["status"], "origin": e["origin"], "note": e["note"],
+                "basis_text": [plain_source(b) for b in basis if not (id_re.match(b) and b in events)],
+                "status": e["status"], "origin": e["origin"],
+                "note": public_edge_note.get(e["edge_id"], e["note"]), "research_note": e["note"],
                 "contested": "contested" in e["status"],
                 "dashed_by_origin": e["status"] == "proposed_dashed",
             }
@@ -305,9 +372,9 @@ for e in edges_raw:
                 warn(f"no plain sentence for edge {rec['id']} in data-src/edge-sentences.csv")
             why = None
             if e["status"] == "withdrawn":
-                why = "Withdrawn by the consolidated layer: " + (e["note"].split("WITHDRAWN:")[-1].strip() if "WITHDRAWN:" in e["note"] else e["note"])
+                why = "Withdrawn: " + (public_edge_note.get(e["edge_id"]) or (e["note"].split("WITHDRAWN:")[-1].strip() if "WITHDRAWN:" in e["note"] else e["note"]))
             elif frozenset((s, t)) in pair_block:
-                why = "On the do-not-draw list: " + pair_block[frozenset((s, t))]
+                why = "Ruled out: " + pair_block[frozenset((s, t))]
             if not why and frozenset((s, t)) in lead_pairs:
                 rec["missing"] = lead_pairs[frozenset((s, t))]
                 rec["unproven"] = True
@@ -371,9 +438,17 @@ for r in read_csv(os.path.join(CONS, "contradictions.csv")):
     st_kind = ("resolved" if st.upper().startswith("RESOLVED") else
                "corrected" if "correct" in st.lower() and not st.lower().startswith("open") else
                "internal error" if "internal" in st.lower() else "open")
-    cx.append({"id": r["cx_id"], "topic": r["topic"], "sides": sides,
+    pub = public_cx.get(r["cx_id"])
+    if pub:
+        psides = [x for x in (pub["side_a"], pub["side_b"], pub.get("side_c", "")) if x and x.strip()]
+    else:
+        warn(f"contradiction {r['cx_id']} has no public wording in data-src/public-contradictions.csv")
+    cx.append({"id": r["cx_id"], "topic": pub["topic"] if pub else r["topic"],
+               "sides": psides if pub else sides,
                "related": [x for x in split_list(r["related_ids"])],
-               "status": st, "status_kind": st_kind, "origin": r["origin"]})
+               "status": pub["status"] if pub else st, "status_kind": st_kind,
+               "public": not (pub and pub.get("visibility") == "research-only"),
+               "research": {"topic": r["topic"], "sides": sides, "status": st, "origin": r["origin"]}})
 
 # ---------------------------------------------------------------- write
 # front door (hand-kept wording); every id it names must exist and be drawable
@@ -410,7 +485,12 @@ family = []
 _fp = os.path.join(ROOT, "trump/family-entities.csv")
 if os.path.exists(_fp):
     for r in read_csv(_fp):
-        family.append({k: (r.get(k) or "").strip() for k in ("entity", "family_member", "role", "sector", "nvidia_link", "nvidia_link_type", "federal_action_reported", "confidence", "source", "source_url", "notes")})
+        f = {k: (r.get(k) or "").strip() for k in ("entity", "family_member", "role", "sector", "nvidia_link", "nvidia_link_type", "federal_action_reported", "confidence", "source", "source_url", "notes")}
+        pf = public_family.get(f["entity"], {})
+        f["research"] = {"source": f["source"], "notes": f["notes"]}
+        if pf.get("notes"): f["notes"] = pf["notes"]
+        f["source"] = pf.get("source") or plain_source(f["source"])
+        family.append(f)
 ev_list = sorted(events.values(), key=lambda e: (e["date"], e["id"]))
 dates = [e["date"] for e in ev_list if e["date"]]
 groups = [

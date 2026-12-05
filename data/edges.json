@@ -17,6 +17,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "Shareholder of record per press reading of corporate records",
+  "research_note": "Shareholder of record per press reading of corporate records",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Huang Le Ltd owned Megaspeed on paper"
@@ -38,6 +39,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "Bloomberg/HK01; no registry or BVI beneficial-owner record seen",
+  "research_note": "Bloomberg/HK01; no registry or BVI beneficial-owner record seen",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Alice Huang controls Huang Le Ltd"
@@ -59,6 +61,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Huang Le Ltd sold Megaspeed to Swiftdata"
@@ -80,6 +83,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "Sole director/shareholder per Mothership/CNA; ultimate control undetermined per C4ADS (secondhand)",
+  "research_note": "Sole director/shareholder per Mothership/CNA; ultimate control undetermined per C4ADS (secondhand)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tan Yong Pong is Swiftdata's sole director and shareholder"
@@ -101,6 +105,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "Named as parent on Entity List per RecordOwl",
+  "research_note": "Named as parent on Entity List per RecordOwl",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Swiftdata owns Megaspeed"
@@ -121,7 +126,8 @@
   ],
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
-  "note": "MHA: remained CEO/chair/'key controller' after the sale; contested by Megaspeed's own account | Contested end date: on paper Nov 2023; Megaspeed says Aug 30 2025 (CX-NEW-05).",
+  "note": "Singapore's Home Affairs Ministry says she stayed CEO, chair and key controller after the sale. On paper she left in November 2023; Megaspeed says Aug 30, 2025. See the dispute \"When did Alice Huang leave Megaspeed?\"",
+  "research_note": "MHA: remained CEO/chair/'key controller' after the sale; contested by Megaspeed's own account | Contested end date: on paper Nov 2023; Megaspeed says Aug 30 2025 (CX-NEW-05).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Alice Huang kept control of Megaspeed after the sale, per Singapore's home affairs ministry"
@@ -143,6 +149,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Megaspeed is Speedmatrix's parent company"
@@ -164,6 +171,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Speedmatrix pledged assets to Apex Enterprise Solutions"
@@ -185,6 +193,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "18 MW",
+  "research_note": "18 MW",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Speedmatrix rented data-center space from DayOne"
@@ -206,6 +215,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Malaysia's trade ministry never cleared Megaspeed"
@@ -226,7 +236,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
-  "note": "Dossier currently has no Malaysia government node",
+  "note": "The map doesn't yet show Malaysia's government as its own entry.",
+  "research_note": "Dossier currently has no Malaysia government node",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Malaysia's trade ministry asked the US Commerce Dept. for a list of importers"
@@ -248,6 +259,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Mark Kistenmacher sued Nvidia (shareholder class action)"
@@ -269,6 +281,7 @@
   "status": "proposed",
   "origin": "verification/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Flor Angela Vanegas sued Tim Teter on Nvidia's behalf (derivative suit)"
@@ -292,7 +305,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
-  "note": "Personal brokerage accounts; White House says third-party managed, index-replicating. Holding size disputed (TR008).",
+  "note": "Personal brokerage accounts. The White House says outside managers run them, copying stock indexes. How much he holds is disputed.",
+  "research_note": "Personal brokerage accounts; White House says third-party managed, index-replicating. Holding size disputed (TR008).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump holds Nvidia shares"
@@ -316,6 +330,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Latest disclosed trade Sept 24 2026. Nothing disclosed yet for Oct-Nov.",
+  "research_note": "Latest disclosed trade Sept 24 2026. Nothing disclosed yet for Oct-Nov.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump's accounts traded Nvidia shares"
@@ -338,7 +353,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
-  "note": "15% H20 deal, 25% H200 deal, Proclamation 11,002 tariff (DOC).",
+  "note": "The 15% H20 deal, the 25% H200 deal, and the tariff in Proclamation 11,002.",
+  "research_note": "15% H20 deal, 25% H200 deal, Proclamation 11,002 tariff (DOC).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump set the terms for Nvidia's chip exports to China"
@@ -363,6 +379,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Trump's own account; board says only 'senior levels' of USG.",
+  "research_note": "Trump's own account; board says only 'senior levels' of USG.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump says he pressed Nvidia's board to reinstate its CEO"
@@ -386,6 +403,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Secondhand (Semafor, WSJ, CBS).",
+  "research_note": "Secondhand (Semafor, WSJ, CBS).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "JD Vance is reported to have pressed Nvidia's board to reinstate its CEO"
@@ -408,6 +426,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "$25M ballroom donation; recipient is a White House project, not Trump personally.",
+  "research_note": "$25M ballroom donation; recipient is a White House project, not Trump personally.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia gave $25M to the White House ballroom project (not to Trump personally)"
@@ -430,6 +449,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump gave Jensen Huang an honor"
@@ -450,7 +470,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "gap-closure/gap-findings.md #1",
-  "note": "Indictment ¶13. Chain continues Supermicro -> Nvidia; never Company-1 -> Nvidia.",
+  "note": "Indictment, paragraph 13. The chain runs from Company-1 to Supermicro, then from Supermicro to Nvidia. No source links Company-1 directly to Nvidia.",
+  "research_note": "Indictment ¶13. Chain continues Supermicro -> Nvidia; never Company-1 -> Nvidia.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "\"Company-1\" paid for chip orders that Supermicro placed"
@@ -471,7 +492,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "gap-closure/gap-findings.md #1",
-  "note": "Who at Nvidia handled the orders is gap #1 (open).",
+  "note": "Who at Nvidia handled these orders is not yet known.",
+  "research_note": "Who at Nvidia handled the orders is gap #1 (open).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Supermicro placed chip orders with Nvidia"
@@ -488,11 +510,12 @@
   "grade": "REP",
   "basis_ids": [],
   "basis_text": [
-   "WSJ via Public Citizen (original report gap #8)"
+   "The Wall Street Journal via Public Citizen"
   ],
   "status": "proposed_dashed",
   "origin": "gap-closure/clayton-record.md",
-  "note": "Dashed. Advice to CONTINUE the investigation. Not the same relation as the Trump thread's non-edge (no ODNI in the \"senior levels\" input to reinstate). Both hold; see CX-NEW-21.",
+  "note": "Shown dashed: reported advice to continue the investigation. It is not evidence that the intelligence office took part in the decision to reinstate Huang.",
+  "research_note": "Dashed. Advice to CONTINUE the investigation. Not the same relation as the Trump thread's non-edge (no ODNI in the \"senior levels\" input to reinstate). Both hold; see CX-NEW-21.",
   "contested": false,
   "dashed_by_origin": true,
   "sentence": "Jay Clayton reportedly advised Nvidia's board to continue its investigation"
@@ -514,7 +537,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "gap-closure/clayton-record.md",
-  "note": "Role edge; Clayton later DNI. One node, roles over time.",
+  "note": "As US Attorney in Manhattan. Clayton later became Director of National Intelligence.",
+  "research_note": "Role edge; Clayton later DNI. One node, roles over time.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Jay Clayton's office (as Manhattan US Attorney) unsealed the indictment of Wally Liaw"
@@ -535,7 +559,8 @@
   "basis_text": [],
   "status": "proposed_contested",
   "origin": "gap-closure/gap-findings.md #4",
-  "note": "WSJ and The Information; contested by Reuters records (E239) and Huang (N008).",
+  "note": "Reported by The Wall Street Journal and The Information; disputed by Reuters' review of the records and by Huang.",
+  "research_note": "WSJ and The Information; contested by Reuters records (E239) and Huang (N008).",
   "contested": true,
   "dashed_by_origin": false,
   "sentence": "Megaspeed is reported to have shipped servers to Century Litong (disputed)"
@@ -557,6 +582,7 @@
   "status": "proposed",
   "origin": "gap-closure/gap-findings.md #4",
   "note": "NYT, five sources. Remote access in Johor, not physical diversion.",
+  "research_note": "NYT, five sources. Remote access in Johor, not physical diversion.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Speedmatrix ran chips for Alibaba remotely, from data centers in Malaysia"
@@ -579,7 +605,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "litigation/november-suits-findings.md",
-  "note": "Pleadings quoting press; source article not read.",
+  "note": "The lawsuit quotes press reports; we haven't read the underlying article.",
+  "research_note": "Pleadings quoting press; source article not read.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Megaspeed is reported to have bought chips from Inspur's US arm"
@@ -602,6 +629,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Mark Kistenmacher sued Jensen Huang"
@@ -623,6 +651,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "David D. Lee sued Nvidia (shareholder class action)"
@@ -644,6 +673,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "David D. Lee sued Jensen Huang"
@@ -665,6 +695,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Steve Schnipper sued Jensen Huang on Nvidia's behalf (derivative suit)"
@@ -686,6 +717,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Jessica Berliner sued Tim Teter on Nvidia's behalf (derivative suit)"
@@ -707,6 +739,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Jessica Berliner sued Jensen Huang on Nvidia's behalf (derivative suit)"
@@ -728,6 +761,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Withida Bihan sued Alibaba (shareholder class action)"
@@ -749,6 +783,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "California's Attorney General subpoenaed Nvidia"
@@ -771,6 +806,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "Shared counsel is NOT evidence of Nvidia-Alibaba coordination.",
+  "research_note": "Shared counsel is NOT evidence of Nvidia-Alibaba coordination.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Rosen Law Firm represents Mark Kistenmacher"
@@ -792,6 +828,7 @@
   "status": "proposed",
   "origin": "derived in consolidation from L-rows",
   "note": "Shared counsel is NOT evidence of Nvidia-Alibaba coordination.",
+  "research_note": "Shared counsel is NOT evidence of Nvidia-Alibaba coordination.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Rosen Law Firm represents Withida Bihan"
@@ -813,6 +850,7 @@
   "status": "proposed",
   "origin": "end-use/proposed-edges.csv",
   "note": "20+ years patent/tech litigation before Nvidia",
+  "research_note": "20+ years patent/tech litigation before Nvidia",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter was a partner at Cooley"
@@ -834,6 +872,7 @@
   "status": "proposed",
   "origin": "end-use/proposed-edges.csv",
   "note": "Cooley formed Nvidia in 1993",
+  "research_note": "Cooley formed Nvidia in 1993",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Cooley serves as Nvidia's outside general counsel"
@@ -855,6 +894,7 @@
   "status": "proposed",
   "origin": "end-use/proposed-edges.csv",
   "note": "Buyer on Entity List since 2001",
+  "research_note": "Buyer on Entity List since 2001",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Shaanxi Bosuan sold Nvidia H200 chips to Northwestern Polytechnical University"
@@ -876,6 +916,7 @@
   "status": "proposed",
   "origin": "end-use/proposed-edges.csv",
   "note": "Channel unknown",
+  "research_note": "Channel unknown",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "A Leetop circuit board was found in a Russian V2U drone"
@@ -899,6 +940,7 @@
   "status": "proposed",
   "origin": "end-use/proposed-edges.csv",
   "note": "Embedded product line; Nvidia says no sales in Russia",
+  "research_note": "Embedded product line; Nvidia says no sales in Russia",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia Jetson Orin chips were found in Russian weapons (Nvidia says it does not sell them in Russia)"
@@ -919,7 +961,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
-  "note": "Also corporate secretary; oversees government affairs (WSJ, REP)",
+  "note": "Also corporate secretary; oversees government affairs (reported by The Wall Street Journal).",
+  "research_note": "Also corporate secretary; oversees government affairs (WSJ, REP)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter is Nvidia's general counsel"
@@ -941,6 +984,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "No dates on page",
+  "research_note": "No dates on page",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter sits on the Semiconductor Industry Association board"
@@ -962,6 +1006,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Keating defense at Cooley; Neal now Nvidia lead director",
+  "research_note": "Keating defense at Cooley; Neal now Nvidia lead director",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter and Stephen Neal worked together on a defense at Cooley"
@@ -983,6 +1028,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Akamai v. Limelight, Fed. Cir.",
+  "research_note": "Akamai v. Limelight, Fed. Cir.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter was counsel for Apple on a friend-of-the-court brief"
@@ -1003,7 +1049,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
-  "note": "WSJ says he helped overturn verdict against Qualcomm; client inferred",
+  "note": "The Wall Street Journal says he helped overturn a verdict against Qualcomm; that Qualcomm was his client is our reading.",
+  "research_note": "WSJ says he helped overturn verdict against Qualcomm; client inferred",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter likely represented Qualcomm (inferred from WSJ wording)"
@@ -1025,6 +1072,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Re Singapore detention of Alice Huang; Bloomberg anonymous sources",
+  "research_note": "Re Singapore detention of Alice Huang; Bloomberg anonymous sources",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter called Jeffrey Kessler about Alice Huang's detention in Singapore"
@@ -1046,6 +1094,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Agents declined meeting; forwarded to Kessler",
+  "research_note": "Agents declined meeting; forwarded to Kessler",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter emailed the Commerce agents working the Megaspeed case"
@@ -1067,6 +1116,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "H200 terms call; anonymous sources (Semafor)",
+  "research_note": "H200 terms call; anonymous sources (Semafor)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter lobbied Commerce and other officials on chip-license terms"
@@ -1087,7 +1137,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
-  "note": "Teter's own claim as relayed by Semafor sources; no independent confirmation of the meeting",
+  "note": "Teter's own claim, as relayed by Semafor's sources; nothing independent confirms the meeting.",
+  "research_note": "Teter's own claim as relayed by Semafor sources; no independent confirmation of the meeting",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter claimed he was at a meeting with Donald Trump (his own account; unconfirmed)"
@@ -1109,6 +1160,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Closed-door; transcript not released",
+  "research_note": "Closed-door; transcript not released",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter testified behind closed doors to House Foreign Affairs"
@@ -1130,6 +1182,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Closed-door; transcript not released",
+  "research_note": "Closed-door; transcript not released",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter testified behind closed doors to the House China committee"
@@ -1151,6 +1204,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Co-addressee Brooke Seawell",
+  "research_note": "Co-addressee Brooke Seawell",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Elizabeth Warren wrote to Tim Teter"
@@ -1174,6 +1228,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "All 2026 sales come from the trust",
+  "research_note": "All 2026 sales come from the trust",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter is a trustee of his family trust"
@@ -1198,6 +1253,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Plan adopted May 22 2026; sales Aug 31, Sep 21, Nov 19",
+  "research_note": "Plan adopted May 22 2026; sales Aug 31, Sep 21, Nov 19",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter sold Nvidia shares under a pre-set trading plan"
@@ -1220,6 +1276,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Urged Huang not to hire Alice Huang (Teter per Meeks; Huang says he told Teter)",
+  "research_note": "Urged Huang not to hire Alice Huang (Teter per Meeks; Huang says he told Teter)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter advised Jensen Huang not to hire Alice Huang"
@@ -1241,6 +1298,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "No source says Nvidia sold to Chang Guang directly",
+  "research_note": "No source says Nvidia sold to Chang Guang directly",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Chang Guang Satellite trained a targeting model on Nvidia A800 chips"
@@ -1262,6 +1320,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "China denies",
+  "research_note": "China denies",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Chang Guang Satellite is reported to have sold satellite control to Iran's Revolutionary Guards"
@@ -1283,6 +1342,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Board seat: Kenneth Glueck",
+  "research_note": "Board seat: Kenneth Glueck",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Oracle owns about 15% of the new US TikTok company and holds a board seat"
@@ -1304,6 +1364,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Board seat: Egon Durban",
+  "research_note": "Board seat: Egon Durban",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Silver Lake owns about 15% of the new US TikTok company and holds a board seat"
@@ -1325,6 +1386,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Abu Dhabi state-linked fund; board seat David Scott",
+  "research_note": "Abu Dhabi state-linked fund; board seat David Scott",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "MGX, an Abu Dhabi state-linked fund, owns about 15% of the new US TikTok company"
@@ -1346,6 +1408,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Plus share held via affiliates of ByteDance's existing investors",
+  "research_note": "Plus share held via affiliates of ByteDance's existing investors",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "ByteDance keeps just under 20% of the new US TikTok company"
@@ -1368,6 +1431,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Reportedly cancelled; date disputed",
+  "research_note": "Reportedly cancelled; date disputed",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Oracle leased AI computing to Tencent (reportedly cancelled; the date is disputed)"
@@ -1389,6 +1453,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Aolani Cloud hosts Nvidia B200 chips for ByteDance in Malaysia"
@@ -1410,6 +1475,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "~70% of DayOne revenue",
+  "research_note": "~70% of DayOne revenue",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "ByteDance is the main customer of DayOne's data centers (about 70% of its revenue)"
@@ -1431,6 +1497,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Second-largest client",
+  "research_note": "Second-largest client",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Oracle is DayOne's second-largest data-center customer"
@@ -1452,6 +1519,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "~$45M; anonymous-source reporting; recipient unnamed",
+  "research_note": "~$45M; anonymous-source reporting; recipient unnamed",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Larry Ellison reportedly gave about $45 million to an unnamed pro-Trump nonprofit"
@@ -1473,6 +1541,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "$16M; part to a future library",
+  "research_note": "$16M; part to a future library",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Paramount settled Donald Trump's lawsuit for $16 million, part of it to his future library"
@@ -1494,6 +1563,7 @@
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
   "note": "Amount not reported",
+  "research_note": "Amount not reported",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Oracle sponsors Freedom 250 (amount not reported)"
@@ -1515,6 +1585,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Benefits from earnings; not on investment committee (reported).",
+  "research_note": "Benefits from earnings; not on investment committee (reported).",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Donald Trump Jr. is a partner at the venture firm 1789 Capital"
@@ -1536,6 +1607,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Shared portfolio companies, not ownership of each other.",
+  "research_note": "Shared portfolio companies, not ownership of each other.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "1789 Capital and Nvidia have invested in the same AI companies (not in each other)"
@@ -1557,6 +1629,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "",
+  "research_note": "",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Eric Trump is an officer and investor in American Bitcoin"
@@ -1578,6 +1651,7 @@
   "status": "proposed",
   "origin": "trump/proposed-edges.csv",
   "note": "Unconfirmed; counterparty unnamed in Hut 8 announcement.",
+  "research_note": "Unconfirmed; counterparty unnamed in Hut 8 announcement.",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Hut 8 says Nvidia is expected to lease its Texas data center (unconfirmed)"
@@ -1599,6 +1673,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Custom SoC in Switch 2",
+  "research_note": "Custom SoC in Switch 2",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia makes the custom chip inside the Nintendo Switch 2"
@@ -1620,6 +1695,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Drive AGX Orin in EX90/ES90/EX60 (shipping)",
+  "research_note": "Drive AGX Orin in EX90/ES90/EX60 (shipping)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia car computers are in Volvo's EX90, ES90 and EX60"
@@ -1641,6 +1717,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Two Drive Orin in top SU7 versions (shipping); Chinese automaker",
+  "research_note": "Two Drive Orin in top SU7 versions (shipping); Chinese automaker",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia car computers are in top versions of Xiaomi's SU7"
@@ -1662,6 +1739,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Drive/Orin for driver assistance; Thor for future; Chinese automaker",
+  "research_note": "Drive/Orin for driver assistance; Thor for future; Chinese automaker",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "BYD uses Nvidia car computers for driver assistance"
@@ -1682,7 +1760,8 @@
   "basis_text": [],
   "status": "proposed_dashed",
   "origin": "hooks/proposed-edges.csv",
-  "note": "Planned ('will build'); draw dashed",
+  "note": "Planned, not yet shipping; shown dashed.",
+  "research_note": "Planned ('will build'); draw dashed",
   "contested": false,
   "dashed_by_origin": true,
   "sentence": "Toyota plans to build future driver-assistance systems on Nvidia chips"
@@ -1704,6 +1783,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "DRIVE AV software in CLA",
+  "research_note": "DRIVE AV software in CLA",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Mercedes-Benz uses Nvidia driving software in the CLA"
@@ -1725,6 +1805,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Up to $100B intent; LOI, not finalized per source",
+  "research_note": "Up to $100B intent; LOI, not finalized per source",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Nvidia signed a letter of intent to invest up to $100 billion in OpenAI (not final)"
@@ -1746,6 +1827,7 @@
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
   "note": "Solstice/Equinox at Argonne; cost split unstated",
+  "research_note": "Solstice/Equinox at Argonne; cost split unstated",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "The Energy Department is building its largest AI supercomputer with Nvidia"
@@ -1766,7 +1848,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
-  "note": "Same partnership; Oracle already in Teter/TikTok cluster",
+  "note": "The same Energy Department partnership. Oracle also appears in the TikTok and Teter part of the map.",
+  "research_note": "Same partnership; Oracle already in Teter/TikTok cluster",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "The Energy Department is building its largest AI supercomputer with Oracle"
@@ -1787,7 +1870,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
-  "note": "Arizona wafer; packaging in Taiwan [REP]",
+  "note": "The first Blackwell wafer made in Arizona; final packaging still happens in Taiwan (reported).",
+  "research_note": "Arizona wafer; packaging in Taiwan [REP]",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "TSMC makes Nvidia's chips, including the first US-made wafer in Arizona"
@@ -1808,7 +1892,8 @@
   "basis_text": [],
   "status": "proposed",
   "origin": "hooks/proposed-edges.csv",
-  "note": "Last hop only; upstream source unknown",
+  "note": "Only the last step is known; where the reseller got the chips is unknown.",
+  "research_note": "Last hop only; upstream source unknown",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Shandong Chengxiang Electronic Technology sold restricted Nvidia chips to the Shandong AI Institute (its own supplier is unknown)"

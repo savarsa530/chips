@@ -8,9 +8,13 @@
   "nvidia_link_type": "co-investor with Nvidia in Reflection AI, Skild AI, Crusoe, Ayar Labs, SpaceX",
   "federal_action_reported": "1789-backed firms >$735M federal contracts incl. $620M Pentagon loan to Vulcan Elements (FT)",
   "confidence": "REP",
-  "source": "NYT via GV Wire; Wikipedia",
+  "source": "The New York Times via GV Wire; Wikipedia",
   "source_url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
-  "notes": "AUM conflicts: $861M (2025) vs $3.5B (FT May 2026). See E144, TR018."
+  "notes": "Reports differ on how much money it manages: $861 million (2025) versus $3.5 billion (Financial Times, May 2026).",
+  "research": {
+   "source": "NYT via GV Wire; Wikipedia",
+   "notes": "AUM conflicts: $861M (2025) vs $3.5B (FT May 2026). See E144, TR018."
+  }
  },
  {
   "entity": "Reflection AI",
@@ -21,9 +25,13 @@
   "nvidia_link_type": "Nvidia-led $1B round; 1789 put $100M",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "E144; Bloomberg",
+  "source": "Bloomberg",
   "source_url": "https://en.wikipedia.org/wiki/1789_Capital",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "E144; Bloomberg",
+   "notes": ""
+  }
  },
  {
   "entity": "Skild AI",
@@ -34,9 +42,13 @@
   "nvidia_link_type": "Nvidia also invested",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "NYT via GV Wire",
+  "source": "The New York Times via GV Wire",
   "source_url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "NYT via GV Wire",
+   "notes": ""
+  }
  },
  {
   "entity": "Crusoe",
@@ -47,9 +59,13 @@
   "nvidia_link_type": "Nvidia and 1789 both named in $3.9B Series F",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "NYT; company announcement (not read)",
+  "source": "The New York Times; a company announcement we haven't read",
   "source_url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
-  "notes": "Crusoe builds Nvidia-GPU data centers."
+  "notes": "Crusoe builds Nvidia-GPU data centers.",
+  "research": {
+   "source": "NYT; company announcement (not read)",
+   "notes": "Crusoe builds Nvidia-GPU data centers."
+  }
  },
  {
   "entity": "Ayar Labs",
@@ -60,9 +76,13 @@
   "nvidia_link_type": "Nvidia also invested",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "NYT via GV Wire",
+  "source": "The New York Times via GV Wire",
   "source_url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "NYT via GV Wire",
+   "notes": ""
+  }
  },
  {
   "entity": "SpaceX / xAI",
@@ -73,9 +93,13 @@
   "nvidia_link_type": "Nvidia also invested (NYT); xAI is a major Nvidia buyer",
   "federal_action_reported": "SpaceX+Anduril = 97% of $3.2B federal business for 15 brothers-linked firms (WaPo)",
   "confidence": "REP",
-  "source": "NYT; WaPo via Moneywise",
+  "source": "The New York Times; The Washington Post via Moneywise",
   "source_url": "https://finance.yahoo.com/technology/ai/articles/sick-conspiracy-trump-dismisses-calls-123000393.html",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "NYT; WaPo via Moneywise",
+   "notes": ""
+  }
  },
  {
   "entity": "Cerebras; Groq",
@@ -88,7 +112,11 @@
   "confidence": "REP",
   "source": "Wikipedia (partly model summary)",
   "source_url": "https://en.wikipedia.org/wiki/1789_Capital",
-  "notes": "1789 backs Nvidia's chip competitors too."
+  "notes": "1789 backs Nvidia's chip competitors too.",
+  "research": {
+   "source": "Wikipedia (partly model summary)",
+   "notes": "1789 backs Nvidia's chip competitors too."
+  }
  },
  {
   "entity": "Vulcan Elements",
@@ -99,9 +127,13 @@
   "nvidia_link_type": "",
   "federal_action_reported": "$620M Pentagon Office of Strategic Capital loan ~3 months after 1789 stake (Aug 2025)",
   "confidence": "REP",
-  "source": "FT via Wikipedia; Guardian via Moneywise",
+  "source": "Financial Times via Wikipedia; Guardian via Moneywise",
   "source_url": "https://en.wikipedia.org/wiki/1789_Capital",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "FT via Wikipedia; Guardian via Moneywise",
+   "notes": ""
+  }
  },
  {
   "entity": "American Bitcoin (ABTC)",
@@ -112,9 +144,13 @@
   "nvidia_link_type": "via parent Hut 8",
   "federal_action_reported": "",
   "confidence": "DOC/REP",
-  "source": "FY2025 10-K (via Wikipedia); NYT",
+  "source": "FY2025 10-K (via Wikipedia); The New York Times",
   "source_url": "https://en.wikipedia.org/wiki/American_Bitcoin",
-  "notes": "Uses Bitmain miners, not Nvidia. Hut 8 owns ~80%."
+  "notes": "Uses Bitmain miners, not Nvidia. Hut 8 owns ~80%.",
+  "research": {
+   "source": "FY2025 10-K (via Wikipedia); NYT",
+   "notes": "Uses Bitmain miners, not Nvidia. Hut 8 owns ~80%."
+  }
  },
  {
   "entity": "Hut 8",
@@ -125,9 +161,13 @@
   "nvidia_link_type": "Texas Beacon Point campus designed on Nvidia DSX; Nvidia reportedly to lease much of it",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "NYT/FT via GV Wire",
+  "source": "The New York Times/Financial Times via GV Wire",
   "source_url": "https://gvwire.com/2026/11/30/trump-familys-ties-to-nvidia-draw-questions-and-criticism/",
-  "notes": "Lease counterparty unnamed by Hut 8. TR019."
+  "notes": "Hut 8 hasn't named the tenant of its Texas lease; Nvidia as tenant is unconfirmed.",
+  "research": {
+   "source": "NYT/FT via GV Wire",
+   "notes": "Lease counterparty unnamed by Hut 8. TR019."
+  }
  },
  {
   "entity": "American Data Centers",
@@ -138,9 +178,13 @@
   "nvidia_link_type": "",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "WaPo via Moneywise",
+  "source": "The Washington Post via Moneywise",
   "source_url": "https://finance.yahoo.com/technology/ai/articles/sick-conspiracy-trump-dismisses-calls-123000393.html",
-  "notes": "Predecessor shareholders folded into ABTC."
+  "notes": "Predecessor shareholders folded into ABTC.",
+  "research": {
+   "source": "WaPo via Moneywise",
+   "notes": "Predecessor shareholders folded into ABTC."
+  }
  },
  {
   "entity": "Unusual Machines",
@@ -153,7 +197,11 @@
   "confidence": "DOC/REP",
   "source": "SEC exhibit 10.28 via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "SEC exhibit 10.28 via CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "PublicSquare / Credova",
@@ -166,7 +214,11 @@
   "confidence": "REP",
   "source": "CREW; company release",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": "Paid >$3.1M in 2024 (Bloomberg)."
+  "notes": "Paid >$3.1M in 2024 (Bloomberg).",
+  "research": {
+   "source": "CREW; company release",
+   "notes": "Paid >$3.1M in 2024 (Bloomberg)."
+  }
  },
  {
   "entity": "BlinkRx",
@@ -177,9 +229,13 @@
   "nvidia_link_type": "",
   "federal_action_reported": "possible TrumpRx role reported; company denies",
   "confidence": "REP",
-  "source": "WSJ via CREW",
+  "source": "The Wall Street Journal via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "WSJ via CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "GrabAGun",
@@ -192,7 +248,11 @@
   "confidence": "REP",
   "source": "CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "Polymarket",
@@ -205,7 +265,11 @@
   "confidence": "REP",
   "source": "Politico via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": "~$340K bets on Huang's return (TR013)."
+  "notes": "About $340,000 was bet on Huang's return.",
+  "research": {
+   "source": "Politico via CREW",
+   "notes": "~$340K bets on Huang's return (TR013)."
+  }
  },
  {
   "entity": "Kalshi",
@@ -218,7 +282,11 @@
   "confidence": "REP",
   "source": "Forbes via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "Forbes via CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "Dominari Holdings",
@@ -231,7 +299,11 @@
   "confidence": "DOC/REP",
   "source": "2025 SEC exhibit via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "2025 SEC exhibit via CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "Colombier Acquisition Corp III; New America Acquisition I",
@@ -244,7 +316,11 @@
   "confidence": "REP",
   "source": "Reuters via CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "Reuters via CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "Trump Media & Technology Group",
@@ -257,7 +333,11 @@
   "confidence": "DOC",
   "source": "278e Part 3; CREW",
   "source_url": "https://www.citizensforethics.org/wp-content/uploads/2026/06/Donald-J-Trump-2026-278ANNUAL.pdf",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "278e Part 3; CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "World Liberty Financial",
@@ -270,7 +350,11 @@
   "confidence": "REP",
   "source": "Forbes via Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/Eric_Trump",
-  "notes": "USD1 stablecoin used for MGX's $2B Binance stake (MGX is G42/Mubadala-linked). Indirect Gulf link, not Nvidia."
+  "notes": "USD1 stablecoin used for MGX's $2B Binance stake (MGX is G42/Mubadala-linked). Indirect Gulf link, not Nvidia.",
+  "research": {
+   "source": "Forbes via Wikipedia",
+   "notes": "USD1 stablecoin used for MGX's $2B Binance stake (MGX is G42/Mubadala-linked). Indirect Gulf link, not Nvidia."
+  }
  },
  {
   "entity": "Metaplanet",
@@ -283,7 +367,11 @@
   "confidence": "REP",
   "source": "CREW",
   "source_url": "https://www.citizensforethics.org/reports-investigations/crew-reports/companies-see-boost-from-trump-admin-after-adding-don-jr-to-their-board/",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "CREW",
+   "notes": ""
+  }
  },
  {
   "entity": "Space-Eyes",
@@ -294,9 +382,13 @@
   "nvidia_link_type": "",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "WaPo via Moneywise",
+  "source": "The Washington Post via Moneywise",
   "source_url": "https://finance.yahoo.com/technology/ai/articles/sick-conspiracy-trump-dismisses-calls-123000393.html",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "WaPo via Moneywise",
+   "notes": ""
+  }
  },
  {
   "entity": "Affinity Partners",
@@ -307,9 +399,13 @@
   "nvidia_link_type": "Largest LP Saudi PIF (~$2B) backs Humain, approved Nov 19 2025 to buy up to 35,000 Nvidia GB300s; UAE LPs (ADIA, Mubadala, Lunate) linked to G42, same approval",
   "federal_action_reported": "Kushner is Mideast/peace envoy without filing disclosures (CREW v. Kushner, D.D.C. 26-cv-3580)",
   "confidence": "REP/DOC",
-  "source": "Garcia-Wyden letter Mar 19 2026 (DOC); CREW complaint Oct 14 2026 (DOC); Reuters",
+  "source": "Letter from Sens. Garcia and Wyden (Mar 19, 2026); complaint by CREW (Oct 14, 2026); Reuters",
   "source_url": "https://en.wikipedia.org/wiki/Affinity_Partners",
-  "notes": "No direct Affinity-Nvidia link found. Do NOT draw Kushner->Nvidia edge."
+  "notes": "No direct link between Affinity and Nvidia was found, so none is drawn.",
+  "research": {
+   "source": "Garcia-Wyden letter Mar 19 2026 (DOC); CREW complaint Oct 14 2026 (DOC); Reuters",
+   "notes": "No direct Affinity-Nvidia link found. Do NOT draw Kushner->Nvidia edge."
+  }
  },
  {
   "entity": "Brain Co.",
@@ -322,7 +418,11 @@
   "confidence": "REP",
   "source": "Forbes via Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/Affinity_Partners",
-  "notes": "Likely runs on GPUs; no source names a supplier."
+  "notes": "Likely runs on GPUs; no source names a supplier.",
+  "research": {
+   "source": "Forbes via Wikipedia",
+   "notes": "Likely runs on GPUs; no source names a supplier."
+  }
  },
  {
   "entity": "Electronic Arts",
@@ -333,9 +433,13 @@
   "nvidia_link_type": "",
   "federal_action_reported": "",
   "confidence": "REP",
-  "source": "WSJ via Wikipedia",
+  "source": "The Wall Street Journal via Wikipedia",
   "source_url": "https://en.wikipedia.org/wiki/Affinity_Partners",
-  "notes": ""
+  "notes": "",
+  "research": {
+   "source": "WSJ via Wikipedia",
+   "notes": ""
+  }
  },
  {
   "entity": "Ivanka Trump (personal)",
@@ -348,7 +452,11 @@
   "confidence": "REP",
   "source": "Wikipedia (partial)",
   "source_url": "https://en.wikipedia.org/wiki/Ivanka_Trump",
-  "notes": "Lead still open: no AI/chip entity found."
+  "notes": "Lead still open: no AI/chip entity found.",
+  "research": {
+   "source": "Wikipedia (partial)",
+   "notes": "Lead still open: no AI/chip entity found."
+  }
  },
  {
   "entity": "Barron Trump",
@@ -361,6 +469,10 @@
   "confidence": "INF",
   "source": "278e pages read show no dependent-child assets",
   "source_url": "",
-  "notes": "Born Mar 2006 (age 20); may still count as a dependent child until 21 if in household or a tax dependent. Unverified. Lower priority per Steph."
+  "notes": "Born Mar 2006 (age 20); may still count as a dependent child until 21 if in household or a tax dependent. Unverified. Lower priority per Steph.",
+  "research": {
+   "source": "278e pages read show no dependent-child assets",
+   "notes": "Born Mar 2006 (age 20); may still count as a dependent child until 21 if in household or a tax dependent. Unverified. Lower priority per Steph."
+  }
  }
 ]

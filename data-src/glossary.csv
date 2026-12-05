@@ -39,3 +39,11 @@ indictment,"A formal criminal charge."
 subpoena,"A legal order to hand over documents or testify."
 NDAA,"The annual US defense spending law, often used to carry other policy."
 ECRA,"The Export Control Reform Act, the US law behind chip export rules."
+GPU,"Graphics processing unit: the kind of chip Nvidia is known for. First built for video games, now the main chip used to train and run AI."
+H100,"An Nvidia AI chip for data centers, released in 2022. Its sale to China is restricted."
+A100,"An earlier Nvidia AI chip for data centers (2020). Its sale to China has been restricted since 2022."
+H800,"A slowed-down version of the H100 that Nvidia made for China; restricted from late 2023."
+NVDA,Nvidia's stock-market ticker symbol.
+HFAC,The House Foreign Affairs Committee.
+FBI,"The Federal Bureau of Investigation, the US domestic law-enforcement and counterintelligence agency."
+CIA,"The Central Intelligence Agency, the US foreign-intelligence agency."

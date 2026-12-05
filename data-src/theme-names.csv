@@ -1,0 +1,14 @@
+theme_id,theme_name,definition
+weapons_end_use,Chips found in weapons,Records of Nvidia or other chips turning up in weapons or military use.
+weapons,Weapons and drones,"Weapons, drones and the parts found in them."
+chips_in_general,Chips in general,"Background on chips that aren't Nvidia's, for context."
+political_money,Political money,"Donations, settlements and payments involving politicians."
+everyday_recognition,Nvidia in everyday life,Nvidia products ordinary people already own or use.
+sanctions,Sanctions,US government sanctions on companies or people.
+china_iran,China and Iran,China's role in Iran's access to technology.
+china_russia,China and Russia,China's role in Russia's access to technology.
+foreign_influence,Foreign influence,Foreign governments' efforts to influence US companies or officials.
+PRC_countermeasure,China's countermeasures,Steps Beijing took in response to US chip rules.
+supply_chain,Supply chain,Where chips are made and how they move.
+everyday_government,Government as customer,The US government as Nvidia's partner or customer.
+ownership,Ownership,Who owns which company.
