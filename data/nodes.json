@@ -40,7 +40,7 @@
   "label": "Ajay Puri",
   "note": "Nvidia executive (named in Vanegas suit).",
   "research_note": "Nvidia executive (named in Vanegas suit).",
-  "events": 2,
+  "events": 3,
   "not_drawn": []
  },
  {
@@ -499,7 +499,7 @@
   "label": "Commerce Dept. export office (BIS)",
   "note": "",
   "research_note": "",
-  "events": 51,
+  "events": 52,
   "not_drawn": []
  },
  {
@@ -562,7 +562,7 @@
   "label": "Justice Department",
   "note": "",
   "research_note": "",
-  "events": 23,
+  "events": 25,
   "not_drawn": []
  },
  {
@@ -1118,7 +1118,7 @@
   "label": "Jensen Huang",
   "note": "Nvidia CEO.",
   "research_note": "Nvidia CEO.",
-  "events": 107,
+  "events": 108,
   "not_drawn": []
  },
  {
@@ -1438,7 +1438,7 @@
   "label": "Megaspeed",
   "note": "Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile.",
   "research_note": "Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile.",
-  "events": 42,
+  "events": 44,
   "not_drawn": [
    0,
    1,
@@ -1626,7 +1626,7 @@
   "label": "Nvidia",
   "note": "",
   "research_note": "",
-  "events": 191,
+  "events": 193,
   "not_drawn": [
    2,
    9,
@@ -2020,7 +2020,7 @@
   "label": "Securities and Exchange Commission (SEC)",
   "note": "",
   "research_note": "",
-  "events": 7,
+  "events": 8,
   "not_drawn": []
  },
  {
@@ -2139,6 +2139,16 @@
   "not_drawn": []
  },
  {
+  "id": "Shuwei Shao",
+  "group": "intermediaries",
+  "kind": "person",
+  "label": "Shuwei Shao",
+  "note": "Charged in December 2026 with conspiring to smuggle Nvidia chips to China, including for Megaspeed. These are accusations, not findings.",
+  "research_note": "Charged Dec 8 2026 with Liaw and Steven Chang (DOJ, per Yahoo Finance); allegations only, indictment not read.",
+  "events": 1,
+  "not_drawn": []
+ },
+ {
   "id": "Silver Lake",
   "group": "market",
   "kind": "company",
@@ -2217,7 +2227,7 @@
   "label": "Steven Chang",
   "note": "Co-defendant with Wally Liaw in the New York case. Not the Nvidia Taiwan manager surnamed Chang: they are two different men.",
   "research_note": "SDNY co-defendant in the Liaw case. NOT the Nvidia Taiwan manager surnamed Chang: two different men, never merged.",
-  "events": 3,
+  "events": 4,
   "not_drawn": [
    14
   ]
@@ -2597,7 +2607,7 @@
   "label": "Wally Liaw",
   "note": "Supermicro co-founder; SDNY defendant.",
   "research_note": "Supermicro co-founder; SDNY defendant.",
-  "events": 9,
+  "events": 10,
   "not_drawn": []
  },
  {

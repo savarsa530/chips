@@ -115,6 +115,20 @@
  },
  {
   "a": "Ajay Puri",
+  "b": "Commerce/BIS",
+  "events": [
+   "N025"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "DOJ",
+  "events": [
+   "N025"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
   "b": "Flor Angela Vanegas",
   "events": [
    "L009"
@@ -139,7 +153,8 @@
   "a": "Ajay Puri",
   "b": "Megaspeed International",
   "events": [
-   "N023"
+   "N023",
+   "N025"
   ]
  },
  {
@@ -153,7 +168,8 @@
   "a": "Ajay Puri",
   "b": "Nvidia",
   "events": [
-   "N023"
+   "N023",
+   "N025"
   ]
  },
  {
@@ -161,6 +177,13 @@
   "b": "PwC",
   "events": [
    "N023"
+  ]
+ },
+ {
+  "a": "Ajay Puri",
+  "b": "SEC",
+  "events": [
+   "N025"
   ]
  },
  {
@@ -1324,7 +1347,8 @@
   "b": "DOJ",
   "events": [
    "E054",
-   "E202"
+   "E202",
+   "N025"
   ]
  },
  {
@@ -1447,7 +1471,8 @@
    "TT011",
    "L004",
    "H005",
-   "H026"
+   "H026",
+   "N025"
   ]
  },
  {
@@ -1477,7 +1502,15 @@
    "TT008",
    "H003",
    "TR021",
-   "TT011"
+   "TT011",
+   "N025"
+  ]
+ },
+ {
+  "a": "Commerce/BIS",
+  "b": "SEC",
+  "events": [
+   "N025"
   ]
  },
  {
@@ -1688,7 +1721,9 @@
   "b": "Megaspeed International",
   "events": [
    "E202",
-   "E251"
+   "E251",
+   "N026",
+   "N025"
   ]
  },
  {
@@ -1698,14 +1733,23 @@
    "E054",
    "E162",
    "E211",
-   "E251"
+   "E251",
+   "N025"
   ]
  },
  {
   "a": "DOJ",
   "b": "SEC",
   "events": [
-   "H029"
+   "H029",
+   "N025"
+  ]
+ },
+ {
+  "a": "DOJ",
+  "b": "Shuwei Shao",
+  "events": [
+   "N026"
   ]
  },
  {
@@ -1720,7 +1764,8 @@
   "b": "Steven Chang",
   "events": [
    "E116",
-   "N016"
+   "N016",
+   "N026"
   ]
  },
  {
@@ -1746,7 +1791,8 @@
    "E116",
    "E119",
    "N016",
-   "N017"
+   "N017",
+   "N026"
   ]
  },
  {
@@ -3081,7 +3127,8 @@
    "H012",
    "H022",
    "L019",
-   "N023"
+   "N023",
+   "N027"
   ]
  },
  {
@@ -3576,7 +3623,8 @@
    "P003",
    "H003",
    "TT011",
-   "N023"
+   "N023",
+   "N025"
   ]
  },
  {
@@ -3604,7 +3652,8 @@
   "a": "Megaspeed International",
   "b": "SEC",
   "events": [
-   "H013"
+   "H013",
+   "N025"
   ]
  },
  {
@@ -3613,6 +3662,13 @@
   "events": [
    "E226",
    "N008"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Shuwei Shao",
+  "events": [
+   "N026"
   ]
  },
  {
@@ -3629,6 +3685,13 @@
   "b": "Speedmatrix",
   "events": [
    "P009"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Steven Chang",
+  "events": [
+   "N026"
   ]
  },
  {
@@ -3663,6 +3726,13 @@
    "TT009",
    "TT011",
    "H004"
+  ]
+ },
+ {
+  "a": "Megaspeed International",
+  "b": "Wally Liaw",
+  "events": [
+   "N026"
   ]
  },
  {
@@ -3884,7 +3954,8 @@
    "E210",
    "E218",
    "E225",
-   "N003"
+   "N003",
+   "N025"
   ]
  },
  {
@@ -4208,6 +4279,20 @@
   ]
  },
  {
+  "a": "Shuwei Shao",
+  "b": "Steven Chang",
+  "events": [
+   "N026"
+  ]
+ },
+ {
+  "a": "Shuwei Shao",
+  "b": "Wally Liaw",
+  "events": [
+   "N026"
+  ]
+ },
+ {
   "a": "Silver Lake",
   "b": "TikTok USDS",
   "events": [
@@ -4256,7 +4341,8 @@
   "events": [
    "E043",
    "E116",
-   "N016"
+   "N016",
+   "N026"
   ]
  },
  {
