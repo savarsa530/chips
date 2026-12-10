@@ -1,5 +1,6 @@
 {
  "_note": "Hand-kept text for the Start page. Source of truth for wording is the 'Front door draft' doc; copy Stephanie's edits here, then run build/export_data.py. Every step names its grade and event ids; nodes/edges/cx say what to light up.",
+ "as_of": "December 9, 2026",
  "headline": "Chips are in your car, your kid's game console, your power bill and the drones in today's wars.",
  "intro": "This site puts the records in one place: court filings, government documents, company reports and news reporting. Each item says how solid it is. Where accounts disagree, both sides are shown.",
  "stakes_title": "How it reaches you",

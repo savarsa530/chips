@@ -5,9 +5,11 @@
 (function () {
   "use strict";
   const D = window.NV_DATA;
+  if (!D) { document.getElementById("main").textContent = "Data file missing: run build/export_data.py."; return; }
   // research-only entries stay in the data files but are not shown on the page
   D.contradictions = D.contradictions.filter((c) => c.public !== false);
-  if (!D) { document.getElementById("main").textContent = "Data file missing: run build/export_data.py."; return; }
+  // "as of" date under the title, kept in data-src/front-door.json
+  if (D.front && D.front.as_of) { const ao = document.querySelector("#as-of em"); if (ao) ao.textContent = "As of " + D.front.as_of; }
 
   // ------------------------------------------------------------ helpers
   const $ = (s, r = document) => r.querySelector(s);

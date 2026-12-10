@@ -21874,6 +21874,162 @@
   "superseded_by": ""
  },
  {
+  "id": "N026",
+  "date": "2026-12-08",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "prosecution",
+  "title": "Justice Department charges Shuwei \"Sam\" Shao in a chip-smuggling case linked to Megaspeed",
+  "desc": "An indictment unsealed Dec 8 charges Shuwei \"Sam\" Shao with conspiring with Supermicro co-founder Wally Liaw and Steven Chang to smuggle \"billions of dollars\" of Nvidia processors to China for Megaspeed and other customers. It is the first reported charge linking the Supermicro case to Megaspeed. These are accusations, not findings. This Steven Chang is not the Nvidia manager in Taiwan with the same surname.",
+  "label": "caveat",
+  "label_text": "News outlets give different amounts ($2.5 billion versus \"billions\"), and we have not read the indictment itself.",
+  "label_cx": "",
+  "research": {
+   "title": "DOJ unseals indictment of Shuwei 'Sam' Shao in Megaspeed smuggling",
+   "desc": "Charges Shao with conspiring with Liaw and Steven Chang to smuggle 'billions of dollars' of Nvidia processors to China for Megaspeed and other customers.",
+   "source": "Yahoo Finance",
+   "contested": false,
+   "source_thread": "gap-closure",
+   "proposal_type": "new",
+   "flag": "First reported charging link between the Liaw/Supermicro case and Megaspeed; allegations only. Keep the no Company-1 -> Megaspeed edge rule until the indictment itself is read. Steven Chang here is the SDNY co-defendant, not the Nvidia Taiwan manager.",
+   "note": "[gap #1;4] First reported charging link between the Liaw/Supermicro case and Megaspeed. Allegations only. Amount differs across outlets ($2.5B vs 'billions'). Revisit the rule against a Company-1->Megaspeed edge only after reading the indictment itself.",
+   "from": "proposed"
+  },
+  "actors": [
+   "DOJ",
+   "Shuwei Shao",
+   "Wally Liaw",
+   "Steven Chang",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "DOJ",
+   "Shuwei Shao",
+   "Wally Liaw",
+   "Steven Chang",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "enforcement_prosecution",
+   "diversion_smuggling"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "caveat": true,
+  "source": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "N025",
+  "date": "2026-12-09",
+  "precision": "day",
+  "thread": "CROSS",
+  "type": "disclosure/filing",
+  "title": "Nvidia files its delayed quarterly report",
+  "desc": "Nvidia filed its late quarterly report (10-Q) on Dec 9, within its extension. As reported, it discloses several shareholder lawsuits, including class actions, tied to Huang's relationship with a former Megaspeed executive. It mentions Megaspeed 17 times; the July report mentioned it none. It repeats the control failures from the late-filing notice and does not restate past results. The board's investigation also covers Ajay Puri's dealings with Supermicro and Nvidia's 2020 commitments to Chinese regulators over its Mellanox purchase. It reportedly discloses SEC, Justice Department, Commerce and state investigations, but we have not seen how it describes them.",
+  "label": "caveat",
+  "label_text": "We have not read the report itself; this is how news coverage describes it.",
+  "label_cx": "",
+  "research": {
+   "title": "Nvidia files delayed Q3 FY27 10-Q within extension",
+   "desc": "Filed Dec 9. Discloses 'multiple securities class action and shareholder derivative lawsuits' tied to Huang's relationship with the former Megaspeed executive; Megaspeed mentioned 17 times (0 in the July 10-Q); the material weaknesses from the NT 10-Q; no restatement. Board probe also covers Puri-Supermicro and Mellanox (the 2020 commitment to Chinese regulators). Reportedly discloses SEC, DOJ, Commerce and state probes (summary; scope not seen). No reason given for the H200 halt in any coverage read.",
+   "source": "Yahoo Finance (Howley) quoting 10-Q; Let's Data Science summary",
+   "contested": false,
+   "source_thread": "gap-closure",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "[gap #3;5;8] Upgrade to DOC once the 10-Q text on EDGAR is read; it wasn't reachable from here. Whether it names SEC scope is unconfirmed.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Nvidia",
+   "SEC",
+   "DOJ",
+   "Commerce/BIS",
+   "Ajay Puri",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "SEC",
+   "DOJ",
+   "Commerce/BIS",
+   "Ajay K. Puri",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "disclosure_accounting",
+   "corporate_governance",
+   "enforcement_prosecution"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "caveat": true,
+  "source": "Yahoo Finance, quoting the 10-Q; Let's Data Science summary",
+  "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "N027",
+  "date": "2026-12-09",
+  "precision": "day",
+  "thread": "CROSS",
+  "type": "personnel",
+  "title": "Huang's base salary is cut to $1; $189 million in unvested stock awards forfeited",
+  "desc": "According to a separate Nvidia filing (8-K), Huang's base salary is now $1, with no cash bonus or stock awards for fiscal 2028. About $189 million in stock awards that had not yet vested were forfeited when he resigned.",
+  "label": "",
+  "label_text": "",
+  "label_cx": "",
+  "research": {
+   "title": "Huang's base salary cut to $1; forfeited $189M unvested equity",
+   "desc": "Per a separate 8-K: $1 base salary, no FY2028 cash incentive or equity awards; $189M of unvested awards forfeited on his resignation.",
+   "source": "Yahoo Finance citing 8-K",
+   "contested": false,
+   "source_thread": "gap-closure",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "[gap #8] The amount is forfeited equity value. Never sum it with revenue or guarantees.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Jensen Huang",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Jensen Huang",
+   "Nvidia"
+  ],
+  "themes": [
+   "corporate_governance"
+  ],
+  "amount": {
+   "usd_billions": 0.189,
+   "kind": "value of forfeited stock awards, not cash; not comparable to other amounts",
+   "research_kind": "forfeited unvested equity awards (value as reported); never sum with other kinds"
+  },
+  "grade": "REP",
+  "contested": false,
+  "caveat": false,
+  "source": "Yahoo Finance, citing Nvidia's 8-K filing",
+  "url": "https://finance.yahoo.com/technology/article/nvidia-files-delayed-10-q-revealing-multiple-securities-lawsuits-related-to-megaspeed-jensen-huangs-salary-falls-to-1-221136843.html",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
   "id": "L020",
   "date": "2027-01-08",
   "precision": "day",

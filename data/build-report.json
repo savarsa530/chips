@@ -697,7 +697,7 @@
   "PRC Foreign Ministry -> PRC MFA": 1,
   "Commerce -> Commerce/BIS": 1,
   "Stephen C. Neal -> Stephen Neal": 1,
-  "Ajay K. Puri -> Ajay Puri": 1,
+  "Ajay K. Puri -> Ajay Puri": 2,
   "Nvidia (Jetson Orin) -> Nvidia Jetson Orin (product)": 2,
   "Commerce/BIS (Megaspeed case agents) -> Commerce/BIS": 2,
   "Commerce/BIS and interagency officials -> Commerce/BIS": 2
@@ -1092,6 +1092,11 @@
    "id": "H012",
    "usd_billions": 0.025,
    "kind": "donation (ballroom), as stated by Huang; do not sum with other kinds"
+  },
+  {
+   "id": "N027",
+   "usd_billions": 0.189,
+   "kind": "forfeited unvested equity awards (value as reported); never sum with other kinds"
   }
  ],
  "shared_event_pairs_blocked": {
@@ -1110,15 +1115,15 @@
   "Iran + Nvidia": 1
  },
  "counts": {
-  "events_total": 460,
+  "events_total": 463,
   "events_dossier": 270,
-  "events_proposed": 190,
+  "events_proposed": 193,
   "proposed_upgrades_attached_to_dossier_rows": 6,
-  "nodes": 257,
+  "nodes": 258,
   "edges_drawable": 85,
   "edges_excluded": 1,
   "unproven_leads": 4,
-  "shared_event_pairs": 564,
+  "shared_event_pairs": 574,
   "contradictions": 71,
   "do_not_draw_rows": 43
  }
