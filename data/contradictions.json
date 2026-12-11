@@ -56,11 +56,13 @@
   "topic": "Who was in charge of export compliance?",
   "sides": [
    "Huang, Dec 1: named Teter (E240)",
-   "Teter, Dec 2: he was not in charge [REP] (E248)"
+   "Teter, under oath Dec 2: \"I'm not the head of the compliance department\"; it's \"a companywide team effort\" [DOC] (E248)",
+   "Same transcript: the export compliance team \"does roll up through me, so I have oversight over it\" [DOC]"
   ],
   "related": [
    "E240",
-   "E248"
+   "E248",
+   "TX004"
   ],
   "status": "Open",
   "status_kind": "open",
@@ -69,10 +71,11 @@
    "topic": "Compliance owner",
    "sides": [
     "Huang Dec 1: named Teter",
-    "Teter Dec 2: not in charge [REP]"
+    "Teter Dec 2 transcript: 'not the head of the compliance department'; a three-executive compliance committee; 'a companywide team effort' (37:10-17) [DOC]",
+    "Same transcript: the global trade compliance team 'does roll up through me, so I have oversight over it' (37:14) [DOC]"
    ],
    "status": "open",
-   "origin": "update report"
+   "origin": "update report; transcript lines added Dec 11"
   }
  },
  {
@@ -103,10 +106,13 @@
   "topic": "Were red flags raised to Huang?",
   "sides": [
    "Huang: none were ever raised to him [REP] (E259)",
-   "Nvidia cut off Megaspeed in June 2025, after staff found boxes that couldn't be inspected [DOC/REP] (E046)"
+   "Nvidia cut off Megaspeed in June 2025, after staff found boxes that couldn't be inspected [DOC/REP] (E046)",
+   "Teter: Nvidia's 2023 checks found no red flags, despite Megaspeed's zero revenue and shell-company owner [DOC] (TX005). He dates the cut-off to October 2025, not June (see \"June or October?\")"
   ],
   "related": [
-   "E259"
+   "E259",
+   "TX005",
+   "TX002"
   ],
   "status": "Open",
   "status_kind": "open",
@@ -115,10 +121,11 @@
    "topic": "Red flags",
    "sides": [
     "Huang: none ever raised to him [REP]",
-    "Blacklisted Jun 2025; staff found uninspectable boxes [DOC/REP]"
+    "Blacklisted Jun 2025; staff found uninspectable boxes [DOC/REP]",
+    "Teter: 2023 vetting found no red flags despite zero revenue and a shell-company owner (21:1-8) [DOC] (TX005)"
    ],
-   "status": "open",
-   "origin": "update report"
+   "status": "open; date note: Teter dates his block to Oct 2025, the agencies to June 2025; June kept (CX-TX-02)",
+   "origin": "update report; vetting side added Dec 11"
   }
  },
  {
@@ -1156,9 +1163,11 @@
    "E259",
    "H003",
    "H004",
-   "H008"
+   "H008",
+   "TX002",
+   "TX003"
   ],
-  "status": "Open",
+  "status": "Open. The June 2025 date matches the government's statement; Teter remembers October 2025",
   "status_kind": "open",
   "public": true,
   "research": {
@@ -1168,7 +1177,7 @@
     "Rounds: Commerce records request May 2025, no-sell June 2025 [REP]",
     "Huang to Cortez Masto: her sequence 'not correct' [REP]"
    ],
-   "status": "open",
+   "status": "open; date note: Rounds's June 2025 matches the agencies' statement (DOC); Teter dates his block to Oct 2025 (CX-TX-02). June kept",
    "origin": "hearings"
   }
  },
@@ -1537,13 +1546,14 @@
   "topic": "Who owned export compliance?",
   "sides": [
    "Huang, Dec 1: named Teter [REP]",
-   "Teter, Dec 2: not in charge; he pointed to a group [REP]",
+   "Teter, under oath Dec 2: not head of compliance; \"a companywide team effort\"; but the export team \"does roll up through me\" [DOC]",
    "The Wall Street Journal: Teter's team handled licensing, including an application for a Megaspeed-linked company [REP] (TT011)"
   ],
   "related": [
    "E240",
    "E248",
-   "TT011"
+   "TT011",
+   "TX004"
   ],
   "status": "Open (see also \"Who was in charge of export compliance?\")",
   "status_kind": "open",
@@ -1552,10 +1562,10 @@
    "topic": "Who owned export compliance",
    "sides": [
     "Huang Dec 1: named Teter [REP]",
-    "Teter Dec 2: not in charge; pointed to a group [REP]",
+    "Teter Dec 2 transcript: not head of compliance; 'a companywide team effort'; compliance committee of three executives; trade compliance team 'does roll up through me, so I have oversight over it' (37:10-17); on depending on him: 'I wouldn't say that' (38:3) [DOC]",
     "WSJ: Teter's team handled licensing, incl. a Megaspeed-affiliate application [REP]"
    ],
-   "status": "open (see CX-ORIG-03)",
+   "status": "open (see CX-ORIG-03); transcript lines added Dec 11",
    "origin": "teter"
   }
  },
@@ -1785,6 +1795,121 @@
    ],
    "status": "open",
    "origin": "hooks"
+  }
+ },
+ {
+  "id": "CX-TX-01",
+  "topic": "When did Huang learn Megaspeed was cut off?",
+  "sides": [
+   "Huang, Dec 1: \"later, quite a bit later\" [REP: CBS, IBTimes]; his transcript: \"I don't remember exactly when\" [DOC]",
+   "Teter, Dec 2: he told Huang \"right away,\" meaning the October block [DOC]",
+   "IBTimes: the record doesn't show either man meant to mislead; they may mean different blocks [REP]"
+  ],
+  "related": [
+   "TX003",
+   "TX004",
+   "H004",
+   "E046",
+   "TX002",
+   "CX-H-03"
+  ],
+  "status": "Open",
+  "status_kind": "open",
+  "public": true,
+  "research": {
+   "topic": "When Huang learned of the Megaspeed block",
+   "sides": [
+    "Huang, Dec 1: didn't know 'until later, quite a bit later, in fact' [REP, CBS; IBTimes]; his transcript: 'I don't remember exactly when' (116:21-22) [DOC]; Dec 3: learned 'through a conversation with Tim', date not recalled (H004) [REP]",
+    "Teter, Dec 2: 'I informed him... right away' (26:5), meaning 'the October block' (26:9) [DOC]",
+    "IBTimes: 'The available record does not establish that either man deliberately misrepresented events'; unclear whether Huang meant the June restriction, the October decision or both [REP, IBTimes analysis]"
+   ],
+   "status": "open: may refer to different blocks; keep the caveat",
+   "origin": "teter-transcript"
+  }
+ },
+ {
+  "id": "CX-TX-02",
+  "topic": "When did Nvidia cut off Megaspeed: June or October 2025?",
+  "sides": [
+   "Commerce and Justice, Nov 16, 2026: \"In June 2025, Nvidia placed Megaspeed on its 'no sell' list\" [DOC]",
+   "Teter, under oath: \"I'm certain we blocked them in October 2025\"; no memory of a June block [DOC]",
+   "Reuters: Megaspeed refused Nvidia access in Malaysia in June 2025 [REP]; Teter's transcript puts that visit after the October 2025 New York Times story [DOC]"
+  ],
+  "related": [
+   "E046",
+   "TX002",
+   "TT011",
+   "CX-ORIG-05",
+   "CX-H-03",
+   "E202"
+  ],
+  "status": "Open. Both dates may be real; we have kept June",
+  "status_kind": "open",
+  "public": true,
+  "research": {
+   "topic": "When Nvidia blocked Megaspeed: June or October 2025",
+   "sides": [
+    "Commerce/DOJ joint statement, Nov 16 2026: 'In June 2025, Nvidia placed Megaspeed on its “no sell” list' [DOC]",
+    "Teter, Dec 2: 'I'm certain we blocked them in October 2025' (23:8); not sure it also happened in June (23:23-24); 'The June one, I don't have any recollection' (26:11); not consulted before the statement (24:1-3) [DOC]",
+    "Reuters (Korea JoongAng Daily reprint): Megaspeed denied Nvidia access to its Malaysian facilities in June 2025, then the no-sell [REP]; transcript puts the Malaysia visit and the block after the Oct 2025 NYT story (25:14-19) [DOC]"
+   ],
+   "status": "open: the transcript settles what Teter said (October), not when the block happened. Two blocks are possible. June 2025 left unchanged in E046, TT011, CX-ORIG-05, CX-H-03",
+   "origin": "teter-transcript"
+  }
+ },
+ {
+  "id": "CX-TX-03",
+  "topic": "Did Nvidia tell the US government it cut off Megaspeed?",
+  "sides": [
+   "Reuters and Al Jazeera: Teter said Nvidia did not [REP]",
+   "Transcript pages we could read: no flat statement either way [DOC]",
+   "Transcript: Nvidia gave Commerce \"the heads-up\" after its own 2025 inspections [DOC]"
+  ],
+  "related": [
+   "TX006",
+   "H004",
+   "TX002"
+  ],
+  "status": "Open. Most of the transcript is unread",
+  "status_kind": "open",
+  "public": true,
+  "research": {
+   "topic": "Did Nvidia tell the US government it blocked Megaspeed?",
+   "sides": [
+    "Reuters and Al Jazeera: Teter said Nvidia did not notify the US government [REP]",
+    "Transcript (pp. 1-77): no flat statement either way; BIS learned of a June block from 'the media, not something that we had submitted' (24:11-12); 'And I thought I told them' (26:13, referent unclear) [DOC]",
+    "Transcript: Nvidia 'gave BIS the heads-up after we'd finished our inspections' in '25 and sent results (32:5-24) [DOC]; Huang Dec 3: didn't know when Nvidia told Commerce (H004) [REP]"
+   ],
+   "status": "open: pp. 78-183 unread",
+   "origin": "teter-transcript"
+  }
+ },
+ {
+  "id": "CX-TX-04",
+  "topic": "Was Nvidia's Mellanox deal with China secret?",
+  "sides": [
+   "Sen. Banks: a secret deal not to bring key technology to the US [REP]",
+   "Huang and Teter: \"non-public,\" not secret; about keeping Mellanox in Israel [REP]",
+   "China's published decision: two of seven conditions blacked out as confidential; nothing about Israel or the US [DOC]"
+  ],
+  "related": [
+   "H022",
+   "TX007",
+   "TX008",
+   "E064"
+  ],
+  "status": "Open. Nobody has shown the hidden conditions",
+  "status_kind": "open",
+  "public": true,
+  "research": {
+   "topic": "The Mellanox conditions: secret, non-public or confidential?",
+   "sides": [
+    "Sen. Banks, Dec 3: Teter revealed a secret agreement with the CCP not to onshore critical technology to the US [REP, machine transcript] (H022); House China chair: 'secret agreement' (CBS)",
+    "Huang, Dec 3: 'It wasn't a secret. It was a non-public agreement' (H022) [REP]; Teter: 'non-public, not confidential'; a condition kept Mellanox in Israel (TX008) [REP, Al Jazeera; CBS]",
+    "SAMR's published 2020 decision: five conditions public; conditions 6 and 7 redacted as 'confidential information'; no mention of Israel or the US (TX007) [DOC]"
+   ],
+   "status": "open: the redacted clauses are unseen; nobody has shown their text",
+   "origin": "teter-transcript"
   }
  }
 ]

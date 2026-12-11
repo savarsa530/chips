@@ -499,8 +499,10 @@
   "label": "Commerce Dept. export office (BIS)",
   "note": "",
   "research_note": "",
-  "events": 52,
-  "not_drawn": []
+  "events": 53,
+  "not_drawn": [
+   43
+  ]
  },
  {
   "id": "Company-1",
@@ -871,7 +873,7 @@
   "label": "House select committee on China",
   "note": "",
   "research_note": "",
-  "events": 5,
+  "events": 7,
   "not_drawn": []
  },
  {
@@ -881,7 +883,7 @@
   "label": "House Foreign Affairs",
   "note": "",
   "research_note": "",
-  "events": 11,
+  "events": 13,
   "not_drawn": []
  },
  {
@@ -1118,7 +1120,7 @@
   "label": "Jensen Huang",
   "note": "Nvidia CEO.",
   "research_note": "Nvidia CEO.",
-  "events": 108,
+  "events": 111,
   "not_drawn": []
  },
  {
@@ -1438,7 +1440,7 @@
   "label": "Megaspeed",
   "note": "Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile.",
   "research_note": "Singapore-registered. Forbidden edges: Company-1 -> Megaspeed, DeepSeek -> Megaspeed. No source links it to any drone or missile.",
-  "events": 44,
+  "events": 49,
   "not_drawn": [
    0,
    1,
@@ -1466,7 +1468,7 @@
   "label": "Mellanox",
   "note": "Networking-chip maker that Nvidia bought.",
   "research_note": "Networking-chip maker that Nvidia bought.",
-  "events": 1,
+  "events": 3,
   "not_drawn": []
  },
  {
@@ -1626,7 +1628,7 @@
   "label": "Nvidia",
   "note": "",
   "research_note": "",
-  "events": 193,
+  "events": 198,
   "not_drawn": [
    2,
    9,
@@ -1639,7 +1641,8 @@
    29,
    30,
    38,
-   39
+   39,
+   43
   ]
  },
  {
@@ -1990,7 +1993,7 @@
   "label": "China's market regulator (SAMR)",
   "note": "PRC State Administration for Market Regulation.",
   "research_note": "PRC State Administration for Market Regulation.",
-  "events": 3,
+  "events": 5,
   "not_drawn": []
  },
  {
@@ -2407,7 +2410,7 @@
   "label": "Tim Teter",
   "note": "Nvidia general counsel since Jan 2017.",
   "research_note": "Nvidia general counsel since Jan 2017.",
-  "events": 33,
+  "events": 40,
   "not_drawn": [
    11,
    22,
