@@ -1152,15 +1152,16 @@
   "class": "government_contact",
   "start": "2026-12-02",
   "end": "2026-12-02",
-  "grade": "REP",
+  "grade": "DOC",
   "basis_ids": [
-   "E248"
+   "E248",
+   "TX001"
   ],
   "basis_text": [],
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
-  "note": "Closed-door; transcript not released",
-  "research_note": "Closed-door; transcript not released",
+  "note": "Closed-door, under oath; transcript released Dec 7 2026 (TX001)",
+  "research_note": "Closed-door, under oath; transcript released Dec 7 2026 (TX001)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter testified behind closed doors to House Foreign Affairs"
@@ -1174,15 +1175,16 @@
   "class": "government_contact",
   "start": "2026-12-02",
   "end": "2026-12-02",
-  "grade": "REP",
+  "grade": "DOC",
   "basis_ids": [
-   "E248"
+   "E248",
+   "TX001"
   ],
   "basis_text": [],
   "status": "proposed",
   "origin": "teter/proposed-edges.csv",
-  "note": "Closed-door; transcript not released",
-  "research_note": "Closed-door; transcript not released",
+  "note": "Closed-door, under oath; transcript released Dec 7 2026 (TX001)",
+  "research_note": "Closed-door, under oath; transcript released Dec 7 2026 (TX001)",
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Tim Teter testified behind closed doors to the House China committee"
@@ -1897,5 +1899,27 @@
   "contested": false,
   "dashed_by_origin": false,
   "sentence": "Shandong Chengxiang Electronic Technology sold restricted Nvidia chips to the Shandong AI Institute (its own supplier is unknown)"
+ },
+ {
+  "id": "X088",
+  "source": "SAMR",
+  "target": "Nvidia",
+  "as_written": "",
+  "relation": "approved with conditions (Mellanox)",
+  "class": "regulatory",
+  "start": "2020-04-16",
+  "end": "",
+  "grade": "DOC",
+  "basis_ids": [
+   "TX007"
+  ],
+  "basis_text": [],
+  "status": "proposed",
+  "origin": "teter-transcript/proposed-edges.csv",
+  "note": "Two conditions confidential. Binding; liftable after 6 years. Basis for SAMR's Sept 2025 finding (E064).",
+  "research_note": "Two conditions confidential. Binding; liftable after 6 years. Basis for SAMR's Sept 2025 finding (E064).",
+  "contested": false,
+  "dashed_by_origin": false,
+  "sentence": "China's market regulator approved the Mellanox purchase with conditions"
  }
 ]

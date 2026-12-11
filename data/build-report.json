@@ -691,6 +691,34 @@
    "target_nodes": [],
    "class": "ruled_out",
    "plain": "Not in any source read. What's documented: ChatGPT was built on a Microsoft supercomputer developed with Nvidia (2023), and a 2025 letter of intent."
+  },
+  {
+   "i": 43,
+   "source": "Nvidia",
+   "target": "Commerce/BIS (notice of the Megaspeed block)",
+   "why": "Reports say no notice; transcript shows only a 2025 heads-up on inspection results (32:5). Not shown either way; CX-TX-03",
+   "origin": "teter-transcript",
+   "level": "relation-level",
+   "source_nodes": [
+    "Nvidia"
+   ],
+   "target_nodes": [
+    "Commerce/BIS"
+   ],
+   "class": "lead",
+   "plain": "News reports say Nvidia did not tell the government it cut off Megaspeed. The transcript pages we could read show only a 2025 heads-up about inspection results."
+  },
+  {
+   "i": 44,
+   "source": "Mellanox conditions",
+   "target": "Keeping technology out of the US",
+   "why": "Banks's description only; SAMR's public text does not say it and the two confidential clauses are unseen (CX-TX-04)",
+   "origin": "teter-transcript",
+   "level": "note only (no node on one side)",
+   "source_nodes": [],
+   "target_nodes": [],
+   "class": "lead",
+   "plain": "Only Sen. Banks describes it this way. China's published decision does not say it, and its two confidential conditions are unseen."
   }
  ],
  "aliases_used": {
@@ -1100,6 +1128,7 @@
   }
  ],
  "shared_event_pairs_blocked": {
+  "Commerce/BIS + Nvidia": 19,
   "Century Litong + Century Longteng": 1,
   "Nvidia + Super Micro Computer": 5,
   "Donald Trump + Nvidia": 29,
@@ -1115,16 +1144,16 @@
   "Iran + Nvidia": 1
  },
  "counts": {
-  "events_total": 463,
+  "events_total": 471,
   "events_dossier": 270,
-  "events_proposed": 193,
-  "proposed_upgrades_attached_to_dossier_rows": 6,
+  "events_proposed": 201,
+  "proposed_upgrades_attached_to_dossier_rows": 9,
   "nodes": 258,
-  "edges_drawable": 85,
+  "edges_drawable": 86,
   "edges_excluded": 1,
   "unproven_leads": 4,
-  "shared_event_pairs": 574,
-  "contradictions": 71,
-  "do_not_draw_rows": 43
+  "shared_event_pairs": 575,
+  "contradictions": 75,
+  "do_not_draw_rows": 45
  }
 }

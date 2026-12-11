@@ -290,6 +290,54 @@
   "superseded_by": ""
  },
  {
+  "id": "TX007",
+  "date": "2020-04-16",
+  "precision": "day",
+  "thread": "T2_china_revenue_share",
+  "type": "PRC_countermeasure",
+  "title": "China approves Nvidia's Mellanox purchase, with conditions",
+  "desc": "China's market regulator approved Nvidia's purchase of the Israeli networking company Mellanox on conditions, such as keeping sales to China fair and not forcing buyers to bundle products. Two of the seven conditions are blacked out as \"confidential.\" The public text says nothing about Israel or the US.",
+  "label": "",
+  "label_text": "",
+  "label_cx": "",
+  "research": {
+   "title": "China (SAMR) approves Nvidia-Mellanox with conditions; two clauses kept confidential",
+   "desc": "SAMR's published decision approves the deal with restrictive conditions: no forced bundling of Nvidia GPUs with Mellanox interconnects in China; keep supplying China on fair, reasonable, non-discriminatory terms; keep interoperability with third-party products; keep Mellanox's open-source communication software open; protect third-party makers' information. Conditions 6 and 7 are redacted as 'confidential information'. Binding; Nvidia may apply to lift them 6 years after they take effect. The page does not mention Israel or keeping technology out of the US.",
+   "source": "SAMR announcement, Apr 16 2020 (samr.gov.cn), linked by CBS; translated by us",
+   "contested": false,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "The attached commitment plan (.doc) was not fetched. E064 (Sept 2025 SAMR preliminary violation finding) rests on these conditions.",
+   "from": "proposed"
+  },
+  "actors": [
+   "SAMR",
+   "Nvidia",
+   "Mellanox"
+  ],
+  "actors_as_written": [
+   "SAMR",
+   "Nvidia",
+   "Mellanox"
+  ],
+  "themes": [
+   "PRC_retaliation",
+   "disclosure_accounting"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "caveat": false,
+  "source": "China's market regulator (SAMR), published decision, Apr 16, 2020 (our translation)",
+  "url": "https://www.samr.gov.cn/fldys/tzgg/ftj/art/2020/art_0e760166f8c844638d2ca16407c9eccd.html",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
   "id": "HK006",
   "date": "2021-12-30",
   "precision": "day",
@@ -3940,8 +3988,8 @@
   "title": "Nvidia puts Megaspeed on 'no sell' list",
   "desc": "According to the Commerce and Justice departments, Nvidia put Megaspeed on its internal no-sell list in June 2025. Huang later gave differing accounts of why, and of when he knew.",
   "label": "contested",
-  "label_text": "Huang has given different accounts of why Megaspeed was cut off and when he learned the reason.",
-  "label_cx": "CX-H-10",
+  "label_text": "Huang has given different accounts of why Megaspeed was cut off and when he learned the reason. Also disputed: the date. The Commerce and Justice statement says June 2025; Nvidia's top lawyer, Tim Teter, told Congress he was \"certain\" Nvidia blocked Megaspeed in October 2025 and has no memory of a June block.",
+  "label_cx": "CX-TX-02",
   "research": {
    "title": "Nvidia puts Megaspeed on 'no sell' list",
    "desc": "Per Commerce/DOJ, Nvidia blacklisted Megaspeed internally in June 2025; Huang later gave differing accounts of why and when he knew.",
@@ -3977,7 +4025,59 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
-  "superseded_by": ""
+  "superseded_by": "",
+  "proposed_upgrade": {
+   "id": "E046",
+   "date": "2025-06-01",
+   "precision": "month",
+   "thread": "T1_smuggling",
+   "type": "enforcement",
+   "title": "Nvidia puts Megaspeed on 'no sell' list (agencies' date)",
+   "desc": "We have now read the government's statement itself (Nov 16, 2026): \"In June 2025, Nvidia placed Megaspeed on its 'no sell' list.\" It also says Commerce asked Nvidia for records in May 2025, and US and Singapore officials checked Megaspeed's site in June 2025. We have kept the June date. Teter remembers October.",
+   "label": "contested",
+   "label_text": "The government says June 2025; Teter says October 2025.",
+   "label_cx": "CX-TX-02",
+   "research": {
+    "title": "Nvidia puts Megaspeed on 'no sell' list (agencies' date)",
+    "desc": "Commerce/DOJ joint statement, Nov 16 2026, verbatim: 'In June 2025, Nvidia placed Megaspeed on its “no sell” list.' Same paragraph: Commerce requested records from Nvidia in May 2025; BIS and Singaporean officials did an end-use check at Megaspeed in June 2025. DATE NOTE: Teter told the House he was 'certain we blocked them in October 2025' and has no recollection of a June block (TX002). June 2025 is NOT changed: the transcript settles what Teter said, not when Nvidia blocked Megaspeed. See CX-TX-02.",
+    "source": "Commerce/DOJ joint statement, commerce.gov, Nov 16 2026 (primary now read)",
+    "contested": true,
+    "source_thread": "teter-transcript",
+    "proposal_type": "upgrade",
+    "flag": "Date kept at June 2025 (agencies' statement, DOC). Teter says October 2025 (TX002). CX-TX-02. | Changes vs E046: title \"Nvidia puts Megaspeed on 'no sell' list\" -> \"Nvidia puts Megaspeed on 'no sell' list (agencies' date)\"",
+    "note": "Primary statement located and read; was \"as summarized\". Date kept at June 2025.",
+    "from": "proposed"
+   },
+   "actors": [
+    "Nvidia",
+    "Megaspeed International",
+    "Commerce/BIS",
+    "DOJ"
+   ],
+   "actors_as_written": [
+    "Nvidia",
+    "Megaspeed International",
+    "Commerce/BIS",
+    "DOJ"
+   ],
+   "themes": [
+    "diversion_smuggling",
+    "corporate_governance"
+   ],
+   "amount": null,
+   "grade": "DOC",
+   "contested": true,
+   "caveat": false,
+   "source": "Commerce and Justice Department joint statement, Nov 16, 2026 (commerce.gov)",
+   "url": "https://www.commerce.gov/news/press-releases/2026/11/joint-statement-department-commerce-and-department-justice-megaspeed",
+   "origin": "proposed",
+   "modifies": "E046",
+   "related": [
+    "TX002"
+   ],
+   "status": "active",
+   "superseded_by": ""
+  }
  },
  {
   "id": "EU013",
@@ -5445,6 +5545,54 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX002",
+  "date": "2025-10-01",
+  "precision": "month",
+  "thread": "T1_smuggling",
+  "type": "enforcement",
+  "title": "Teter: Nvidia cut off Megaspeed in October 2025",
+  "desc": "Teter said: \"I'm certain we blocked them in October 2025.\" Asked about the government's June date: \"The June one, I don't have any recollection of that happening.\" He said he made the call himself, shortly after a New York Times story, when Nvidia's team could not get the access it wanted at Megaspeed's site in Malaysia: \"That's not good enough... Let's block them.\"",
+  "label": "contested",
+  "label_text": "The government's statement says June 2025. Both dates may be real (two separate blocks), or one account is wrong. We have not changed the June date.",
+  "label_cx": "CX-TX-02",
+  "research": {
+   "title": "Teter: 'certain' Nvidia blocked Megaspeed in October 2025",
+   "desc": "'I'm certain we blocked them in October 2025. I'm not sure whether there was any other block before then.' (23:8-9). Read the agencies' June 2025 statement: 'I'm only sure that we did it in October. I'm not sure that it also happened in June.' (23:23-24); 'The June one, I don't have any recollection of that happening.' (26:11). Not consulted before the agencies' statement: 'Not to my knowledge.' (24:1-3). He made the call: 'I was the person who said let's block them' (25:10), 'shortly after the New York Times piece' (25:14; the Oct 2025 story, 48:13-18). Nvidia's team went to the Malaysia site; Megaspeed said the Malaysian government was inspecting it; Teter: 'That's not good enough.' 'Let's block them.' (25:16-26:2); 'we hadn't been able to get the access that we wanted' (26:16-17). Does not replace E046.",
+   "source": "Teter transcript pp. 23-26, 48",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "See CX-TX-02. IBTimes reported the same October account; Reuters (Korea JoongAng Daily reprint) puts the Malaysia access denial in June 2025.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Tim Teter",
+   "Nvidia",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "Tim Teter",
+   "Nvidia",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "diversion_smuggling",
+   "corporate_governance"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": true,
+  "caveat": false,
+  "source": "House committee transcript of Teter's interview, pages 23 to 26",
+  "url": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": ""
  },
  {
@@ -9064,7 +9212,7 @@
   "title": "Nvidia license application for a Megaspeed-affiliated company",
   "desc": "The Wall Street Journal reported that after Huang lobbied Trump, Teter's team handled the details and export licenses, and that \"one April license application was for a company affiliated with Megaspeed.\" The outcome isn't reported. It came ten months after Nvidia stopped selling to Megaspeed in June 2025.",
   "label": "contested",
-  "label_text": "Huang named Teter as the compliance owner; Teter said he wasn't in charge; the Journal says his team handled licensing.",
+  "label_text": "Huang named Teter as the compliance owner; Teter said he wasn't in charge; the Journal says his team handled licensing. Note: \"ten months\" counts from June 2025, the date in the government's statement. Teter dates Nvidia's block to October 2025, which would make it about six months.",
   "label_cx": "CX-TT-03",
   "research": {
    "title": "Nvidia license application for a Megaspeed-affiliated company",
@@ -9073,7 +9221,7 @@
    "contested": true,
    "source_thread": "teter",
    "proposal_type": "new",
-   "flag": "",
+   "flag": "Date note: 'ten months after' rests on the agencies' June 2025 date (E046). Teter's own date for the block is Oct 2025 (TX002), which would make it about six months. Not changed; see CX-TX-02.",
    "note": "",
    "from": "proposed"
   },
@@ -15231,7 +15379,7 @@
   "thread": "T1_smuggling",
   "type": "enforcement",
   "title": "Commerce and DOJ confirm DOJ-led criminal probe of Megaspeed",
-  "desc": "The Commerce and Justice departments confirmed in a joint statement (Nov 16-17) that Justice is leading a criminal investigation of Megaspeed. We have read only summaries; we have not found the statement itself.",
+  "desc": "The Commerce and Justice departments confirmed in a joint statement that Justice is leading a criminal investigation of Megaspeed. The statement is dated Nov 16, 2026 (see the newer source below).",
   "label": "",
   "label_text": "",
   "label_cx": "",
@@ -15269,7 +15417,57 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
-  "superseded_by": ""
+  "superseded_by": "",
+  "proposed_upgrade": {
+   "id": "E202",
+   "date": "2026-11-16",
+   "precision": "day",
+   "thread": "T1_smuggling",
+   "type": "enforcement",
+   "title": "Commerce and DOJ joint statement on the Megaspeed investigation (primary located)",
+   "desc": "The joint statement is on the Commerce Department's website, dated Monday, Nov 16, 2026.",
+   "label": "",
+   "label_text": "",
+   "label_cx": "",
+   "research": {
+    "title": "Commerce and DOJ joint statement on the Megaspeed investigation (primary located)",
+    "desc": "'Joint Statement from Department of Commerce and Department of Justice On Megaspeed Investigation', dated Monday, November 16, 2026 on commerce.gov. Settles the Nov 16 vs Nov 17 question in favor of Nov 16 (the page's own date). No separate DOJ copy found on justice.gov. We have not re-checked the dossier's 'DOJ-led criminal probe' wording against the page; only the date and the June 2025 sentence were read.",
+    "source": "commerce.gov joint statement",
+    "contested": false,
+    "source_thread": "teter-transcript",
+    "proposal_type": "upgrade",
+    "flag": "Changes vs E202: title 'Commerce and DOJ confirm DOJ-led criminal probe of Megaspeed' -> 'Commerce and DOJ joint statement on the Megaspeed investigation (primary located)'",
+    "note": "E202 said \"primary not located\"; now located.",
+    "from": "proposed"
+   },
+   "actors": [
+    "Commerce/BIS",
+    "DOJ",
+    "Megaspeed International",
+    "Nvidia"
+   ],
+   "actors_as_written": [
+    "Commerce/BIS",
+    "DOJ",
+    "Megaspeed International",
+    "Nvidia"
+   ],
+   "themes": [
+    "enforcement_prosecution",
+    "diversion_smuggling"
+   ],
+   "amount": null,
+   "grade": "DOC",
+   "contested": false,
+   "caveat": false,
+   "source": "Commerce and Justice Department joint statement (commerce.gov)",
+   "url": "https://www.commerce.gov/news/press-releases/2026/11/joint-statement-department-commerce-and-department-justice-megaspeed",
+   "origin": "proposed",
+   "modifies": "E202",
+   "related": [],
+   "status": "active",
+   "superseded_by": ""
+  }
  },
  {
   "id": "E203",
@@ -18861,6 +19059,58 @@
   "superseded_by": ""
  },
  {
+  "id": "TX004",
+  "date": "2026-12-01",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "testimony/hearing",
+  "title": "Huang's own transcript: \"I don't remember exactly when\"",
+  "desc": "In his Dec 1 House interview, Huang said: \"At some point we stopped selling chips to Megaspeed. I don't remember exactly when.\" He said he doesn't recall knowing the reason. CBS and IBTimes report he said he learned of the cut-off \"later, quite a bit later\"; we did not find that phrase in the pages we could read.",
+  "label": "contested",
+  "label_text": "Teter says he told Huang right away.",
+  "label_cx": "CX-TX-01",
+  "research": {
+   "title": "Huang's Dec 1 transcript: doesn't remember when Nvidia stopped selling to Megaspeed",
+   "desc": "'At some point we stopped selling chips to Megaspeed. I don't remember exactly when.' (116:21-22); 'Eventually, we put them on a no-sell list. I don't remember -- I don't recall knowing what the reason was.' (117:5-7); by then 'quite a small customer' (117:20-21); discussed Megaspeed's ownership 'Maybe in 2024' with 'Tim Teter, my GC' (44:2-6). CBS and IBTimes report he said he didn't know of the no-sell 'until later, quite a bit later, in fact' [REP]; that phrase was not in the pages of the transcript we could read (text layer stops near p. 145).",
+   "source": "Huang Dec 1 transcript (copy hosted by the chatgptiseatingtheworld blog; official committee copy not located); CBS; IBTimes UK",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Provenance caveat: third-party-hosted PDF. See CX-TX-01, E240.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Jensen Huang",
+   "Megaspeed International",
+   "Tim Teter",
+   "House Foreign Affairs",
+   "House China Select"
+  ],
+  "actors_as_written": [
+   "Jensen Huang",
+   "Megaspeed International",
+   "Tim Teter",
+   "House Foreign Affairs",
+   "House China Select"
+  ],
+  "themes": [
+   "corporate_governance",
+   "congressional_oversight"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": true,
+  "caveat": false,
+  "source": "Transcript of Huang's Dec 1 interview (copy posted online; we have not found the committee's own copy); CBS News; IBTimes UK",
+  "url": "https://chatgptiseatingtheworld.com/wp-content/uploads/2026/12/1104070991-jensen-huang-dec-1-transcribed-interview-full.pdf",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
   "id": "E248",
   "date": "2026-12-02",
   "precision": "day",
@@ -18908,7 +19158,64 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
-  "superseded_by": ""
+  "superseded_by": "",
+  "proposed_upgrade": {
+   "id": "E248",
+   "date": "2026-12-02",
+   "precision": "day",
+   "thread": "T1_smuggling",
+   "type": "testimony/hearing",
+   "title": "Teter's sworn interview: the transcript",
+   "desc": "The committees released the transcript on Dec 7. Teter, under oath: \"I'm not the head of the compliance department.\" Nvidia has a compliance committee of three senior executives, and export compliance is \"a companywide team effort.\" But the team that handles export rules \"does roll up through me, so I have oversight over it.\" Two lines from early news reports (no checks on H200 chips after shipment, and Rep. Mast's \"video game company\" remark) do not appear in the part of the transcript we could read; there Mast says \"gaming.\"",
+   "label": "contested",
+   "label_text": "Huang named Teter as the person in charge of export compliance. Teter says it is a team effort, though the export team reports up to him.",
+   "label_cx": "CX-ORIG-03",
+   "research": {
+    "title": "Teter's sworn House interview; transcript released Dec 7",
+    "desc": "Under oath, Rayburn 2172, from 9:05 a.m.; Mast, Moolenaar, Meeks, Khanna present (transcript p.1). On compliance: 'I'm not the head of the compliance department'; a compliance committee of three senior executives; the global trade compliance team 'does roll up through me, so I have oversight over it' (37:10-14); 'a companywide team effort' (37:17); disputes that Huang depended on him: 'I wouldn't say that' (38:3); team of 'about 53 people' (38:8); no chief compliance officer hired yet (39:5-6). NOT FOUND in the readable text (pp. 1, 4, 12-77): the 'no post-shipment checks on H200s' line and Mast's 'video game company' remark; Mast's word at 13:2-3 is 'gaming'. Those two stay REP (TNW, CBS) until pp. 78-183 are read.",
+    "source": "Teter transcript (House China Select Committee PDF) pp. 1, 13, 37-41; TNW and CBS for the two unlocated lines",
+    "contested": true,
+    "source_thread": "teter-transcript",
+    "proposal_type": "upgrade",
+    "flag": "Changes vs E248: confidence 'REP' -> 'DOC'; title \"Teter's ~10-hour closed-door interview contradicts Huang\" -> \"Teter's sworn House interview; transcript released Dec 7\"",
+    "note": "Upgrades E248 from REP (TNW, CBS) to DOC for the compliance lines. Read via a web-fetch text layer, not page images; quotes cross-checked against the chatgptiseatingtheworld page/line list where it overlaps. See CX-ORIG-03, CX-TT-03.",
+    "from": "proposed"
+   },
+   "actors": [
+    "Tim Teter",
+    "House Foreign Affairs",
+    "House China Select",
+    "Jensen Huang"
+   ],
+   "actors_as_written": [
+    "Tim Teter",
+    "House Foreign Affairs",
+    "House China Select",
+    "Jensen Huang"
+   ],
+   "themes": [
+    "congressional_oversight",
+    "corporate_governance"
+   ],
+   "amount": null,
+   "grade": "DOC",
+   "contested": true,
+   "caveat": false,
+   "source": "House committee transcript of Teter's interview, pages 13 and 37 to 41",
+   "url": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+   "origin": "proposed",
+   "modifies": "E248",
+   "related": [
+    "TX001",
+    "TX002",
+    "TX003",
+    "TX005",
+    "TX006",
+    "TX008"
+   ],
+   "status": "active",
+   "superseded_by": ""
+  }
  },
  {
   "id": "E249",
@@ -19183,6 +19490,202 @@
   "modifies": "",
   "related": [],
   "status": "dossier",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX003",
+  "date": "2026-12-02",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "testimony/hearing",
+  "title": "Teter: he told Huang \"right away\"",
+  "desc": "Asked when he told Huang about blocking Megaspeed, Teter said: \"right away,\" and that he meant the October block. CBS reports he said Huang \"accepted it.\"",
+  "label": "contested",
+  "label_text": "Huang told the House he didn't learn of it until \"later, quite a bit later.\" The record doesn't show either man meant to mislead; they may mean different blocks.",
+  "label_cx": "CX-TX-01",
+  "research": {
+   "title": "Teter: told Huang about the (October) Megaspeed block 'right away'",
+   "desc": "'I informed him -- have to be careful with privilege -- but right away.' (26:5). Pressed 'are we talking June? October?': 'It would be the October block that I'm referring to.' (26:7-9). CBS adds Huang 'didn't resist it at all' and 'I told him that we should do it and he accepted it' [REP, CBS; page not located].",
+   "source": "Teter transcript p. 26; CBS (Dec 7) for the added quotes",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "See CX-TX-01.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Tim Teter",
+   "Jensen Huang",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "Tim Teter",
+   "Jensen Huang",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "corporate_governance",
+   "congressional_oversight"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": true,
+  "caveat": false,
+  "source": "House committee transcript of Teter's interview, page 26; CBS News",
+  "url": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX005",
+  "date": "2026-12-02",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "testimony/hearing",
+  "title": "Teter: no red flags when Megaspeed signed up in 2023",
+  "desc": "Asked whether Nvidia's checks found anything wrong with Megaspeed, even though it had \"zero dollars in revenue\" and had just been transferred to what looked like a shell company, Teter said: \"it is fair to say that the diligence process did not find any red flags and onboarded them in '23.\" He added he wasn't sure the checks had those records.",
+  "label": "contested",
+  "label_text": "Huang says no red flags were ever raised to him; the government says Nvidia cut Megaspeed off in 2025.",
+  "label_cx": "CX-ORIG-05",
+  "research": {
+   "title": "Teter: Megaspeed's 2023 vetting found no red flags",
+   "desc": "Asked if Nvidia's diligence found no red flags on Megaspeed: 'I think that's fair to say.' (21:1-3). Asked again, given an ownership transfer to 'what appears to be a shell company that was established days before' and 'zero dollars in revenue' (21:4-5): 'I'm not sure that the diligence process had those records... But I think it is fair to say that the diligence process did not find any red flags and onboarded them in '23.' (21:6-8). He was not told about Megaspeed then (20:24-25). Reuters: the lack of revenue and ownership structure 'did not raise concerns'.",
+   "source": "Teter transcript pp. 20-21; Reuters via Korea JoongAng Daily (Dec 8)",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Relates to CX-ORIG-05.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Tim Teter",
+   "Nvidia",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "Tim Teter",
+   "Nvidia",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "diversion_smuggling",
+   "corporate_governance"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": true,
+  "caveat": false,
+  "source": "House committee transcript of Teter's interview, pages 20 to 21; Reuters",
+  "url": "https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX006",
+  "date": "2026-12-02",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "testimony/hearing",
+  "title": "Did Nvidia tell the government it cut off Megaspeed?",
+  "desc": "Reuters and Al Jazeera report Teter said Nvidia did not tell the US government. In the part of the transcript we could read, he doesn't say that outright. He says Nvidia gave the Commerce Department \"the heads-up\" after its own inspections in 2025, and that server makers aren't automatically told when a buyer goes on the no-sell list.",
+  "label": "contested",
+  "label_text": "News reports and the readable transcript pages don't line up; the rest of the transcript is unread.",
+  "label_cx": "CX-TX-03",
+  "research": {
+   "title": "Did Nvidia tell the US government it blocked Megaspeed? Reports and transcript differ",
+   "desc": "Reuters and Al Jazeera report Teter said Nvidia did not notify the US government of the block [REP]. In the transcript pages we could read, no line says that flatly [DOC]: asked whether Commerce or DOJ consulted him before their statement, 'Not to my knowledge' (24:1-3), and his June knowledge came from 'the media, not something that we had submitted to the BIS' (24:11-12); 'And I thought I told them' (26:13; who 'them' is is not clear in the lines read); Nvidia 'gave BIS the heads-up after we'd finished our inspections' and sent the results, in '25, 'ongoing during the October '25 Times story' (32:5-24). Server makers: 'I don't think they're automatically notified' of no-sell additions (28:19); 'I don't recall that we did' notify all OEM partners (29:17).",
+   "source": "Reuters via Korea JoongAng Daily (Dec 8); Al Jazeera (Dec 8); Teter transcript pp. 24, 26, 28-29, 32",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Headline claim is REP; the transcript lines are DOC. pp. 78-183 unread. See CX-TX-03.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Nvidia",
+   "Tim Teter",
+   "Commerce/BIS",
+   "Megaspeed International"
+  ],
+  "actors_as_written": [
+   "Nvidia",
+   "Tim Teter",
+   "Commerce/BIS",
+   "Megaspeed International"
+  ],
+  "themes": [
+   "diversion_smuggling",
+   "corporate_governance"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "caveat": false,
+  "source": "Reuters; Al Jazeera; House committee transcript of Teter's interview, pages 24 to 32",
+  "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX008",
+  "date": "2026-12-02",
+  "precision": "day",
+  "thread": "T2_china_revenue_share",
+  "type": "testimony/hearing",
+  "title": "Teter on the Mellanox deal with China",
+  "desc": "Teter said Nvidia \"ended up having to agree to a number of conditions\" for China to let the deal close, or \"we would've lost Mellanox.\" Asked if they were confidential: \"non-public, not confidential.\" CBS reports one condition was keeping Mellanox in Israel, which he called a \"weird provision\" since Nvidia wanted that anyway.",
+  "label": "contested",
+  "label_text": "Sen. Banks calls it a secret deal; Huang and Teter say non-public; China's own published decision marks two conditions confidential.",
+  "label_cx": "CX-TX-04",
+  "research": {
+   "title": "Teter on the Mellanox conditions: 'non-public, not confidential'",
+   "desc": "Teter: 'We ended up having to agree to a number of conditions in order for SAMR to allow the deal to close'; 'Otherwise, they wouldn't have allowed the deal to close and we would've lost Mellanox'; asked if the conditions are confidential: 'I would say non-public, not confidential' (Al Jazeera, with Reuters). CBS: one condition was keeping Mellanox operations in Israel, a 'weird provision' that 'made no sense'; 'They were basically asking us to do something that we wanted to do.' Transcript page not located (not in pp. 1-77); the committee's excerpt clip on the Mellanox 'secret agreement' confirms it was discussed [DOC].",
+   "source": "Al Jazeera (Dec 8, with Reuters); CBS (Dec 7); committee press release clip 5",
+   "contested": true,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Adds Teter in his own words to H022 (which had it only via Sen. Banks). See CX-TX-04.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Tim Teter",
+   "SAMR",
+   "Mellanox",
+   "Nvidia"
+  ],
+  "actors_as_written": [
+   "Tim Teter",
+   "SAMR",
+   "Mellanox",
+   "Nvidia"
+  ],
+  "themes": [
+   "disclosure_accounting",
+   "congressional_oversight"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": true,
+  "caveat": false,
+  "source": "Al Jazeera (with Reuters); CBS News",
+  "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
   "superseded_by": ""
  },
  {
@@ -19917,7 +20420,7 @@
   "title": "Huang: knew of Megaspeed probe 'sometime in 2024'; still doesn't know why no-sell",
   "desc": "Asked by Sen. Rounds, Huang said he knew of the Megaspeed probe \"sometime in 2024\" and of diversion concerns \"around the 2025 timeframe\" (he said he was guessing). He learned of the no-sell decision \"through a conversation with Tim,\" date not recalled, and said, \"We don't really know still the reason.\" He didn't know when Nvidia told Commerce and agreed to find out.",
   "label": "contested",
-  "label_text": "Huang's timeline differs from Sen. Rounds's account, and from his own House interview two days earlier.",
+  "label_text": "Huang's timeline differs from Sen. Rounds's account, from his own House interview two days earlier, and from Teter, who says he told Huang about the block \"right away.\"",
   "label_cx": "CX-H-03",
   "research": {
    "title": "Huang: knew of Megaspeed probe 'sometime in 2024'; still doesn't know why no-sell",
@@ -19926,7 +20429,7 @@
    "contested": true,
    "source_thread": "hearings",
    "proposal_type": "new",
-   "flag": "",
+   "flag": "Teter's transcript: he told Huang 'right away' about the October block (TX003); see CX-TX-01.",
    "note": "",
    "from": "proposed"
   },
@@ -19955,7 +20458,10 @@
   "url": "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
   "origin": "proposed",
   "modifies": "",
-  "related": [],
+  "related": [
+   "TX003",
+   "TX004"
+  ],
   "status": "active",
   "superseded_by": ""
  },
@@ -20794,10 +21300,10 @@
   "thread": "T2_china_revenue_share",
   "type": "testimony/hearing",
   "title": "Huang confirms 'non-public agreement' with China tied to Mellanox deal",
-  "desc": "Sen. Jim Banks said Teter revealed on Dec 2 a secret agreement with China's government, as a condition of approving the Mellanox deal, not to move critical technology to the US. Huang: \"It wasn't a secret. It was a non-public agreement,\" and described it as keeping Mellanox engineers in Israel. The terms are unseen; the description is Banks's.",
+  "desc": "Sen. Jim Banks said Teter revealed on Dec 2 a secret agreement with China's government, as a condition of approving the Mellanox deal, not to move critical technology to the US. Huang: \"It wasn't a secret. It was a non-public agreement,\" and described it as keeping Mellanox engineers in Israel. The description is Banks's. Teter's own words were reported later, and China's published approval keeps two of its conditions confidential.",
   "label": "contested",
   "label_text": "Sen. Banks calls it a secret deal not to bring technology to the US; Huang says it was non-public and about keeping engineers in Israel.",
-  "label_cx": "",
+  "label_cx": "CX-TX-04",
   "research": {
    "title": "Huang confirms 'non-public agreement' with China tied to Mellanox deal",
    "desc": "Banks: GC Teter revealed Dec 2 a secret agreement with the CCP not to onshore critical technology to the U.S. as a Mellanox condition. Huang: 'It wasn't a secret. It was a non-public agreement'; framed as keeping Mellanox engineers in Israel. Terms unseen; Banks' characterization. Relates to E064.",
@@ -20805,7 +21311,7 @@
    "contested": true,
    "source_thread": "hearings",
    "proposal_type": "new",
-   "flag": "",
+   "flag": "Teter's own words now reported (TX008, REP); SAMR's published decision keeps two clauses confidential (TX007, DOC); see CX-TX-04.",
    "note": "",
    "from": "proposed"
   },
@@ -20838,7 +21344,10 @@
   "url": "https://longscribe.com/transcripts/jensen-huang-senate-banking-hearing-export-controls-december-3-2026",
   "origin": "proposed",
   "modifies": "",
-  "related": [],
+  "related": [
+   "TX007",
+   "TX008"
+  ],
   "status": "active",
   "superseded_by": ""
  },
@@ -21867,6 +22376,55 @@
   "caveat": false,
   "source": "Nvidia's late-filing notice to the SEC (Form 12b-25), Dec 4, 2026",
   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "TX001",
+  "date": "2026-12-07",
+  "precision": "day",
+  "thread": "T1_smuggling",
+  "type": "disclosure/filing",
+  "title": "Congress releases Teter's interview transcript",
+  "desc": "The two House committees released the transcript of Teter's sworn Dec 2 interview, with six highlighted excerpts. The chairmen thanked Teter for his \"candor\" but said his answers raised more questions about how Huang ran the company. News reports describe it as 183 pages; the part we could read covers pages 1 to 77.",
+  "label": "",
+  "label_text": "",
+  "label_cx": "",
+  "research": {
+   "title": "House committees release Teter's interview transcript",
+   "desc": "Chairmen Moolenaar (China Select) and Mast (Foreign Affairs) release the transcript of Teter's Dec 2 sworn transcribed interview, with six excerpt clips: Huang's personal devices in China; telling Huang about the Megaspeed block; why Nvidia stopped selling to Megaspeed when it wasn't on a government list; responsibility for the hit to credibility; the Mellanox 'secret agreement with the CCP'; media knowing more about Nvidia's customers than Nvidia. Statement: 'While we appreciated Tim Teter's candor in his answers' it left them with more questions about how Huang ran the company. Length: 183 pages per Al Jazeera, Reuters, CBS and IBTimes; the readable text layer we could fetch covers pp. 1, 4, 12-77 only.",
+   "source": "House China Select Committee press release, Dec 7 2026; transcript PDF",
+   "contested": false,
+   "source_thread": "teter-transcript",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Transcript PDF: https://selectcommitteeontheccp.house.gov/sites/evo-subsites/selectcommitteeontheccp.house.gov/files/evo-media-document/teter-ti_r.pdf",
+   "from": "proposed"
+  },
+  "actors": [
+   "House China Select",
+   "House Foreign Affairs",
+   "Tim Teter",
+   "Jensen Huang"
+  ],
+  "actors_as_written": [
+   "House China Select",
+   "House Foreign Affairs",
+   "Tim Teter",
+   "Jensen Huang"
+  ],
+  "themes": [
+   "congressional_oversight"
+  ],
+  "amount": null,
+  "grade": "DOC",
+  "contested": false,
+  "caveat": false,
+  "source": "House China Select Committee press release, Dec 7, 2026; the transcript",
+  "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
   "origin": "proposed",
   "modifies": "",
   "related": [],
