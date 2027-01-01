@@ -120,8 +120,8 @@
    "target_nodes": [
     "Nvidia board"
    ],
-   "class": "ruled_out",
-   "plain": "Searched and nothing found. A separate, reported link (Clayton advising the board to continue its investigation) is drawn."
+   "class": "lead",
+   "plain": "Reported, and partly disputed. The New York Times reported that Clayton connected the board's lawyer with Vice President Vance's national security adviser before Huang returned. Clayton's spokesman says he was acting as AI task force chair, and denies he gave the company intelligence or assurances based on it."
   },
   {
    "i": 7,
@@ -1141,18 +1141,19 @@
   "Alibaba + Tim Teter": 2,
   "Megaspeed International + Zhejiang Lab": 1,
   "ByteDance + Tim Teter": 1,
-  "Iran + Nvidia": 1
+  "Iran + Nvidia": 1,
+  "Jay Clayton + Nvidia board": 1
  },
  "counts": {
-  "events_total": 471,
+  "events_total": 473,
   "events_dossier": 270,
-  "events_proposed": 201,
+  "events_proposed": 203,
   "proposed_upgrades_attached_to_dossier_rows": 9,
   "nodes": 258,
   "edges_drawable": 86,
   "edges_excluded": 1,
   "unproven_leads": 4,
-  "shared_event_pairs": 575,
+  "shared_event_pairs": 577,
   "contradictions": 75,
   "do_not_draw_rows": 45
  }

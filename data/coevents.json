@@ -2915,6 +2915,13 @@
  },
  {
   "a": "Jay Clayton",
+  "b": "Scott Bessent",
+  "events": [
+   "N028"
+  ]
+ },
+ {
+  "a": "Jay Clayton",
   "b": "Senate Intelligence",
   "events": [
    "N022"
@@ -4104,6 +4111,13 @@
   "b": "Pete Ricketts",
   "events": [
    "H014"
+  ]
+ },
+ {
+  "a": "Nvidia board",
+  "b": "Scott Bessent",
+  "events": [
+   "N028"
   ]
  },
  {
