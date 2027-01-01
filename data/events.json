@@ -12978,7 +12978,7 @@
  },
  {
   "id": "N020",
-  "date": "2026-11-01",
+  "date": "2026-11-02",
   "precision": "day",
   "thread": "HUANG_political",
   "type": "disclosure/filing",
@@ -12990,11 +12990,11 @@
   "research": {
    "title": "Clayton certifies DNI ethics compliance; 278-T filed",
    "desc": "OGE certification: outside positions resigned, required divestitures done within 90 days, Periodic Transaction Report (278-T) filed Nov 1, continuing 18 USC 208 and former-employer/client recusals, no waivers.",
-   "source": "OGE certification of ethics agreement compliance (read by the editor)",
+   "source": "Office of Government Ethics: Clayton's certification of ethics agreement compliance, signed Nov 2, 2026",
    "contested": false,
    "source_thread": "gap-closure",
    "proposal_type": "new",
-   "flag": "DOC via the editor's own reading of oge.gov; source_url is the site root, not the document.",
+   "flag": "",
    "note": "[gap #8] Closes the 'missing certification' question. Still open: whether his 278e lists Nvidia holdings relevant to his reported Nov 24 board advice.",
    "from": "proposed"
   },
@@ -13013,8 +13013,8 @@
   "grade": "DOC",
   "contested": false,
   "caveat": false,
-  "source": "Office of Government Ethics certification that Clayton complied with his ethics agreement (read by our editor)",
-  "url": "https://www.oge.gov/",
+  "source": "Office of Government Ethics: Clayton's certification of ethics agreement compliance, signed Nov 2, 2026",
+  "url": "https://extapps2.oge.gov/201/Presiden.nsf/PAS+Index/E26B76C950734A5B85258EA50032E4E6/$FILE/Clayton%2C%20Walter%20J.%20-%20Final%20EA%20Certification.pdf",
   "origin": "proposed",
   "modifies": "",
   "related": [],
