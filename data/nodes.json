@@ -1096,9 +1096,9 @@
   "group": "washington",
   "kind": "person",
   "label": "Jay Clayton",
-  "note": "One person with several roles over time: Apollo chair, US Attorney in Manhattan, Director of National Intelligence, and head of an AI task force.",
+  "note": "One person with several roles over time. Former: Apollo chair, US Attorney in Manhattan (until July 29, 2026). Current: Director of National Intelligence, AI task force chair, acting national cyber director.",
   "research_note": "One node, roles over time: Apollo chair, SDNY US Attorney, DNI, AI force head.",
-  "events": 4,
+  "events": 6,
   "not_drawn": [
    6
   ]
@@ -1674,7 +1674,7 @@
   "label": "Nvidia board",
   "note": "",
   "research_note": "",
-  "events": 1,
+  "events": 2,
   "not_drawn": [
    6
   ]
@@ -2043,7 +2043,7 @@
   "label": "Scott Bessent",
   "note": "",
   "research_note": "",
-  "events": 2,
+  "events": 3,
   "not_drawn": []
  },
  {

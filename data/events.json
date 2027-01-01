@@ -14666,6 +14666,54 @@
   "superseded_by": ""
  },
  {
+  "id": "N028",
+  "date": "2026-11-12",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "reporting/revelation",
+  "title": "Board members and representatives speak with Clayton and Bessent, Nov 12-16",
+  "desc": "Nvidia's board told Congress that some members and representatives spoke with Clayton and Treasury Secretary Bessent about the company's role in national and economic security.",
+  "label": "",
+  "label_text": "",
+  "label_cx": "",
+  "research": {
+   "title": "Board members and representatives speak with Clayton and Bessent, Nov 12-16",
+   "desc": "Nvidia's board told Congress that some members and representatives spoke with Clayton and Treasury Secretary Bessent about the company's role in national and economic security.",
+   "source": "Nvidia board letter to Congress, reported by ABC News",
+   "contested": false,
+   "source_thread": "clayton-update",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Covers Nov 12 to 16; dated to the first day. Letter itself not read.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Nvidia board",
+   "Jay Clayton",
+   "Scott Bessent"
+  ],
+  "actors_as_written": [
+   "Nvidia board",
+   "Jay Clayton",
+   "Scott Bessent"
+  ],
+  "themes": [
+   "corporate_governance",
+   "personal_conduct_intelligence"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "caveat": false,
+  "source": "Nvidia board letter to Congress, reported by ABC News",
+  "url": "https://abcnews.com/Politics/nvidia-board-spoke-clayton-bessent-after-huang-resigned/story?id=139049233",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
   "id": "P008",
   "date": "2026-11-12",
   "precision": "day",
@@ -17699,6 +17747,49 @@
   "related": [
    "L012"
   ],
+  "status": "active",
+  "superseded_by": ""
+ },
+ {
+  "id": "N029",
+  "date": "2026-11-23",
+  "precision": "day",
+  "thread": "HUANG_political",
+  "type": "personnel",
+  "title": "Clayton becomes acting national cyber director",
+  "desc": "Clayton becomes acting national cyber director while also serving as Director of National Intelligence and AI task force chair.",
+  "label": "",
+  "label_text": "",
+  "label_cx": "",
+  "research": {
+   "title": "Clayton becomes acting national cyber director",
+   "desc": "Clayton becomes acting national cyber director while also serving as Director of National Intelligence and AI task force chair.",
+   "source": "CNBC; Axios",
+   "contested": false,
+   "source_thread": "clayton-update",
+   "proposal_type": "new",
+   "flag": "",
+   "note": "Acting until Kirsten Davies is confirmed.",
+   "from": "proposed"
+  },
+  "actors": [
+   "Jay Clayton"
+  ],
+  "actors_as_written": [
+   "Jay Clayton"
+  ],
+  "themes": [
+   "regulatory_capture_conflicts"
+  ],
+  "amount": null,
+  "grade": "REP",
+  "contested": false,
+  "caveat": false,
+  "source": "CNBC; Axios",
+  "url": "https://www.cnbc.com/2026/11/23/jay-clayton-cyber-director-kirsten-davies-trump.html",
+  "origin": "proposed",
+  "modifies": "",
+  "related": [],
   "status": "active",
   "superseded_by": ""
  },
